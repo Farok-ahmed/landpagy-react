@@ -44,7 +44,7 @@ export default function TestimonialOne() {
                           <div className="testimonial-author">
                             <div className="testimonial-author-image">
                               <img
-                                src="assets/images/testimonial/testimonial-1.jpg"
+                                src="/images/testimonial/testimonial-1.jpg"
                                 alt="Testimonial"
                               />
                             </div>
@@ -58,10 +58,7 @@ export default function TestimonialOne() {
                     </div>
                     <div className="col-5 col-md-5">
                       <div className="testimonial-right-image">
-                        <img
-                          src="assets/images/testimonial/testimonial.png"
-                          alt=""
-                        />
+                        <img src="/images/testimonial/testimonial.png" alt="" />
                       </div>
                     </div>
                   </div>
@@ -92,7 +89,7 @@ export default function TestimonialOne() {
                           <div className="testimonial-author">
                             <div className="testimonial-author-image">
                               <img
-                                src="assets/images/testimonial/testimonial-1.jpg"
+                                src="/images/testimonial/testimonial-1.jpg"
                                 alt="Testimonial"
                               />
                             </div>
@@ -106,10 +103,7 @@ export default function TestimonialOne() {
                     </div>
                     <div className="col-5 col-md-5">
                       <div className="testimonial-right-image">
-                        <img
-                          src="assets/images/testimonial/testimonial.png"
-                          alt=""
-                        />
+                        <img src="/images/testimonial/testimonial.png" alt="" />
                       </div>
                     </div>
                   </div>
@@ -140,7 +134,7 @@ export default function TestimonialOne() {
                           <div className="testimonial-author">
                             <div className="testimonial-author-image">
                               <img
-                                src="assets/images/testimonial/testimonial-1.jpg"
+                                src="/images/testimonial/testimonial-1.jpg"
                                 alt="Testimonial"
                               />
                             </div>
@@ -154,10 +148,7 @@ export default function TestimonialOne() {
                     </div>
                     <div className="col-5 col-md-5">
                       <div className="testimonial-right-image">
-                        <img
-                          src="assets/images/testimonial/testimonial.png"
-                          alt=""
-                        />
+                        <img src="/images/testimonial/testimonial.png" alt="" />
                       </div>
                     </div>
                   </div>

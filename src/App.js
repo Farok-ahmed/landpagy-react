@@ -1,25 +1,15 @@
-import ClientOne from "./components/Clients/ClientOne";
-import FeatureOne from "./components/Features/FeatureOne";
-import TestimonialOne from "./components/Testimonial/TestimonialOne";
-import HeroBannerOne from "./components/HeroBanner/HeroBannerOne";
-import FooterOne from "./components/Layout/Footer/FooterOne";
-import HeaderOne from "./components/Layout/Header/HeaderOne";
-import WhyChooseOne from "./components/WhyChoose/WhyChooseOne";
-import FeatureTwo from "./components/Features/FeatureTwo";
+import React from "react";
+import { Route, Routes } from "react-router-dom";
+import HomeOne from "./pages/HomeOne";
+import HomeTwo from "./pages/HomeTwo";
 
-function App() {
+export default function App() {
   return (
     <>
-      <HeaderOne />
-      <HeroBannerOne />
-      <ClientOne />
-      <FeatureOne />
-      <WhyChooseOne />
-      <TestimonialOne />
-      <FeatureTwo />
-      <FooterOne />
+      <Routes>
+        <Route path="/" element={<HomeOne />} />
+        <Route path="/home-two" element={<HomeTwo />} />
+      </Routes>
     </>
   );
 }
-
-export default App;
