@@ -3,6 +3,10 @@ import ReactDOM from "react-dom/client";
 
 // Styles must use direct files imports
 import "swiper/css";
+import "swiper/css/pagination";
+import "swiper/css/navigation";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
 
 // Bootstrap Bundle JS
 import "bootstrap/dist/js/bootstrap.bundle.min";
