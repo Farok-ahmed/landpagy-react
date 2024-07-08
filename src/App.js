@@ -3,14 +3,61 @@ import { Route, Routes } from "react-router-dom";
 import HomeOne from "./pages/HomeOne";
 import HomeTwo from "./pages/HomeTwo";
 import HomeThree from "./pages/HomeThree";
+import SignIn from "./pages/SignIn";
+import SignUp from "./pages/SignUp";
+import HomeFour from "./pages/HomeFour";
+import HomeFive from "./pages/HomeFive";
+import HomeSix from "./pages/HomeSix";
+import HomeSeven from "./pages/HomeSeven";
+import HomeEight from "./pages/HomeEight";
+import HomeNine from "./pages/HomeNine";
+import HomeTen from "./pages/HomeTen";
+import ContactOne from "./pages/ContactOne";
+import ContactTwo from "./pages/ContactTwo";
+import Jobs from "./pages/Jobs";
+import Career from "./pages/Career";
+import Blog from "./pages/Blog";
+import BlogDetails from "./pages/BlogDetails";
+import BlogGrid from "./pages/BlogGrid";
+import AboutOne from "./pages/AboutOne";
+import AboutTwo from "./pages/AboutTwo";
 
 export default function App() {
   return (
     <>
       <Routes>
+        {/* Home Pages */}
         <Route path="/" element={<HomeOne />} />
         <Route path="/home-two" element={<HomeTwo />} />
         <Route path="/home-three" element={<HomeThree />} />
+        <Route path="/home-four" element={<HomeFour />} />
+        <Route path="/home-five" element={<HomeFive />} />
+        <Route path="/home-six" element={<HomeSix />} />
+        <Route path="/home-seven" element={<HomeSeven />} />
+        <Route path="/home-eight" element={<HomeEight />} />
+        <Route path="/home-nine" element={<HomeNine />} />
+        <Route path="/home-ten" element={<HomeTen />} />
+
+        {/* About Pages */}
+        <Route path="/about-one" element={<AboutOne />} />
+        <Route path="/about-two" element={<AboutTwo />} />
+
+        {/* Blog Pages */}
+        <Route path="/blog" element={<Blog />} />
+        <Route path="/blog-details" element={<BlogDetails />} />
+        <Route path="/blog-grid" element={<BlogGrid />} />
+
+        {/* Contact Pages */}
+        <Route path="/contact-one" element={<ContactOne />} />
+        <Route path="/contact-two" element={<ContactTwo />} />
+
+        {/* Jobs & Career */}
+        <Route path="/jobs" element={<Jobs />} />
+        <Route path="/career" element={<Career />} />
+
+        {/* SignUp/SignIn */}
+        <Route path="/sign-in" element={<SignIn />} />
+        <Route path="/sign-up" element={<SignUp />} />
       </Routes>
     </>
   );
