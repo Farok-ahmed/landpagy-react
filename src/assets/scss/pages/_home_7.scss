@@ -717,11 +717,13 @@
   background-size: cover;
   background-position: center;
   overflow: hidden;
-
   .section-title-center {
     padding-bottom: 50px;
   }
-
+  .slick-prev,
+  .slick-next {
+    color: #292b2c !important;
+  }
   .slick-list {
     box-sizing: initial;
     padding-top: 30px;
@@ -743,15 +745,16 @@
         right: -60px;
       }
     }
+    .slide-item {
+      padding: 60px 55px;
+      background-color: $white;
+      border-radius: 10px;
+      box-shadow: 0px 15px 30px 0px rgba(53, 42, 67, 0.1);
+      margin-right: 30px;
+      margin-left: 30px;
+    }
   }
-  .slide-item {
-    padding: 60px 55px;
-    background-color: $white;
-    border-radius: 10px;
-    box-shadow: 0px 15px 30px 0px rgba(53, 42, 67, 0.1);
-    margin-right: 30px;
-    margin-left: 30px;
-  }
+
   .author {
     margin-bottom: 30px;
   }

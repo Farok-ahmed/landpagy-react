@@ -21,6 +21,7 @@ import BlogDetails from "./pages/BlogDetails";
 import BlogGrid from "./pages/BlogGrid";
 import AboutOne from "./pages/AboutOne";
 import AboutTwo from "./pages/AboutTwo";
+import NotFound from "./pages/NotFound";
 
 export default function App() {
   return (
@@ -58,6 +59,9 @@ export default function App() {
         {/* SignUp/SignIn */}
         <Route path="/sign-in" element={<SignIn />} />
         <Route path="/sign-up" element={<SignUp />} />
+
+        {/* Notfound */}
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </>
   );

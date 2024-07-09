@@ -1,0 +1,122 @@
+import React from "react";
+import Slider from "react-slick";
+
+export default function TestimonialSlideFour() {
+  const slickOptions = {
+    dots: false,
+    arrows: true,
+    slidesToShow: 1,
+    centerMode: false,
+    autoplay: false,
+    infinite: true,
+    autoplaySpeed: 7000,
+    fade: true,
+    slidesToScroll: 1,
+    prevArrow: (
+      <button type="button" className="slick-prev">
+        <i class="arrow_left"></i>
+      </button>
+    ),
+    nextArrow: (
+      <button type="button" className="slick-next">
+        <i class="arrow_right"></i>
+      </button>
+    ),
+  };
+  return (
+    <section className="testimonial-area-six pt-140 pb-150">
+      <div className="container position-relative">
+        <div className="shape">
+          <img
+            data-parallax='{ "rotateZ":90}'
+            src="/images/home_3/testimonial-shape.svg"
+            alt=""
+          />
+        </div>
+        <div className="section-title-center wow fadeInUp">
+          <h2>
+            Why 15,000+ businesses choose <br />
+            Landpagy to grow
+          </h2>
+        </div>
+        <Slider
+          {...slickOptions}
+          className="testimonial-slider-six position-relative wow fadeInUp"
+        >
+          <div className="single-slide">
+            <div className="row align-items-center">
+              <div className="col-sm-8 col-lg-5">
+                <div className="author-img">
+                  <img
+                    className="main-img"
+                    src="/images/home_3/testimonial-1.png"
+                    alt="man"
+                  />
+                </div>
+              </div>
+              <div className="col-lg-7 pl-lg-35">
+                <p>
+                  ‘’I really like using landpagy, solution to all problems about
+                  coustomer data analysis. So, I don’t need to think about it
+                  anymore.’’
+                </p>
+                <div className="author-info">
+                  <span className="name">Ariful Haque</span>
+                  <span className="pos">UI Designer, Spider Themes</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="single-slide">
+            <div className="row align-items-center">
+              <div className="col-sm-8 col-lg-5">
+                <div className="author-img">
+                  <img
+                    className="main-img"
+                    src="/images/home_3/testimonial-2.jpg"
+                    alt="man"
+                  />
+                </div>
+              </div>
+              <div className="col-lg-7 pl-lg-35">
+                <p>
+                  ‘’I really like using landpagy, solution to all problems about
+                  coustomer data analysis. So, I don’t need to think about it
+                  anymore.’’
+                </p>
+                <div className="author-info">
+                  <span className="name">Kianna Curtis</span>
+                  <span className="pos">UI Designer, Spider Themes</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="single-slide">
+            <div className="row align-items-center">
+              <div className="col-sm-8 col-lg-5">
+                <div className="author-img">
+                  <img
+                    className="main-img"
+                    src="/images/home_3/testimonial-3.jpg"
+                    alt="man"
+                  />
+                </div>
+              </div>
+              <div className="col-lg-7 pl-lg-35">
+                <p>
+                  ‘’I really like using landpagy, solution to all problems about
+                  coustomer data analysis. So, I don’t need to think about it
+                  anymore.’’
+                </p>
+                <div className="author-info">
+                  <span className="name">Eh Jewel</span>
+                  <span className="pos">CEO, Spider Themes</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </Slider>
+      </div>
+    </section>
+  );
+}

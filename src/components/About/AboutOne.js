@@ -1,0 +1,77 @@
+import React from "react";
+
+export default function AboutOne() {
+  return (
+    <section className="user-area-two pt-150">
+      <div className="container">
+        <div className="section-title-center">
+          <h2 className="wow fadeInUp">
+            Over 15,000+ companies across 89 countries use landpagy
+          </h2>
+        </div>
+        <div className="row pt-20 pb-lg-70 pb-40">
+          <div className="col-md-6">
+            <div className="customer-feed wow fadeInRight">
+              <p>
+                “After a comprehensive vetting process with a number of globally
+                recognized vendors, Exponea stood out as the clear best choice
+                for optimizing our team’s performance.’’
+              </p>
+              <div className="customer-info">
+                <span className="name">Ariful Haque</span>
+                <span className="pos">UI Designer, Spider Themes</span>
+              </div>
+              <a href="#">
+                See all customer stories <i className="arrow_right"></i>
+              </a>
+            </div>
+          </div>
+          <div className="col-md-6 text-end mt-md-0 mt-4">
+            <div className="customer-img wow fadeInLeft">
+              <img src="/images/home_3/user-slider-1.png" alt="customer-img" />
+              <img
+                data-parallax='{ "rotateZ":90}'
+                className="shape"
+                src="/images/home_3/user-shape-1.svg"
+                alt="shape"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div className="row">
+          <div className="col-md-4 col-lg-2">
+            <div className="client-image wow fadeInRight" data-wow-delay="0.1s">
+              <img src="/images/brand/brand-6.svg" alt="brand" />
+            </div>
+          </div>
+          <div className="col-md-4 col-lg-2">
+            <div className="client-image wow fadeInRight" data-wow-delay="0.3s">
+              <img src="/images/brand/brand-7.svg" alt="brand" />
+            </div>
+          </div>
+          <div className="col-md-4 col-lg-2">
+            <div className="client-image wow fadeInRight" data-wow-delay="0.5s">
+              <img src="/images/brand/brand-8.svg" alt="brand" />
+            </div>
+          </div>
+          <div className="col-md-4 col-lg-2">
+            <div className="client-image wow fadeInRight" data-wow-delay="0.7s">
+              <img src="/images/brand/brand-9.svg" alt="brand" />
+            </div>
+          </div>
+          <div className="col-md-4 col-lg-2">
+            <div className="client-image wow fadeInRight" data-wow-delay="0.9s">
+              <img src="/images/brand/brand-10.svg" alt="brand" />
+            </div>
+          </div>
+          <div className="col-md-4 col-lg-2">
+            <div className="client-image wow fadeInRight" data-wow-delay="1.1s">
+              <img src="/images/brand/brand-11.svg" alt="brand" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
