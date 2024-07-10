@@ -165,12 +165,12 @@
       font-family: $poppins;
       font-weight: 600;
       &:after {
-        content: '\f054';
+        content: "\f054";
       }
     }
     &:not(.collapsed) {
       &:after {
-        content: '\f078';
+        content: "\f078";
       }
     }
   }
@@ -327,7 +327,7 @@
         position: relative;
         margin-right: 5px;
         &:before {
-          content: '';
+          content: "";
           width: 0;
           height: 9px;
           border-radius: 50%;
@@ -474,7 +474,7 @@
     }
     &:hover,
     &.active {
-      border: 5px solid rgba(23, 23, 23, 0.15);
+      border: 5px solid rgba(23, 23, 23, 0.15) !important;
     }
     img {
       margin: auto;
@@ -550,7 +550,7 @@
         margin-bottom: 56px;
         position: relative;
         &:after {
-          content: '';
+          content: "";
           position: absolute;
           left: 0;
           bottom: -25px;
@@ -657,7 +657,7 @@
   position: relative;
   .app {
     z-index: 99;
-    
+
     &:nth-child(1) {
       @include absolute(top -5% right 45%);
     }
@@ -705,7 +705,7 @@
 
   .bubble {
     border-radius: 50%;
-    
+
     z-index: 9;
     &:nth-child(1) {
       background-color: #d9e8ff;
@@ -964,7 +964,8 @@
 
         &:hover {
           .icon {
-            filter: invert(38%) sepia(71%) saturate(560%) hue-rotate(309deg) brightness(106%) contrast(94%);
+            filter: invert(38%) sepia(71%) saturate(560%) hue-rotate(309deg)
+              brightness(106%) contrast(94%);
           }
         }
       }
