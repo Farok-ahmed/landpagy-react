@@ -9,8 +9,7 @@ import HomeFour from "./pages/HomeFour";
 import HomeFive from "./pages/HomeFive";
 import HomeSix from "./pages/HomeSix";
 import HomeSeven from "./pages/HomeSeven";
-import HomeNine from "./pages/HomeNine";
-import HomeTen from "./pages/HomeTen";
+
 import ContactOne from "./pages/ContactOne";
 import ContactTwo from "./pages/ContactTwo";
 import Jobs from "./pages/Jobs";
@@ -22,6 +21,9 @@ import AboutOne from "./pages/AboutOne";
 import AboutTwo from "./pages/AboutTwo";
 import NotFound from "./pages/NotFound";
 import HomeHRM from "./pages/HomeHRM";
+import HomePos from "./pages/HomePos";
+import HomePrototype from "./pages/HomePrototype";
+import HomeHelpCenter from "./pages/HomeHelpCenter";
 
 export default function App() {
   return (
@@ -36,8 +38,9 @@ export default function App() {
         <Route path="/home-six" element={<HomeSix />} />
         <Route path="/home-seven" element={<HomeSeven />} />
         <Route path="/home-hrm" element={<HomeHRM />} />
-        <Route path="/home-nine" element={<HomeNine />} />
-        <Route path="/home-ten" element={<HomeTen />} />
+        <Route path="/home-pos" element={<HomePos />} />
+        <Route path="/home-prototype" element={<HomePrototype />} />
+        <Route path="/home-help-center" element={<HomeHelpCenter />} />
 
         {/* About Pages */}
         <Route path="/about-one" element={<AboutOne />} />
