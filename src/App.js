@@ -63,6 +63,8 @@ export default function App() {
         <Route path="/sign-in" element={<SignIn />} />
         <Route path="/sign-up" element={<SignUp />} />
 
+        {/* Coming Soon */}
+
         {/* Notfound */}
         <Route path="*" element={<NotFound />} />
       </Routes>
