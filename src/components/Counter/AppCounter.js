@@ -1,0 +1,64 @@
+import React from 'react'
+
+export default function AppCounter() {
+  return (
+    <section className="app-counter-area pt-100 pb-120">
+      <div className="container">
+        <div className="row">
+          <div className="col-md-3 col-6">
+            <div className="app-counter-item">
+              <img
+                className="icon"
+                src="/images/home_10/icons/icon4.svg"
+                alt="Icon"
+              />
+              <p className="item-amout">
+                <span className="counter">22</span>k +
+              </p>
+              <p className="item-title">Active Users</p>
+            </div>
+          </div>
+          <div className="col-md-3 col-6">
+            <div className="app-counter-item">
+              <img
+                className="icon"
+                src="/images/home_10/icons/icon5.svg"
+                alt="Icon"
+              />
+              <p className="item-amout">
+                <span className="counter">22</span>k +
+              </p>
+              <p className="item-title">Total Download</p>
+            </div>
+          </div>
+          <div className="col-md-3 col-6">
+            <div className="app-counter-item">
+              <img
+                className="icon"
+                src="/images/home_10/icons/icon6.svg"
+                alt="Icon"
+              />
+              <p className="item-amout">
+                <span className="counter">22</span>k +
+              </p>
+              <p className="item-title">Customars</p>
+            </div>
+          </div>
+          <div className="col-md-3 col-6">
+            <div className="app-counter-item">
+              <img
+                className="icon"
+                src="/images/home_10/icons/icon7.svg"
+                alt="Icon"
+              />
+              <p className="item-amout">
+                <span className="counter">130</span>
+              </p>
+              <p className="item-title">Team Members</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

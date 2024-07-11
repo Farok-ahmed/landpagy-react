@@ -216,6 +216,8 @@
   }
 }
 
+/* Additional styling as per your existing styles */
+
 .app-video-wrapp {
   background-image: url("../../images/home_10/video-img.png");
   background-position: center;
@@ -669,6 +671,10 @@
         height: 10px;
         border-radius: 50%;
         border: 1px solid $black-300;
+        &::before {
+          content: "";
+          opacity: 0;
+        }
       }
       &.slick-active {
         button {
