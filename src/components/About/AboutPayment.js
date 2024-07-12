@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function AboutOne() {
+export default function AboutPayment() {
   return (
     <section className="user-area-two pt-150">
       <div className="container">

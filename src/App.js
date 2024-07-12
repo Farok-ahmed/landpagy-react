@@ -24,6 +24,13 @@ import HomeHRM from "./pages/HomeHRM";
 import HomePos from "./pages/HomePos";
 import HomePrototype from "./pages/HomePrototype";
 import HomeHelpCenter from "./pages/HomeHelpCenter";
+import ComingSoonOne from "./pages/coming-soon/ComingSoonOne";
+import ComingSoonTwo from "./pages/coming-soon/ComingSoonTwo";
+import ComingSoonThree from "./pages/coming-soon/ComingSoonThree";
+import ComingSoonFour from "./pages/coming-soon/ComingSoonFour";
+import JobDetails from "./pages/JobDetails";
+import Product from "./pages/Product";
+import Services from "./pages/Services";
 
 export default function App() {
   return (
@@ -56,14 +63,23 @@ export default function App() {
         <Route path="/contact-two" element={<ContactTwo />} />
 
         {/* Jobs & Career */}
-        <Route path="/jobs" element={<Jobs />} />
         <Route path="/career" element={<Career />} />
+        <Route path="/jobs" element={<Jobs />} />
+        <Route path="/job-details" element={<JobDetails />} />
 
         {/* SignUp/SignIn */}
         <Route path="/sign-in" element={<SignIn />} />
         <Route path="/sign-up" element={<SignUp />} />
 
         {/* Coming Soon */}
+        <Route path="/coming-soon-one" element={<ComingSoonOne />} />
+        <Route path="/coming-soon-two" element={<ComingSoonTwo />} />
+        <Route path="/coming-soon-three" element={<ComingSoonThree />} />
+        <Route path="/coming-soon-four" element={<ComingSoonFour />} />
+
+        {/* Others */}
+        <Route path="/product" element={<Product />} />
+        <Route path="/services" element={<Services />} />
 
         {/* Notfound */}
         <Route path="*" element={<NotFound />} />

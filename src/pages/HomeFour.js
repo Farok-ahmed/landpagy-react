@@ -1,7 +1,7 @@
 import React from "react";
 import HeaderThree from "../components/Layout/Header/HeaderThree";
 import HeroBannerFour from "../components/HeroBanner/HeroBannerFour";
-import AboutOne from "../components/About/AboutOne";
+import AboutPayment from "../components/About/AboutPayment";
 import ServiceOne from "../components/Service/ServiceOne";
 import DealTab from "../components/TabSection/DealTab";
 import AppDownload from "../components/Cta/AppDownload";
@@ -17,7 +17,7 @@ export default function HomeFour() {
     <div>
       <HeaderThree />
       <HeroBannerFour />
-      <AboutOne />
+      <AboutPayment />
       <ServiceOne />
       {/* Todo: Tab Animation */}
       <DealTab />

@@ -1,5 +1,115 @@
 import React from "react";
 
 export default function ComingSoonFour() {
-  return <div>ComingSoonFour</div>;
+  return (
+    <section className="comming-soon-wrapper comming-soon-4 pt-100">
+      <div className="bg-shapes">
+        <div className="shape">
+          <img src="/images/comming_soon/shape11.svg" alt="Shape" />
+        </div>
+        <div className="shape">
+          <img src="/images/comming_soon/shape12.svg" alt="Shape" />
+        </div>
+        <div className="shape">
+          <img src="/images/comming_soon/shape13.svg" alt="Shape" />
+        </div>
+        <div className="shape">
+          <img src="/images/comming_soon/shape14.svg" alt="Shape" />
+        </div>
+        <div className="shape">
+          <img src="/images/comming_soon/shape15.svg" alt="Shape" />
+        </div>
+        <div className="shape">
+          <img src="/images/comming_soon/shape16.svg" alt="Shape" />
+        </div>
+        <div className="shape">
+          <img src="/images/comming_soon/shape17.svg" alt="Shape" />
+        </div>
+        <div className="shape">
+          <img src="/images/comming_soon/shape18.svg" alt="Shape" />
+        </div>
+        <div className="shape">
+          <img src="/images/comming_soon/shape19.svg" alt="Shape" />
+        </div>
+        <div className="shape">
+          <img src="/images/comming_soon/shape20.svg" alt="Shape" />
+        </div>
+        <div className="shape">
+          <img src="/images/comming_soon/star.svg" alt="Shape" />
+        </div>
+        <div className="shape">
+          <img src="/images/comming_soon/star.svg" alt="Shape" />
+        </div>
+        <div className="shape">
+          <img src="/images/comming_soon/star.svg" alt="Shape" />
+        </div>
+      </div>
+
+      <div className="container">
+        <div className="row align-items-center">
+          <div className="col-lg-8">
+            <div className="comming-soon-inner">
+              <a href="index.html" className="logo">
+                <img src="/images/logo-black.svg" alt="Logo" />
+              </a>
+
+              <h1 className="page-title">Something great is coming soon</h1>
+              <p className="title-text">
+                Subscribe to the newslater to stay in the latest updates.
+              </p>
+
+              <div
+                className="comming-countdown"
+                id="timer"
+                data-endtime="25 june 2030 10:00:00 GMT+01:00"
+              ></div>
+
+              <form className="form-group">
+                <input
+                  type="email"
+                  placeholder="Enter your email to book demo"
+                />
+                <button type="submit" className="btn btn-red">
+                  Submit
+                </button>
+              </form>
+
+              <ul className="social-list">
+                <li>
+                  <a href="#">
+                    <i className="fab fa-facebook-f"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    <i className="fab fa-twitter"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    <i className="fab fa-linkedin-in"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    <i className="fab fa-instagram"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="col-lg-4">
+            <div className="right-img">
+              <img
+                src="/images/comming_soon/bg3.svg"
+                alt="Bg Shape"
+                className=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
 }
