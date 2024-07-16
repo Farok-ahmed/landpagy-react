@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import HeaderOne from "../components/Layout/Header/HeaderOne";
 import HeroCloud from "../components/HeroBanner/HeroCloud";
 import CloudService from "../components/Service/CloudService";
