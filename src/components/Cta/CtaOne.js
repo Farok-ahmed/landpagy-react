@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function CtaOne() {
   return (
@@ -22,9 +23,9 @@ export default function CtaOne() {
               </p>
             </div>
             <div className="col-md-5">
-              <a href="" className="btn float-md-end">
+              <Link to="/contact-two" className="btn float-md-end">
                 Request A Demo
-              </a>
+              </Link>
             </div>
           </div>
         </div>

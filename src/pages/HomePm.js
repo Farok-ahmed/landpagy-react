@@ -14,7 +14,7 @@ import TestimonialSlideOne from "../components/Testimonial/TestimonialSlideOne";
 import FaqOne from "../components/Faqs/FaqOne";
 import NewsLetter from "../components/NewsLetter/NewsLetter";
 
-export default function HomeOne() {
+export default function HomePm() {
   return (
     <div>
       <HeaderOne />
@@ -31,7 +31,7 @@ export default function HomeOne() {
       {/* Todo: Swiper Active */}
       <TestimonialSlideOne />
       <FaqOne />
-      <NewsLetter/>
+      <NewsLetter />
       <FooterOne />
     </div>
   );

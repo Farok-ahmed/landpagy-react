@@ -1,9 +1,10 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useLayoutEffect, useState } from "react";
 import { landpagyUtils } from "../../utils";
+import { useLocation } from "react-router-dom";
 
 export default function Layout({ children }) {
   const [isVisible, setIsVisible] = useState(false);
-
+  const location = useLocation();
   // Function to handle scroll to top
   const scrollToTop = () => {
     window.scrollTo({
@@ -33,14 +34,41 @@ export default function Layout({ children }) {
   useEffect(() => {
     landpagyUtils.animaiton();
   }, []);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const stickyNav = document.querySelector(".sticky-nav");
+      if (stickyNav) {
+        stickyNav.classList.toggle("navbar_fixed", window.scrollY > 0);
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    // Cleanup function to remove the event listener
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
+  useLayoutEffect(() => {
+    document.documentElement.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: "instant",
+    });
+  }, [location.pathname]);
+
   return (
-    <div className="position-relative">
-      {children}
-      {isVisible && (
-        <a href="#" className="scrollToTop" onClick={scrollToTop}>
-          <img src="/images/scroll.svg" alt="Scroll to Top" />
-        </a>
-      )}
-    </div>
+    <>
+      <div className="position-relative">
+        {children}
+        {isVisible && (
+          <button className="scrollToTop" onClick={scrollToTop}>
+            <img src="/images/scroll.svg" alt="Scroll to Top" />
+          </button>
+        )}
+      </div>
+    </>
   );
 }

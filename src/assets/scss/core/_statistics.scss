@@ -1,7 +1,7 @@
 /*----------------------------------------*/
 /*   Statistics widget CSS
 /*----------------------------------------*/
-.statistics-area  {
+.statistics-area {
   background: rgba(134, 205, 193, 0.2);
 }
 .floated-widget {
@@ -63,6 +63,9 @@
           width: 10px;
           border-radius: 50%;
           border: none;
+          &::before {
+            opacity: 0;
+          }
         }
         &.slick-active {
           button {
@@ -125,9 +128,10 @@
 
     &.widget-1 {
       background-color: #610fc9;
+      height: 214px;
     }
     &.widget-2 {
-     background-color: #0050B2;
+      background-color: #0050b2;
     }
     &.widget-3 {
       background-color: #704dff;

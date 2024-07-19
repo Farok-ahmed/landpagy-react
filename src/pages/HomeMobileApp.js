@@ -12,7 +12,7 @@ import AppHowItWorks from "../components/Workflow/AppHowItWorks";
 import AppVideo from "../components/Videos/AppVideo";
 import AppFeature from "../components/Features/AppFeature";
 
-export default function HomeSeven() {
+export default function HomeMobileApp() {
   return (
     <div>
       <HeaderOne />

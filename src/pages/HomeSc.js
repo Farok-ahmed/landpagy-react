@@ -10,7 +10,7 @@ import FaqTwo from "../components/Faqs/FaqTwo";
 import CtaOne from "../components/Cta/CtaOne";
 import FooterTwo from "../components/Layout/Footer/FooterTwo";
 
-export default function HomeTwo() {
+export default function HomeSc() {
   return (
     <div>
       <HeaderOne />

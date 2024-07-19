@@ -1,14 +1,16 @@
 import React from "react";
+import { Link } from "react-router-dom";
+import { demoLinks } from "../../../utils/data";
 
 export default function CareerHeader() {
   return (
     <header className="header-area">
       <nav className="navbar navbar-expand-lg menu_three sticky-nav job-menu">
         <div className="container-fluid">
-          <a className="navbar-brand header_logo" href="index.html">
+          <Link className="navbar-brand header_logo" to="/">
             <img className="main_logo" src="/images/logo.svg" alt="logo" />
             <img className="white_logo" src="/images/logo-5.svg" alt="logo" />
-          </a>
+          </Link>
           <button
             className="navbar-toggler collapsed"
             type="button"
@@ -36,120 +38,32 @@ export default function CareerHeader() {
           >
             <ul className="navbar-nav menu mx-auto">
               <li className="nav-item dropdown submenu mega-home active">
-                <a href="index.html" className="nav-link dropdown-toggle">
+                <Link to="#" className="nav-link dropdown-toggle">
                   Home
-                </a>
+                </Link>
                 <i
                   className="arrow_carrot-right mobile_dropdown_icon"
                   aria-hidden="false"
                   data-bs-toggle="dropdown"
                 ></i>
                 <ul className="dropdown-menu">
-                  <li className="nav-item">
-                    <a href="index.html" className="nav-link">
-                      <img
-                        src="./assets/images/home_demos/project.png"
-                        alt="Demo"
-                      />
-                      <span>Project Management</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-software.html" className="nav-link">
-                      <img
-                        src="./assets/images/home_demos/software.png"
-                        alt="Demo"
-                      />
-                      <span>Software Company</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-software2.html" className="nav-link">
-                      <img
-                        src="./assets/images/home_demos/software-2.png"
-                        alt="Demo"
-                      />
-                      <span>Software Demo Landing</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-payment.html" className="nav-link">
-                      <img
-                        src="./assets/images/home_demos/payment.png"
-                        alt="Demo"
-                      />
-                      <span>Payment Processing</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-billing.html" className="nav-link">
-                      <img
-                        src="./assets/images/home_demos/billing.png"
-                        alt="Demo"
-                      />
-                      <span>Account Billing Software</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-cloud.html" className="nav-link">
-                      <img
-                        src="./assets/images/home_demos/cloud.png"
-                        alt="Demo"
-                      />
-                      <span>Cloud Saas</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-app.html" className="nav-link">
-                      <img
-                        src="./assets/images/home_demos/app.png"
-                        alt="Demo"
-                      />
-                      <span>Mobile App Landing</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-hrm.html" className="nav-link">
-                      <img
-                        src="./assets/images/home_demos/hrm.png"
-                        alt="Demo"
-                      />
-                      <span>HRM Software</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-pos.html" className="nav-link">
-                      <img
-                        src="./assets/images/home_demos/pos.png"
-                        alt="Demo"
-                      />
-                      <span>POS Software</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-proto.html" className="nav-link">
-                      <img
-                        src="./assets/images/home_demos/proto.png"
-                        alt="Demo"
-                      />
-                      <span>Prototype</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="help-center.html" className="nav-link">
-                      <img
-                        src="./assets/images/home_demos/help.png"
-                        alt="Demo"
-                      />
-                      <span>Help Center</span>
-                    </a>
-                  </li>
+                  {demoLinks.map((item, index) => (
+                    <li
+                      className={`nav-item ${index === 0 ? "active" : ""}`}
+                      key={index}
+                    >
+                      <Link to={item.to} className="nav-link">
+                        <img src={item.imgSrc} alt={item.alt} />
+                        <span>{item.text}</span>
+                      </Link>
+                    </li>
+                  ))}
                 </ul>
               </li>
               <li className="nav-item dropdown submenu active">
-                <a href="#" className="nav-link dropdown-toggle">
+                <Link to="#" className="nav-link dropdown-toggle">
                   Pages
-                </a>
+                </Link>
                 <i
                   className="arrow_carrot-right mobile_dropdown_icon"
                   aria-hidden="false"
@@ -157,24 +71,24 @@ export default function CareerHeader() {
                 ></i>
                 <ul className="dropdown-menu">
                   <li className="nav-item">
-                    <a href="product.html" className="nav-link">
+                    <Link to="/product" className="nav-link">
                       Product
-                    </a>
+                    </Link>
                   </li>
                   <li className="nav-item">
-                    <a href="services.html" className="nav-link">
+                    <Link to="/services" className="nav-link">
                       Services
-                    </a>
+                    </Link>
                   </li>
                   <li className="nav-item">
-                    <a href="404.html" className="nav-link">
+                    <Link to="/not-found" className="nav-link">
                       404
-                    </a>
+                    </Link>
                   </li>
                   <li className="nav-item dropdown submenu">
-                    <a href="about.html" className="nav-link">
+                    <Link to="#" className="nav-link">
                       About
-                    </a>
+                    </Link>
                     <i
                       className="arrow_carrot-right mobile_dropdown_icon"
                       aria-hidden="false"
@@ -182,21 +96,21 @@ export default function CareerHeader() {
                     ></i>
                     <ul className="dropdown-menu">
                       <li className="nav-item">
-                        <a href="about.html" className="nav-link">
+                        <Link to="/about-one" className="nav-link">
                           About One
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="about-2.html" className="nav-link">
+                        <Link to="/about-two" className="nav-link">
                           About Two
-                        </a>
+                        </Link>
                       </li>
                     </ul>
                   </li>
                   <li className="nav-item dropdown submenu">
-                    <a href="contact.html" className="nav-link">
+                    <Link to="#" className="nav-link">
                       Contact
-                    </a>
+                    </Link>
                     <i
                       className="arrow_carrot-right mobile_dropdown_icon"
                       aria-hidden="false"
@@ -204,21 +118,21 @@ export default function CareerHeader() {
                     ></i>
                     <ul className="dropdown-menu">
                       <li className="nav-item">
-                        <a href="contact.html" className="nav-link">
+                        <Link to="/contact-one" className="nav-link">
                           Contact One
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="contact-2.html" className="nav-link">
+                        <Link to="/contact-two" className="nav-link">
                           Contact Two
-                        </a>
+                        </Link>
                       </li>
                     </ul>
                   </li>
                   <li className="nav-item dropdown submenu">
-                    <a href="comming-soon.html" className="nav-link">
-                      Comming Soon
-                    </a>
+                    <Link to="/" className="nav-link">
+                      Coming Soon
+                    </Link>
                     <i
                       className="arrow_carrot-right mobile_dropdown_icon"
                       aria-hidden="false"
@@ -226,24 +140,24 @@ export default function CareerHeader() {
                     ></i>
                     <ul className="dropdown-menu">
                       <li className="nav-item">
-                        <a href="comming-soon.html" className="nav-link">
-                          Comming Soon One
-                        </a>
+                        <Link to="/coming-soon-one" className="nav-link">
+                          Coming Soon One
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="comming-soon-2.html" className="nav-link">
-                          Comming Soon Two
-                        </a>
+                        <Link to="/coming-soon-two" className="nav-link">
+                          Coming Soon Two
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="comming-soon-3.html" className="nav-link">
-                          Comming Soon Three
-                        </a>
+                        <Link to="/coming-soon-three" className="nav-link">
+                          Coming Soon Three
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="comming-soon-4.html" className="nav-link">
-                          Comming Soon Four
-                        </a>
+                        <Link to="/coming-soon-four" className="nav-link">
+                          Coming Soon Four
+                        </Link>
                       </li>
                     </ul>
                   </li>

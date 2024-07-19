@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function HeroBannerThree() {
   return (
@@ -34,12 +35,12 @@ export default function HeroBannerThree() {
                 interface blocks.All-in-one WordPress theme that’s modern, super
                 customizable, & blazing fast.
               </p>
-              <a href="#" className="btn border-btn">
+              <Link to="/price-one" className="btn border-btn">
                 Buy Now
-              </a>
-              <a href="#" className="btn white-btn">
+              </Link>
+              <Link to="/contact-one" className="btn white-btn">
                 See Demo
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-lg-6 col-md-4">

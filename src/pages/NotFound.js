@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function NotFound() {
   return (
@@ -43,9 +44,9 @@ export default function NotFound() {
                   We’re sorry the page you’re looking for seems lost in the
                   space
                 </p>
-                <a href="index.html" className="btn btn-red">
+                <Link to="/" className="btn btn-red">
                   Back to home
-                </a>
+                </Link>
               </div>
             </div>
           </div>

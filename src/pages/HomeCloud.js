@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React from "react";
 import HeaderOne from "../components/Layout/Header/HeaderOne";
 import HeroCloud from "../components/HeroBanner/HeroCloud";
 import CloudService from "../components/Service/CloudService";
@@ -10,7 +10,7 @@ import CloudFooter from "../components/Layout/Footer/CloudFooter";
 import CloudCounter from "../components/Counter/CloudCounter";
 import CloudCta from "../components/Cta/CloudCta";
 
-export default function HomeSix() {
+export default function HomeCloud() {
   return (
     <div>
       <HeaderOne />

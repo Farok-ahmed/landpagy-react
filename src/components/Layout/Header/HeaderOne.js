@@ -1,13 +1,15 @@
 import React from "react";
+import { Link } from "react-router-dom";
+import { demoLinks } from "../../../utils/data";
 
 export default function HeaderOne() {
   return (
     <header className="header-area">
       <nav className="navbar navbar-expand-lg menu_three sticky-nav">
         <div className="container-fluid">
-          <a className="navbar-brand header_logo" href="index.html">
+          <Link className="navbar-brand header_logo" to="/">
             <img className="main_logo" src="/images/logo.svg" alt="logo" />
-          </a>
+          </Link>
           <button
             className="navbar-toggler collapsed"
             type="button"
@@ -35,84 +37,26 @@ export default function HeaderOne() {
           >
             <ul className="navbar-nav menu mx-auto">
               <li className="nav-item dropdown submenu mega-home active">
-                <a
-                  href="index.html"
-                  className="nav-link dropdown-toggle active"
-                >
+                <Link to="/" className="nav-link dropdown-toggle active">
                   Home
-                </a>
+                </Link>
                 <i
                   className="arrow_carrot-right mobile_dropdown_icon"
                   aria-hidden="false"
                   data-bs-toggle="dropdown"
                 ></i>
                 <ul className="dropdown-menu">
-                  <li className="nav-item active">
-                    <a href="index.html" className="nav-link">
-                      <img src="/images/home_demos/project.png" alt="Demo" />
-                      <span>Project Management</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-software.html" className="nav-link">
-                      <img src="/images/home_demos/software.png" alt="Demo" />
-                      <span>Software Company</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-software2.html" className="nav-link">
-                      <img src="/images/home_demos/software-2.png" alt="Demo" />
-                      <span>Software Demo Landing</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-payment.html" className="nav-link">
-                      <img src="/images/home_demos/payment.png" alt="Demo" />
-                      <span>Payment Processing</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-billing.html" className="nav-link">
-                      <img src="/images/home_demos/billing.png" alt="Demo" />
-                      <span>Account Billing Software</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-cloud.html" className="nav-link">
-                      <img src="/images/home_demos/cloud.png" alt="Demo" />
-                      <span>Cloud Saas</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-app.html" className="nav-link">
-                      <img src="/images/home_demos/app.png" alt="Demo" />
-                      <span>Mobile App Landing</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-hrm.html" className="nav-link">
-                      <img src="/images/home_demos/hrm.png" alt="Demo" />
-                      <span>HRM Software</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-pos.html" className="nav-link">
-                      <img src="/images/home_demos/pos.png" alt="Demo" />
-                      <span>POS Software</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="index-proto.html" className="nav-link">
-                      <img src="/images/home_demos/proto.png" alt="Demo" />
-                      <span>Prototype</span>
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a href="help-center.html" className="nav-link">
-                      <img src="/images/home_demos/help.png" alt="Demo" />
-                      <span>Help Center</span>
-                    </a>
-                  </li>
+                  {demoLinks.map((item, index) => (
+                    <li
+                      className={`nav-item ${index === 0 ? "active" : ""}`}
+                      key={index}
+                    >
+                      <Link to={item.to} className="nav-link">
+                        <img src={item.imgSrc} alt={item.alt} />
+                        <span>{item.text}</span>
+                      </Link>
+                    </li>
+                  ))}
                 </ul>
               </li>
               <li className="nav-item dropdown submenu active">
@@ -126,22 +70,22 @@ export default function HeaderOne() {
                 ></i>
                 <ul className="dropdown-menu">
                   <li className="nav-item">
-                    <a href="product.html" className="nav-link">
+                    <Link to="/product" className="nav-link">
                       Product
-                    </a>
+                    </Link>
                   </li>
                   <li className="nav-item">
-                    <a href="services.html" className="nav-link">
+                    <Link to="/services" className="nav-link">
                       Services
-                    </a>
+                    </Link>
                   </li>
                   <li className="nav-item">
-                    <a href="404.html" className="nav-link">
+                    <Link to="/not-found" className="nav-link">
                       404
-                    </a>
+                    </Link>
                   </li>
                   <li className="nav-item dropdown submenu">
-                    <a href="about.html" className="nav-link">
+                    <a href="#" className="nav-link">
                       About
                     </a>
                     <i
@@ -151,19 +95,19 @@ export default function HeaderOne() {
                     ></i>
                     <ul className="dropdown-menu">
                       <li className="nav-item">
-                        <a href="about.html" className="nav-link">
+                        <Link to="/about-one" className="nav-link">
                           About One
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="about-2.html" className="nav-link">
+                        <Link href="/about-two" className="nav-link">
                           About Two
-                        </a>
+                        </Link>
                       </li>
                     </ul>
                   </li>
                   <li className="nav-item dropdown submenu">
-                    <a href="contact.html" className="nav-link">
+                    <a href="#" className="nav-link">
                       Contact
                     </a>
                     <i
@@ -173,19 +117,19 @@ export default function HeaderOne() {
                     ></i>
                     <ul className="dropdown-menu">
                       <li className="nav-item">
-                        <a href="contact.html" className="nav-link">
+                        <Link to="/contact-one" className="nav-link">
                           Contact One
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="contact-2.html" className="nav-link">
+                        <Link to="/contact-two" className="nav-link">
                           Contact Two
-                        </a>
+                        </Link>
                       </li>
                     </ul>
                   </li>
                   <li className="nav-item dropdown submenu">
-                    <a href="comming-soon.html" className="nav-link">
+                    <a href="#" className="nav-link">
                       Comming Soon
                     </a>
                     <i
@@ -195,24 +139,24 @@ export default function HeaderOne() {
                     ></i>
                     <ul className="dropdown-menu">
                       <li className="nav-item">
-                        <a href="comming-soon.html" className="nav-link">
-                          Comming Soon One
-                        </a>
+                        <Link to="/coming-soon-one" className="nav-link">
+                          Coming Soon One
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="comming-soon-2.html" className="nav-link">
-                          Comming Soon Two
-                        </a>
+                        <Link to="/coming-soon-two" className="nav-link">
+                          Coming Soon Two
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="comming-soon-3.html" className="nav-link">
-                          Comming Soon Three
-                        </a>
+                        <Link to="/coming-soon-three" className="nav-link">
+                          Coming Soon Three
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="comming-soon-4.html" className="nav-link">
-                          Comming Soon Four
-                        </a>
+                        <Link to="/coming-soon-four" className="nav-link">
+                          Coming Soon Four
+                        </Link>
                       </li>
                     </ul>
                   </li>
@@ -238,24 +182,24 @@ export default function HeaderOne() {
                     ></i>
                     <ul className="dropdown-menu">
                       <li className="nav-item">
-                        <a href="accordion.html" className="nav-link">
+                        <Link to="/accordions" className="nav-link">
                           Accordions
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="team.html" className="nav-link">
+                        <Link to="/team" className="nav-link">
                           Team
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="integration.html" className="nav-link">
+                        <Link to="/integrations" className="nav-link">
                           Integration
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="client.html" className="nav-link">
+                        <Link to="/clients" className="nav-link">
                           Clients
-                        </a>
+                        </Link>
                       </li>
                     </ul>
                   </li>
@@ -268,24 +212,24 @@ export default function HeaderOne() {
                     ></i>
                     <ul className="dropdown-menu">
                       <li className="nav-item">
-                        <a href="testimonial.html" className="nav-link">
+                        <Link to="/testimonials" className="nav-link">
                           Testimonials
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="video.html" className="nav-link">
+                        <Link to="/videos" className="nav-link">
                           Video
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="contact.html" className="nav-link">
+                        <Link to="/contact-form" className="nav-link">
                           Contact Form
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="process.html" className="nav-link">
+                        <Link to="/process" className="nav-link">
                           Process
-                        </a>
+                        </Link>
                       </li>
                     </ul>
                   </li>
@@ -298,24 +242,24 @@ export default function HeaderOne() {
                     ></i>
                     <ul className="dropdown-menu">
                       <li className="nav-item">
-                        <a href="pricing.html" className="nav-link">
+                        <Link to="/pricing-table-one" className="nav-link">
                           Pricing Table
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="pricing-2.html" className="nav-link">
+                        <Link to="/pricing-table-two" className="nav-link">
                           Pricing Table 2
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="subscribe.html" className="nav-link">
+                        <Link to="/subscribe" className="nav-link">
                           subscribe
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="tab.html" className="nav-link">
+                        <Link to="/tabs" className="nav-link">
                           tab
-                        </a>
+                        </Link>
                       </li>
                     </ul>
                   </li>
@@ -328,24 +272,24 @@ export default function HeaderOne() {
                     ></i>
                     <ul className="dropdown-menu">
                       <li className="nav-item">
-                        <a href="stories.html" className="nav-link">
+                        <Link to="/timeline-stories" className="nav-link">
                           Timeline Stories
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="get-app.html" className="nav-link">
+                        <Link to="/get-app" className="nav-link">
                           Get App
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="google-map.html" className="nav-link">
+                        <Link to="/google-maps" className="nav-link">
                           Google Map
-                        </a>
+                        </Link>
                       </li>
                       <li className="nav-item">
-                        <a href="comming-soon-4.html" className="nav-link">
+                        <Link to="/coming-soon-four" className="nav-link">
                           Countdown Timer
-                        </a>
+                        </Link>
                       </li>
                     </ul>
                   </li>
@@ -378,7 +322,7 @@ export default function HeaderOne() {
               </li>
 
               <li className="nav-item dropdown submenu active">
-                <a href="career.html" className="nav-link dropdown-toggle">
+                <a href="#" className="nav-link dropdown-toggle">
                   Jobs
                 </a>
                 <i
@@ -388,24 +332,24 @@ export default function HeaderOne() {
                 ></i>
                 <ul className="dropdown-menu">
                   <li className="nav-item">
-                    <a href="career.html" className="nav-link">
+                    <Link to="/career" className="nav-link">
                       Career
-                    </a>
+                    </Link>
                   </li>
                   <li className="nav-item">
-                    <a href="job-post.html" className="nav-link">
+                    <Link to="/jobs" className="nav-link">
                       Jobs
-                    </a>
+                    </Link>
                   </li>
                   <li className="nav-item">
-                    <a href="job-application.html" className="nav-link">
+                    <Link to="/job-details" className="nav-link">
                       Job Application
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </li>
               <li className="nav-item dropdown submenu active">
-                <a href="blog.html" className="nav-link dropdown-toggle">
+                <a href="#" className="nav-link dropdown-toggle">
                   Blog
                 </a>
                 <i
@@ -415,19 +359,19 @@ export default function HeaderOne() {
                 ></i>
                 <ul className="dropdown-menu">
                   <li className="nav-item">
-                    <a href="blog.html" className="nav-link">
+                    <Link to="/blog" className="nav-link">
                       Blog
-                    </a>
+                    </Link>
                   </li>
                   <li className="nav-item">
-                    <a href="blog-single.html" className="nav-link">
+                    <Link to="/blog-details" className="nav-link">
                       Blog Single
-                    </a>
+                    </Link>
                   </li>
                   <li className="nav-item">
-                    <a href="blog-grid.html" className="nav-link">
+                    <Link to="/blog-grid" className="nav-link">
                       Extended Grid
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </li>
@@ -436,10 +380,10 @@ export default function HeaderOne() {
               <a href="#" className="language-bar mr-50">
                 <span className="active">En.</span> <span>Ru</span>
               </a>
-              <a href="signin.html">Sign in</a>
-              <a className="btn btn-red" href="signup.html">
+              <Link to="/signin">Sign in</Link>
+              <Link className="btn btn-red" to="/signup">
                 Sign Up
-              </a>
+              </Link>
             </div>
           </div>
         </div>

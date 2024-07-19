@@ -12,7 +12,7 @@ import FaqTab from "../components/Faqs/FaqTab";
 import NewsLetterTwo from "../components/NewsLetter/NewsLetterTwo";
 import FooterPayment from "../components/Layout/Footer/FooterPayment";
 
-export default function HomeFour() {
+export default function HomePayment() {
   return (
     <div>
       <HeaderThree />

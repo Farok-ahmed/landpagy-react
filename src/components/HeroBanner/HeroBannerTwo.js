@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function HeroBannerTwo() {
   return (
@@ -44,10 +45,9 @@ export default function HeroBannerTwo() {
                 We provide all the best features so you can stop focusing on
                 your project management and get back to your life’s work.
               </p>
-
-              <a href="" className="btn btn-red">
+              <Link to="/contact-one" className="btn btn-red">
                 Request A Demo
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-xxl-4 col-md-5">
