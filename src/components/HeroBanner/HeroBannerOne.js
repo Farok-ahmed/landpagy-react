@@ -8,7 +8,7 @@ export default function HeroBannerOne() {
           <div className="col-md-6">
             <div className="banner-left">
               <h1>
-                Colaboration Without
+                Colaboration Without {""}
                 <span>
                   Hassle
                   <svg

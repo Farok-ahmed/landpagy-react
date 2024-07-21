@@ -9,7 +9,7 @@ import FeatureTwo from "../components/Features/FeatureTwo";
 import WorkFlow from "../components/Workflow/WorkFlow";
 import FeatureThree from "../components/Features/FeatureThree";
 import WorkFlowTwo from "../components/Workflow/WorkFlowTwo";
-import Integration from "../components/Integrations/Integration";
+import IntegrationOne from "../components/Integrations/IntegrationOne";
 import TestimonialSlideOne from "../components/Testimonial/TestimonialSlideOne";
 import FaqOne from "../components/Faqs/FaqOne";
 import NewsLetter from "../components/NewsLetter/NewsLetter";
@@ -27,7 +27,7 @@ export default function HomePm() {
       <WorkFlow />
       <FeatureThree />
       <WorkFlowTwo />
-      <Integration />
+      <IntegrationOne />
       {/* Todo: Swiper Active */}
       <TestimonialSlideOne />
       <FaqOne />

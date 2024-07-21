@@ -7,7 +7,7 @@ export default function CloudIntegration() {
         <div className="row">
           <div className="col-lg-12 text-center">
             <h2 className="apps-title cloud-heading-2 mb-30 mx-auto">
-              Landpagy
+              Landpagy {""}
               <span>
                 Integrated
                 <svg
@@ -23,7 +23,7 @@ export default function CloudIntegration() {
                     stroke="#EFBA34"
                   />
                 </svg>
-              </span>
+              </span>{" "}
               with These Softwares
             </h2>
             <a href="#" className="apps-btn mb-100">

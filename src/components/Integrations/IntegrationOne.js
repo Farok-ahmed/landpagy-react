@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function Integration() {
+export default function IntegrationOne() {
   return (
     <section className="logo-grid-area wow fadeInUp animate__fast">
       <div className="container-fluid">
