@@ -111,9 +111,9 @@ export default function HeaderPrototype() {
               </li>
 
               <li className="nav-item dropdown submenu mega-menu active">
-                <a to="#" className="nav-link dropdown-toggle">
+                <Link to="/" className="nav-link dropdown-toggle">
                   Elements
-                </a>
+                </Link>
                 <i
                   className="arrow_carrot-right mobile_dropdown_icon"
                   aria-hidden="false"

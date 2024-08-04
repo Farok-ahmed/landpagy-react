@@ -108,9 +108,9 @@ const elementsLinks = {
     {
       name: "Elements 05",
       submenu: [
-        { name: "Fun Fact", link: "fun-facts" },
-        { name: "FAQ's", link: "faqs" },
-        { name: "Features", link: "features" },
+        { name: "Fun Fact", link: "/fun-facts" },
+        { name: "FAQ's", link: "/faqs" },
+        { name: "Features", link: "/features" },
       ],
     },
   ],
