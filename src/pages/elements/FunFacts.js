@@ -1,5 +1,6 @@
 import React from "react";
+import ElementsLayout from "../../components/Layout/ElementsLayout";
 
 export default function FunFacts() {
-  return <div>FunFacts</div>;
+  return <ElementsLayout>FunFacts</ElementsLayout>;
 }

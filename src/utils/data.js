@@ -67,4 +67,84 @@ const demoLinks = [
   },
 ];
 
-export { demoLinks };
+const elementsLinks = {
+  container: [
+    {
+      name: "Elements 01",
+      submenu: [
+        { name: "Accordions", link: "/accordions" },
+        { name: "Team", link: "/team" },
+        { name: "Integration", link: "/integrations" },
+        { name: "Clients", link: "/clients" },
+      ],
+    },
+    {
+      name: "Elements 02",
+      submenu: [
+        { name: "Testimonials", link: "/testimonials" },
+        { name: "Video", link: "/videos" },
+        { name: "Contact Form", link: "/contact-form" },
+        { name: "Process", link: "/process" },
+      ],
+    },
+    {
+      name: "Elements 03",
+      submenu: [
+        { name: "Pricing Table", link: "/pricing-table-one" },
+        { name: "Pricing Table 2", link: "/pricing-table-two" },
+        { name: "Subscribe", link: "/subscribe" },
+        { name: "Tab", link: "/tabs" },
+      ],
+    },
+    {
+      name: "Elements 04",
+      submenu: [
+        { name: "Timeline Stories", link: "/timeline-stories" },
+        { name: "Get App", link: "/get-app" },
+        { name: "Google Map", link: "/google-maps" },
+        { name: "Countdown Timer", link: "/coming-soon-four" },
+      ],
+    },
+    {
+      name: "Elements 05",
+      submenu: [
+        { name: "Fun Fact", link: "fun-facts" },
+        { name: "FAQ's", link: "faqs" },
+        { name: "Features", link: "features" },
+      ],
+    },
+  ],
+};
+
+const pagesLinks = {
+  pages: [
+    { name: "Product", link: "/product" },
+    { name: "Services", link: "/services" },
+    { name: "404", link: "/not-found" },
+    {
+      name: "About",
+      submenu: [
+        { name: "About One", link: "/about-one" },
+        { name: "About Two", link: "/about-two" },
+      ],
+    },
+    {
+      name: "Contact",
+      submenu: [
+        { name: "Contact One", link: "/contact-one" },
+        { name: "Contact Two", link: "/contact-two" },
+      ],
+    },
+    {
+      name: "Coming Soon",
+      submenu: [
+        { name: "Coming Soon One", link: "/coming-soon-one" },
+        { name: "Coming Soon Two", link: "/coming-soon-two" },
+        { name: "Coming Soon Three", link: "/coming-soon-three" },
+        { name: "Coming Soon Four", link: "/coming-soon-four" },
+      ],
+    },
+  ],
+};
+
+export { demoLinks, elementsLinks, pagesLinks };
