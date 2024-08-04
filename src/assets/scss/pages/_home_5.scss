@@ -53,7 +53,7 @@
           border-color: #435bcc;
         }
       }
-      .nice-select {
+      .select-placeholder {
         color: $black;
       }
     }
@@ -93,8 +93,8 @@
   .menu > .nav-item.submenu .dropdown-menu .nav-item.active > .nav-link {
     color: #435bcc;
   }
-  .menu > .nav-item.submenu .dropdown-menu .nav-item:hover > i, 
-  .menu > .nav-item.submenu .dropdown-menu .nav-item:focus > i, 
+  .menu > .nav-item.submenu .dropdown-menu .nav-item:hover > i,
+  .menu > .nav-item.submenu .dropdown-menu .nav-item:focus > i,
   .menu > .nav-item.submenu .dropdown-menu .nav-item.active > i {
     color: #435bcc;
   }
@@ -834,7 +834,7 @@
         }
         .author-name,
         .date {
-          color: #797A7C;
+          color: #797a7c;
           font-size: 14px;
           line-height: 1.57;
         }
@@ -935,8 +935,8 @@
       }
 
       &::after {
-        content: '';
-        font-family: 'Font Awesome 5 Free';
+        content: "";
+        font-family: "Font Awesome 5 Free";
         font-size: 16px;
         color: #616161;
         transition: all 0.2s linear;

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function FeatureJobs() {
   return (
@@ -11,10 +12,10 @@ export default function FeatureJobs() {
             </div>
           </div>
           <div className="col-md-4 mt-md-0 mt-3 text-md-end text-start">
-            <a href="job-post.html" className="wow fadeInLeft btn">
+            <Link to="/jobs" className="wow fadeInLeft btn">
               Show All
               <i className="arrow_right"></i>
-            </a>
+            </Link>
           </div>
         </div>
 
@@ -23,7 +24,7 @@ export default function FeatureJobs() {
             <div className="feature-job-tab">
               <ul className="feature-job-list">
                 <li className="mt-0">
-                  <a href="job-application.html">
+                  <Link to="/job-details">
                     <div
                       className="single-feature-job wow fadeInUp"
                       data-wow-delay="0.1s"
@@ -40,11 +41,11 @@ export default function FeatureJobs() {
                         </div>
                       </div>
                     </div>
-                  </a>
+                  </Link>
                 </li>
 
                 <li>
-                  <a href="job-application.html">
+                  <Link to="/job-details">
                     <div
                       className="single-feature-job wow fadeInUp"
                       data-wow-delay="0.3s"
@@ -61,11 +62,11 @@ export default function FeatureJobs() {
                         </div>
                       </div>
                     </div>
-                  </a>
+                  </Link>
                 </li>
 
                 <li>
-                  <a href="job-application.html">
+                  <Link to="/job-details">
                     <div
                       className="single-feature-job wow fadeInUp"
                       data-wow-delay="0.5s"
@@ -82,11 +83,11 @@ export default function FeatureJobs() {
                         </div>
                       </div>
                     </div>
-                  </a>
+                  </Link>
                 </li>
 
                 <li>
-                  <a href="job-application.html">
+                  <Link to="/job-details">
                     <div
                       className="single-feature-job wow fadeInUp"
                       data-wow-delay="0.7s"
@@ -101,7 +102,7 @@ export default function FeatureJobs() {
                         </div>
                       </div>
                     </div>
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>
@@ -134,10 +135,10 @@ export default function FeatureJobs() {
                 plans to position.
               </p>
 
-              <a href="job-application.html" className="btn">
+              <Link to="/job-details" className="btn">
                 Apply Now
                 <i className="arrow_right"></i>
-              </a>
+              </Link>
             </div>
           </div>
         </div>

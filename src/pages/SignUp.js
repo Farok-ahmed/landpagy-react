@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function SignUp() {
   return (
@@ -134,7 +135,7 @@ export default function SignUp() {
                     <div className="col-md-12">
                       <p className="form-text mt-20">
                         Already have an account?
-                        <a href="signin.html">Sign in</a>
+                        <Link to="/sign-in">Sign in</Link>
                       </p>
                       <p className="form-text mt-15">
                         By clicking “Sign up” you agree to our

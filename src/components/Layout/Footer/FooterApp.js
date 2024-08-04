@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function FooterApp() {
   return (
@@ -11,9 +12,9 @@ export default function FooterApp() {
                 className="footer-widget wow fadeInDown"
                 data-wow-delay="0.7s"
               >
-                <a href="index.html" className="footer-logo mb-10">
+                <Link to="/" className="footer-logo mb-10">
                   <img src="/images/logo.svg" alt="Logo" />
-                </a>
+                </Link>
                 <p className="footer-text mb-40">
                   Follow us on social media to find out the latest updates on
                   our progress.
@@ -47,19 +48,19 @@ export default function FooterApp() {
                     <h4 className="widget-title">Product</h4>
                     <ul className="widget-link-list">
                       <li>
-                        <a href="index-app.html">Download</a>
+                        <Link to="/integrations">Download</Link>
                       </li>
                       <li>
-                        <a href="pricing.html">Pricing plans</a>
+                        <Link to="/pricing">Pricing plans</Link>
                       </li>
                       <li>
-                        <a href="contact.html">changelog</a>
+                        <Link to="/contact">changelog</Link>
                       </li>
                       <li>
-                        <a href="index-app.html">integrations</a>
+                        <Link to="/integrations">integrations</Link>
                       </li>
                       <li>
-                        <a href="index.html">open source</a>
+                        <Link to="/integrations">open source</Link>
                       </li>
                     </ul>
                   </div>
@@ -72,19 +73,19 @@ export default function FooterApp() {
                     <h4 className="widget-title">Company</h4>
                     <ul className="widget-link-list">
                       <li>
-                        <a href="about.html">About us</a>
+                        <Link to="/about">About us</Link>
                       </li>
                       <li>
-                        <a href="contact.html">Contact us</a>
+                        <Link to="/contact">Contact us</Link>
                       </li>
                       <li>
-                        <a href="job-application.html">Application</a>
+                        <Link to="/job-details">Application</Link>
                       </li>
                       <li>
-                        <a href="blog.html">Blog</a>
+                        <Link to="/blog">Blog</Link>
                       </li>
                       <li>
-                        <a href="job-post.html">Jobs</a>
+                        <Link to="/jobs">Jobs</Link>
                       </li>
                     </ul>
                   </div>
@@ -97,19 +98,19 @@ export default function FooterApp() {
                     <h4 className="widget-title">Support</h4>
                     <ul className="widget-link-list">
                       <li>
-                        <a href="index.html">Getting started</a>
+                        <Link to="/">Getting started</Link>
                       </li>
                       <li>
-                        <a href="contact.html">Chat our support</a>
+                        <Link to="/contact">Chat our support</Link>
                       </li>
                       <li>
-                        <a href="help-center.html">Help center</a>
+                        <Link to="/home-help-center">Help center</Link>
                       </li>
                       <li>
-                        <a href="services.html">Service Status</a>
+                        <Link to="/services">Service Status</Link>
                       </li>
                       <li>
-                        <a href="contact.html">Report a bug</a>
+                        <Link to="/contact">Report a bug</Link>
                       </li>
                     </ul>
                   </div>

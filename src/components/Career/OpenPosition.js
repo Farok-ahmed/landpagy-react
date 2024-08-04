@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function OpenPosition() {
   return (
@@ -155,13 +156,13 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.&nbsp;</li>
                     </ul>
 
-                    <a
+                    <Link
                       className="btn btn--apply"
-                      href="job-application.html"
+                      to="/job-details"
                       target="_blank"
                     >
                       Apply For This Job
-                    </a>
+                    </Link>
                   </div>
                 </div>
 
@@ -291,13 +292,13 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.</li>
                     </ul>
 
-                    <a
+                    <Link
                       className="btn btn--apply"
-                      href="job-application.html"
+                      to="/job-details"
                       target="_blank"
                     >
                       Apply For This Job
-                    </a>
+                    </Link>
                   </div>
                 </div>
 
@@ -405,13 +406,13 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.&nbsp;</li>
                     </ul>
 
-                    <a
+                    <Link
                       className="btn btn--apply"
-                      href="job-application.html"
+                      to="/job-details"
                       target="_blank"
                     >
                       Apply For This Job
-                    </a>
+                    </Link>
                   </div>
                 </div>
 
@@ -533,13 +534,13 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.&nbsp;</li>
                     </ul>
 
-                    <a
+                    <Link
                       className="btn btn--apply"
-                      href="job-application.html"
+                      to="/job-details"
                       target="_blank"
                     >
                       Apply For This Job
-                    </a>
+                    </Link>
                   </div>
                 </div>
 
@@ -1454,13 +1455,13 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.</li>
                     </ul>
 
-                    <a
+                    <Link
                       className="btn btn--apply"
-                      href="job-application.html"
+                      to="/job-details"
                       target="_blank"
                     >
                       Apply For This Job
-                    </a>
+                    </Link>
                   </div>
                 </div>
 
@@ -1600,13 +1601,13 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.</li>
                     </ul>
 
-                    <a
+                    <Link
                       className="btn btn--apply"
-                      href="job-application.html"
+                      to="/job-details"
                       target="_blank"
                     >
                       Apply For This Job
-                    </a>
+                    </Link>
                   </div>
                 </div>
 
@@ -1745,13 +1746,13 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.</li>
                     </ul>
 
-                    <a
+                    <Link
                       className="btn btn--apply"
-                      href="job-application.html"
+                      to="/job-details"
                       target="_blank"
                     >
                       Apply For This Job
-                    </a>
+                    </Link>
                   </div>
                 </div>
 
@@ -1915,13 +1916,13 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.</li>
                     </ul>
 
-                    <a
+                    <Link
                       className="btn btn--apply"
-                      href="job-application.html"
+                      to="/job-details"
                       target="_blank"
                     >
                       Apply For This Job
-                    </a>
+                    </Link>
                   </div>
                 </div>
 

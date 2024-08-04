@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function FooterBilling() {
   return (
@@ -16,9 +17,9 @@ export default function FooterBilling() {
                 className="footer-widget wow fadeInDown"
                 data-wow-delay="0.1s"
               >
-                <a href="index.html" className="footer-logo mb-10">
+                <Link to="/" className="footer-logo mb-10">
                   <img src="/images/logo-2.png" alt="Logo" />
-                </a>
+                </Link>
                 <p className="footer-text">
                   For details about managing Customers and billing accounts
                   using API.

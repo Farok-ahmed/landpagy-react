@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function JobList() {
   return (
@@ -24,7 +25,7 @@ export default function JobList() {
         <div className="post-header">
           <div>
             <h6 className="job-title">
-              <a href="job-application.html">Manager- Products & Marketing</a>
+              <Link to="/job-details">Manager- Products & Marketing</Link>
             </h6>
             <div className="d-flex flex-wrap">
               <div className="job-location me-lg-3 me-2">
@@ -52,9 +53,9 @@ export default function JobList() {
         <div className="post-header">
           <div>
             <h6 className="job-title">
-              <a href="job-application.html">
+              <Link to="/job-details">
                 Officer Admin and Finance (LRS Position)
-              </a>
+              </Link>
             </h6>
             <div className="d-flex flex-wrap">
               <div className="job-location me-lg-3 me-2">
@@ -83,9 +84,7 @@ export default function JobList() {
         <div className="post-header">
           <div>
             <h6 className="job-title">
-              <a href="job-application.html">
-                Head of Information and Technology
-              </a>
+              <Link to="/job-details">Head of Information and Technology</Link>
             </h6>
             <div className="d-flex flex-wrap">
               <div className="job-location me-lg-3 me-2">
@@ -113,7 +112,7 @@ export default function JobList() {
         <div className="post-header">
           <div>
             <h6 className="job-title">
-              <a href="job-application.html">Assistant Accounts Officer</a>
+              <Link to="/job-details">Assistant Accounts Officer</Link>
             </h6>
             <div className="d-flex flex-wrap">
               <div className="job-location me-lg-3 me-2">
@@ -141,9 +140,9 @@ export default function JobList() {
         <div className="post-header">
           <div>
             <h6 className="job-title">
-              <a href="job-application.html">
+              <Link to="/job-details">
                 Manager- Products & Marketing, Retail Business
-              </a>
+              </Link>
             </h6>
             <div className="d-flex flex-wrap">
               <div className="job-location me-lg-3 me-2">
@@ -171,9 +170,9 @@ export default function JobList() {
         <div className="post-header">
           <div>
             <h6 className="job-title">
-              <a href="job-application.html">
+              <Link to="/job-details">
                 Assistant Branch Manager II (Senior)
-              </a>
+              </Link>
             </h6>
             <div className="d-flex flex-wrap">
               <div className="job-location me-lg-3 me-2">
@@ -201,9 +200,9 @@ export default function JobList() {
         <div className="post-header">
           <div>
             <h6 className="job-title">
-              <a href="job-application.html">
+              <Link to="/job-details">
                 Manager- Products & Marketing, Retail Business
-              </a>
+              </Link>
             </h6>
             <div className="d-flex flex-wrap">
               <div className="job-location me-lg-3 me-2">
@@ -231,9 +230,7 @@ export default function JobList() {
         <div className="post-header">
           <div>
             <h6 className="job-title">
-              <a href="job-application.html">
-                Accounts Payable/Receivable Manager
-              </a>
+              <Link to="/job-details">Accounts Payable/Receivable Manager</Link>
             </h6>
             <div className="d-flex flex-wrap">
               <div className="job-location me-lg-3 me-2">

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function CareerHero() {
   return (
@@ -14,10 +15,10 @@ export default function CareerHero() {
                 <h1>Build your Career</h1>
                 <ul>
                   <li>
-                    <a href="index.html">home</a>
+                    <Link to="/">home</Link>
                   </li>
                   <li>
-                    <a href="index.html">pages</a>
+                    <Link to="/">pages</Link>
                   </li>
                   <li>Careers</li>
                 </ul>

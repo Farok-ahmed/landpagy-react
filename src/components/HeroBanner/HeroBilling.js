@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function HeroBilling() {
   return (
@@ -60,8 +61,8 @@ export default function HeroBilling() {
               >
                 Best Accounts Billing Software
               </h1>
-              <a
-                href="signup.html"
+              <Link
+                to="/sign-up"
                 className="btn btn-red wow fadeInDown"
                 data-wow-delay="0.4s"
               >
@@ -71,7 +72,7 @@ export default function HeroBilling() {
                   className="icon"
                 />
                 Join Us
-              </a>
+              </Link>
               <img
                 src="/images/home_8/banner.png"
                 alt=""

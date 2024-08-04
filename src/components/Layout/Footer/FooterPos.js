@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function FooterPos() {
   return (
@@ -39,19 +40,19 @@ export default function FooterPos() {
                     <h4>Company</h4>
                     <ul>
                       <li>
-                        <a href="about.html">About</a>
+                        <Link to="/about">About</Link>
                       </li>
                       <li>
-                        <a href="career.html">Careers</a>
+                        <Link to="/career">Careers</Link>
                       </li>
                       <li>
-                        <a href="contact.html">Contact</a>
+                        <Link to="/contact">Contact</Link>
                       </li>
                       <li>
-                        <a href="blog.html">Blog</a>
+                        <Link to="/blog">Blog</Link>
                       </li>
                       <li>
-                        <a href="help-center.html">Support</a>
+                        <Link to="/home-help-center">Support</Link>
                       </li>
                     </ul>
                   </div>
@@ -64,19 +65,19 @@ export default function FooterPos() {
                     <h4>Useful inks</h4>
                     <ul>
                       <li>
-                        <a href="about.html">About</a>
+                        <Link to="/about">About</Link>
                       </li>
                       <li>
-                        <a href="career.html">Careers</a>
+                        <Link to="/career">Careers</Link>
                       </li>
                       <li>
-                        <a href="contact.html">Contact</a>
+                        <Link to="/contact">Contact</Link>
                       </li>
                       <li>
-                        <a href="blog.html">Blog</a>
+                        <Link to="/blog">Blog</Link>
                       </li>
                       <li>
-                        <a href="help-center.html">Support</a>
+                        <Link to="/home-help-center">Support</Link>
                       </li>
                     </ul>
                   </div>
@@ -89,16 +90,16 @@ export default function FooterPos() {
                     <h4>Products</h4>
                     <ul>
                       <li>
-                        <a href="about.html">About</a>
+                        <Link to="/about">About</Link>
                       </li>
                       <li>
-                        <a href="career.html">Careers</a>
+                        <Link to="/career">Careers</Link>
                       </li>
                       <li>
-                        <a href="contact.html">Contact</a>
+                        <Link to="/contact">Contact</Link>
                       </li>
                       <li>
-                        <a href="help-center.html">Support</a>
+                        <Link to="/home-help-center">Support</Link>
                       </li>
                     </ul>
                   </div>

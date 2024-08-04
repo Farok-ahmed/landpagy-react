@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function RelatedPost() {
   return (
@@ -9,11 +10,11 @@ export default function RelatedPost() {
         <div className="post-item">
           <img src="/images/blog/post2.jpg" alt="Blog Post" />
           <div className="post-content">
-            <a href="#" className="cate-btn">
+            <Link to="/" className="cate-btn">
               Product Update
-            </a>
+            </Link>
             <h4 className="post-title">
-              <a href="blog-single.html">How Landpagy elevated the design.</a>
+              <Link to="/blog-details">How Landpagy elevated the design.</Link>
             </h4>
             <p className="post-para">
               Cup of char brilliant horse play bro bread sloshed lavatory
@@ -21,7 +22,7 @@ export default function RelatedPost() {
             </p>
             <div className="d-flex justify-content-between">
               <div className="post-author">
-                <a href="#" className="auth-name">
+                <a href="/" className="auth-name">
                   <i className="far fa-user-circle"></i> Zain Siphron
                 </a>
               </div>
@@ -42,9 +43,9 @@ export default function RelatedPost() {
               Case Study
             </a>
             <h4 className="post-title">
-              <a href="blog-single.html">
+              <Link to="/blog-details">
                 How Ceros launched Sketch, Photoshop.
-              </a>
+              </Link>
             </h4>
             <p className="post-para">
               Cup of char brilliant horse play bro bread sloshed lavatory

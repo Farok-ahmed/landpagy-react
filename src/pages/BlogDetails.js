@@ -8,6 +8,7 @@ import CommentCard from "../components/Blog/CommentCard";
 import BlogCommentForm from "../components/Blog/BlogCommentForm";
 import PostDetailContent from "../components/Blog/PostDetailContent";
 import PostTags from "../components/Blog/PostTags";
+import RecentPosts from "../components/BlogGrid/RecentPosts";
 
 export default function BlogDetails() {
   return (
@@ -124,61 +125,7 @@ export default function BlogDetails() {
                   </ul>
                 </div>
 
-                <div className="recent-news-widget mb-50">
-                  <h4 className="widget-title">Reacent News</h4>
-                  <div className="news-item">
-                    <img src="/images/blog/news1.png" alt="" />
-                    <div className="news-body">
-                      <a href="#">
-                        <h5 className="news-title">
-                          Is It Worth Buying A Premium Form Builder.
-                        </h5>
-                      </a>
-                      <p className="news-date">
-                        <i className="far fa-calendar-alt"></i>January 14, 2020
-                      </p>
-                    </div>
-                  </div>
-                  <div className="news-item">
-                    <img src="/images/blog/news2.png" alt="" />
-                    <div className="news-body">
-                      <a href="#">
-                        <h5 className="news-title">
-                          10 Classic Summer Vacations
-                        </h5>
-                      </a>
-                      <p className="news-date">
-                        <i className="far fa-calendar-alt"></i>January 14, 2020
-                      </p>
-                    </div>
-                  </div>
-                  <div className="news-item">
-                    <img src="/images/blog/news3.png" alt="" />
-                    <div className="news-body">
-                      <a href="#">
-                        <h5 className="news-title">
-                          How To Easily Add weForms Widget Using Elementor
-                        </h5>
-                      </a>
-                      <p className="news-date">
-                        <i className="far fa-calendar-alt"></i>January 14, 2020
-                      </p>
-                    </div>
-                  </div>
-                  <div className="news-item">
-                    <img src="/images/blog/news4.png" alt="" />
-                    <div className="news-body">
-                      <a href="#">
-                        <h5 className="news-title">
-                          How to Create GDPR Consent Form In WordPress
-                        </h5>
-                      </a>
-                      <p className="news-date">
-                        <i className="far fa-calendar-alt"></i>January 14, 2020
-                      </p>
-                    </div>
-                  </div>
-                </div>
+                <RecentPosts />
 
                 <div className="tag-widget mb-45">
                   <h4 className="widget-title">Tags</h4>

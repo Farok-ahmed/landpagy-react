@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function HelpCenterMenu() {
   return (
@@ -13,7 +14,7 @@ export default function HelpCenterMenu() {
                 </a>
                 <ul className="sub-menu">
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -25,10 +26,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Basics of creating a Land
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -40,10 +41,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Customize your Lands
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -55,10 +56,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Format data in Lands
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -70,10 +71,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Use code and webhooks in Lands
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -85,10 +86,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Other built-in Zap functions
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -100,7 +101,7 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Recently updated
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </li>
@@ -110,7 +111,7 @@ export default function HelpCenterMenu() {
                 </a>
                 <ul className="sub-menu">
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -122,10 +123,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Basics of creating a Land
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -137,10 +138,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Customize your Lands
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -152,10 +153,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Format data in Lands
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -167,10 +168,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Use code and webhooks in Lands
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -182,10 +183,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Other built-in Zap functions
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -197,7 +198,7 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Recently updated
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </li>
@@ -207,7 +208,7 @@ export default function HelpCenterMenu() {
                 </a>
                 <ul className="sub-menu">
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -219,10 +220,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Basics of creating a Land
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -234,10 +235,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Customize your Lands
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -249,10 +250,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Format data in Lands
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -264,10 +265,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Use code and webhooks in Lands
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -279,10 +280,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Other built-in Zap functions
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -294,7 +295,7 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Recently updated
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </li>
@@ -304,7 +305,7 @@ export default function HelpCenterMenu() {
                 </a>
                 <ul className="sub-menu">
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -316,10 +317,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Basics of creating a Land
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -331,10 +332,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Customize your Lands
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -346,10 +347,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Format data in Lands
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -361,10 +362,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Use code and webhooks in Lands
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -376,10 +377,10 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Other built-in Zap functions
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="index.html">
+                    <Link to="/">
                       <img
                         className="before-icon"
                         src="/images/icon/menu.svg"
@@ -391,7 +392,7 @@ export default function HelpCenterMenu() {
                         alt="icon"
                       />
                       Recently updated
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </li>

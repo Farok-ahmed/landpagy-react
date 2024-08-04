@@ -60,9 +60,9 @@ export default function HeaderOne() {
                 </ul>
               </li>
               <li className="nav-item dropdown submenu active">
-                <a href="#" className="nav-link dropdown-toggle">
+                <Link to="/" className="nav-link dropdown-toggle">
                   Pages
-                </a>
+                </Link>
                 <i
                   className="arrow_carrot-right mobile_dropdown_icon"
                   aria-hidden="false"
@@ -78,9 +78,9 @@ export default function HeaderOne() {
                     >
                       {item.submenu ? (
                         <>
-                          <a href="#" className="nav-link">
+                          <Link to="/" className="nav-link">
                             {item.name}
-                          </a>
+                          </Link>
                           <i
                             className="arrow_carrot-right mobile_dropdown_icon"
                             aria-hidden="false"
@@ -105,11 +105,10 @@ export default function HeaderOne() {
                   ))}
                 </ul>
               </li>
-
               <li className="nav-item dropdown submenu mega-menu active">
-                <a href="#" className="nav-link dropdown-toggle">
+                <Link to="/" className="nav-link dropdown-toggle">
                   Elements
-                </a>
+                </Link>
                 <i
                   className="arrow_carrot-right mobile_dropdown_icon"
                   aria-hidden="false"
@@ -118,7 +117,9 @@ export default function HeaderOne() {
                 <ul className="dropdown-menu container">
                   {elementsLinks.container.map((item, index) => (
                     <li key={index} className="nav-item">
-                      <a className="nav-link">{item.name}</a>
+                      <Link to="/" className="nav-link">
+                        {item.name}
+                      </Link>
                       <i
                         className="arrow_carrot-right mobile_dropdown_icon"
                         aria-hidden="false"
@@ -137,11 +138,10 @@ export default function HeaderOne() {
                   ))}
                 </ul>
               </li>
-
               <li className="nav-item dropdown submenu active">
-                <a href="#" className="nav-link dropdown-toggle">
+                <Link to="/" className="nav-link dropdown-toggle">
                   Jobs
-                </a>
+                </Link>
                 <i
                   className="arrow_carrot-right mobile_dropdown_icon"
                   aria-hidden="false"
@@ -166,9 +166,9 @@ export default function HeaderOne() {
                 </ul>
               </li>
               <li className="nav-item dropdown submenu active">
-                <a href="#" className="nav-link dropdown-toggle">
+                <Link to="/" className="nav-link dropdown-toggle">
                   Blog
-                </a>
+                </Link>
                 <i
                   className="arrow_carrot-right mobile_dropdown_icon"
                   aria-hidden="false"
@@ -194,11 +194,11 @@ export default function HeaderOne() {
               </li>
             </ul>
             <div className="right-nav">
-              <a href="#" className="language-bar mr-50">
+              <Link to="/" className="language-bar mr-50">
                 <span className="active">En.</span> <span>Ru</span>
-              </a>
-              <Link to="/signin">Sign in</Link>
-              <Link className="btn btn-red" to="/signup">
+              </Link>
+              <Link to="/sign-in">Sign in</Link>
+              <Link className="btn btn-red" to="/sign-up">
                 Sign Up
               </Link>
             </div>

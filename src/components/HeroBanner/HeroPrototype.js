@@ -20,7 +20,7 @@ export default function HeroPrototype() {
           <img src="/images/home_6/banner-shape5.svg" alt="" />
         </div>
         <div className="shape" data-parallax='{"x":0, "y": 30, "rotateY":0}'>
-          <img src="assets/images/home_6/banner-shape6.png" alt="shapes" />
+          <img src="/images/home_6/banner-shape6.png" alt="shapes" />
         </div>
         <div className="shape">
           <img src="/images/home_6/banner-shape7.png" alt="" />
@@ -29,10 +29,10 @@ export default function HeroPrototype() {
           <img src="/images/home_6/banner-shape8.png" alt="" />
         </div>
         <div className="shape wow fadeIn" data-wow-delay="0.2s">
-          <img src="assets/images/home_6/banner-shape9.svg" alt="shapes" />
+          <img src="/images/home_6/banner-shape9.svg" alt="shapes" />
         </div>
         <div className="shape wow fadeInRight">
-          <img src="assets/images/home_6/banner-shape10.svg" alt="shapes" />
+          <img src="/images/home_6/banner-shape10.svg" alt="shapes" />
         </div>
       </div>
       <div className="container">

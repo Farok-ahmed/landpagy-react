@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function PosBlog() {
   return (
@@ -31,22 +32,22 @@ export default function PosBlog() {
                     alt="Author"
                     className="author-img"
                   />
-                  <a href="blog-single.html" className="author-name">
+                  <Link to="/blog-details" className="author-name">
                     Andrew Millium
-                  </a>
+                  </Link>
                   <span className="date">
                     <i className="icon_calendar"></i>
                     12 Nov, 2021
                   </span>
                 </div>
                 <h5 className="blog-title">
-                  <a href="blog-single.html">
+                  <Link to="/blog-details">
                     Introducing morph and distortion animations.
-                  </a>
+                  </Link>
                 </h5>
-                <a href="blog.html" className="blog-link">
+                <Link to="/blog" className="blog-link">
                   Read more <i className="arrow_carrot-right"></i>
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -64,22 +65,22 @@ export default function PosBlog() {
                     alt="Author"
                     className="author-img"
                   />
-                  <a href="blog-single.html" className="author-name">
+                  <Link to="/blog-details" className="author-name">
                     Andrew Millium
-                  </a>
+                  </Link>
                   <span className="date">
                     <i className="icon_calendar"></i>
                     12 Nov, 2021
                   </span>
                 </div>
                 <h5 className="blog-title">
-                  <a href="blog-single.html">
+                  <Link to="/blog-details">
                     Introducing morph and distortion animations.
-                  </a>
+                  </Link>
                 </h5>
-                <a href="blog.html" className="blog-link">
+                <Link to="/blog" className="blog-link">
                   Read more <i className="arrow_carrot-right"></i>
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -97,22 +98,22 @@ export default function PosBlog() {
                     alt="Author"
                     className="author-img"
                   />
-                  <a href="blog-single.html" className="author-name">
+                  <Link to="/blog-details" className="author-name">
                     Andrew Millium
-                  </a>
+                  </Link>
                   <span className="date">
                     <i className="icon_calendar"></i>
                     12 Nov, 2021
                   </span>
                 </div>
                 <h5 className="blog-title">
-                  <a href="blog-single.html">
+                  <Link to="/blog-details">
                     Introducing morph and distortion animations.
-                  </a>
+                  </Link>
                 </h5>
-                <a href="blog.html" className="blog-link">
+                <Link to="/blog" className="blog-link">
                   Read more <i className="arrow_carrot-right"></i>
-                </a>
+                </Link>
               </div>
             </div>
           </div>

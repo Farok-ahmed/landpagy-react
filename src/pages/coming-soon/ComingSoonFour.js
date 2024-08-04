@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function ComingSoonFour() {
   return (
@@ -49,9 +50,9 @@ export default function ComingSoonFour() {
         <div className="row align-items-center">
           <div className="col-lg-8">
             <div className="comming-soon-inner">
-              <a href="index.html" className="logo">
+              <Link to="/" className="logo">
                 <img src="/images/logo-black.svg" alt="Logo" />
-              </a>
+              </Link>
 
               <h1 className="page-title">Something great is coming soon</h1>
               <p className="title-text">
@@ -76,24 +77,24 @@ export default function ComingSoonFour() {
 
               <ul className="social-list">
                 <li>
-                  <a href="#">
+                  <Link to="/">
                     <i className="fab fa-facebook-f"></i>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#">
+                  <Link to="/">
                     <i className="fab fa-twitter"></i>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#">
+                  <Link to="/">
                     <i className="fab fa-linkedin-in"></i>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#">
+                  <Link to="/">
                     <i className="fab fa-instagram"></i>
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>

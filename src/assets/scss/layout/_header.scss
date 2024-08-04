@@ -52,7 +52,7 @@
   .navbar-collapse {
     &.show {
       .right-nav {
-        .nice-select {
+        .select-placeholder {
           color: $black;
         }
       }
@@ -233,9 +233,9 @@
 
         @include lg {
           border: none;
-          content: '\33';
+          content: "\33";
           display: inline-block;
-          font-family: 'ElegantIcons';
+          font-family: "ElegantIcons";
           margin: 0;
           @include absolute(right -20px);
         }
@@ -255,7 +255,7 @@
 
         @include lg {
           &:before {
-            content: '';
+            content: "";
             @include size(12px);
             @include absolute(top -6px left 40px);
             background: $white;
@@ -297,7 +297,7 @@
             }
 
             &:before {
-              content: '';
+              content: "";
               width: 0;
               height: 1px;
               position: absolute;
@@ -438,7 +438,7 @@
               width: 20%;
 
               > .nav-link {
-                font: 500 18px 'Poppins', sans-serif;
+                font: 500 18px "Poppins", sans-serif;
                 color: #13112d;
                 &:before {
                   display: none;
@@ -547,7 +547,10 @@
 }
 
 .navbar:not(.navbar_fixed) .menu > .nav-item.submenu .dropdown-menu,
-.navbar:not(.navbar_fixed) .menu > .nav-item.submenu.mega-menu .mega-menu-inner {
+.navbar:not(.navbar_fixed)
+  .menu
+  > .nav-item.submenu.mega-menu
+  .mega-menu-inner {
   @include lg {
     margin-top: -15px;
   }
@@ -560,7 +563,12 @@
   }
 }
 
-.menu_one .menu > .nav-item.submenu .dropdown-menu .nav-item.submenu .dropdown-menu {
+.menu_one
+  .menu
+  > .nav-item.submenu
+  .dropdown-menu
+  .nav-item.submenu
+  .dropdown-menu {
   @include lg {
     left: auto;
     right: 100%;
@@ -688,4 +696,54 @@
 .collapsed .menu_toggle .hamburger-cross span:nth-child(2) {
   height: 0%;
   transition-delay: 0.2s;
+}
+
+//Custom Select
+
+.custom-select {
+  position: relative;
+}
+
+.select-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.select-placeholder {
+  color: #ffffff;
+}
+
+.select-options {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  border-radius: 4px;
+  background-color: #fff;
+  max-height: 150px;
+  width: 60px;
+  overflow-y: auto;
+  z-index: 10;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.select-option {
+  cursor: pointer;
+  padding: 5px 15px;
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.select-option:hover {
+  background-color: #f1f1f1;
+}
+
+.select-option.selected {
+  background-color: #e1e1e1;
+  font-weight: 600;
+  color: black;
 }
