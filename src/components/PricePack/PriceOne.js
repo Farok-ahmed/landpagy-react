@@ -1,20 +1,22 @@
 import React from "react";
 
-export default function PriceOne() {
+export default function PriceOne({ hasShapes }) {
   return (
     <section className="choose-plan-area pt-135 pb-140">
-      <div className="bg-shapes">
-        <div className="shape"></div>
-        <div className="shape">
-          <img src="/images/home_2/banner-shape-5.svg" alt="shape" />
+      {hasShapes && (
+        <div className="bg-shapes">
+          <div className="shape"></div>
+          <div className="shape">
+            <img src="/images/home_2/banner-shape-5.svg" alt="shape" />
+          </div>
+          <div className="shape"></div>
+          <div className="shape">
+            <img src="/images/home_2/banner-shape-4.svg" alt="shape" />
+          </div>
+          <div className="shape"></div>
+          <div className="shape"></div>
         </div>
-        <div className="shape"></div>
-        <div className="shape">
-          <img src="/images/home_2/banner-shape-4.svg" alt="shape" />
-        </div>
-        <div className="shape"></div>
-        <div className="shape"></div>
-      </div>
+      )}
       <div className="container">
         <div className="section-title-center">
           <h2 className="wow fadeInUp">Choose Your Plan</h2>

@@ -2,10 +2,14 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { demoLinks, elementsLinks, pagesLinks } from "../../../utils/data";
 
-export default function HeaderOne() {
+export default function HeaderOne({ pricingTwoMenu }) {
   return (
     <header className="header-area">
-      <nav className="navbar navbar-expand-lg menu_three sticky-nav">
+      <nav
+        className={`navbar navbar-expand-lg menu_three sticky-nav ${
+          pricingTwoMenu ? "pricing-menu" : ""
+        }`}
+      >
         <div className="container-fluid">
           <Link className="navbar-brand header_logo" to="/">
             <img className="main_logo" src="/images/logo.svg" alt="logo" />

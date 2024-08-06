@@ -23,7 +23,6 @@ export default function HomeThree() {
       {/* Todo: Counter */}
       <InnovateCounter />
       <FeatureWithImgOne />
-      {/* Todo: Need to fix Slider Issue */}
       <TestimonialSlideThree />
       <CtaTwo />
       <FooterThree />

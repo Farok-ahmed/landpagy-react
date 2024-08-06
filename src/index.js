@@ -20,14 +20,17 @@ import App from "./App";
 import reportWebVitals from "./reportWebVitals";
 import { BrowserRouter } from "react-router-dom";
 import Layout from "./components/Layout/Layout";
+import { ParallaxProvider } from "react-scroll-parallax";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <React.StrictMode>
     <BrowserRouter>
-      <Layout>
-        <App />
-      </Layout>
+      <ParallaxProvider>
+        <Layout>
+          <App />
+        </Layout>
+      </ParallaxProvider>
     </BrowserRouter>
   </React.StrictMode>
 );

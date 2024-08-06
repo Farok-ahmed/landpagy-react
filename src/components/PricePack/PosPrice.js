@@ -1,8 +1,12 @@
 import React from "react";
 
-export default function PosPrice() {
+export default function PosPrice({ hasBG }) {
   return (
-    <section className="choose-plan-area-three pt-135 pb-150">
+    <section
+      className={`choose-plan-area-three ${
+        hasBG ? "bg-price pt-125 pb-140" : "pt-135 pb-150"
+      }`}
+    >
       <div className="container">
         <div className="section-title-center">
           <h2 className="wow fadeInUp">Pick The Plan For You</h2>

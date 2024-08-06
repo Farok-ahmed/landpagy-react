@@ -18,7 +18,7 @@ export default function HomeSc() {
       <AboutVideo />
       <OutstandingFeatures />
       <FeatureFour />
-      <PriceOne />
+      <PriceOne hasShapes={true} />
       <TestimonialsSlideTwo />
       <FaqTwo />
       <CtaOne />
