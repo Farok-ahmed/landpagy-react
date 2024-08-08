@@ -1,6 +1,58 @@
-import React from "react";
-
+import React, { useEffect, useState } from "react";
 export default function DealTab() {
+  const [activeTab, setActiveTab] = useState("#payment-track-one");
+  const [timer, setTimer] = useState(null);
+
+  const tabs = [
+    {
+      id: "#payment-track-one",
+      imgSrc: [
+        "/images/home_3/fast-deal-4.png",
+        "/images/home_3/fast-deal-5.png",
+      ],
+    },
+    {
+      id: "#payment-track-two",
+      imgSrc: [
+        "/images/home_3/fast-deal-6.png",
+        "/images/home_3/fast-deal-7.png",
+      ],
+    },
+    {
+      id: "#payment-track-three",
+      imgSrc: [
+        "/images/home_3/fast-deal-4.png",
+        "/images/home_3/fast-deal-5.png",
+      ],
+    },
+  ];
+
+  const startAutoTabSwitch = () => {
+    const nextTab = () => {
+      setTimer(
+        setTimeout(() => {
+          setActiveTab((prevTab) => {
+            const currentIndex = tabs.findIndex((tab) => tab.id === prevTab);
+            const nextIndex = (currentIndex + 1) % tabs.length;
+            return tabs[nextIndex].id;
+          });
+          nextTab();
+        }, 5000)
+      );
+    };
+    nextTab();
+  };
+
+  useEffect(() => {
+    startAutoTabSwitch();
+    return () => clearTimeout(timer);
+  }, []);
+
+  const handleTabClick = (tabId) => {
+    clearTimeout(timer);
+    setActiveTab(tabId);
+    startAutoTabSwitch();
+  };
   return (
     <section className="deal-fast-area pt-140 pb-140">
       <div className="container">
@@ -17,91 +69,58 @@ export default function DealTab() {
               className="info-card me-lg-5 nav-tabs nav automated-tab"
               role="tablist"
             >
-              <a
-                className="nav-link"
-                aria-selected="false"
-                role="tab"
-                data-bs-toggle="tab"
-                data-bs-target="#payment-track-one"
-                data-wow-delay="0.1s"
-              >
-                <div className="icon">
-                  <img src="/images/home_3/fast-deal-1.svg" alt="icon" />
-                </div>
-                <div className="info-txt">
-                  <h6>Track key events</h6>
-                  <p>Set up key event to track onboarding are maintains here</p>
-                </div>
-                <div className="progress-bar"></div>
-              </a>
-              <a
-                className="nav-link"
-                aria-selected="false"
-                role="tab"
-                data-bs-toggle="tab"
-                data-bs-target="#payment-track-two"
-                data-wow-delay="0.3s"
-              >
-                <div className="icon">
-                  <img src="/images/home_3/fast-deal-2.svg" alt="icon" />
-                </div>
-                <div className="info-txt">
-                  <h6>Track key events</h6>
-                  <p>Set up key event to track onboarding are maintains here</p>
-                </div>
-                <div className="progress-bar"></div>
-              </a>
-              <a
-                aria-selected="false"
-                role="tab"
-                data-bs-toggle="tab"
-                data-bs-target="#payment-track-three"
-                className="nav-link"
-                data-wow-delay="0.5s"
-              >
-                <div className="icon">
-                  <img src="/images/home_3/fast-deal-3.svg" alt="icon" />
-                </div>
-                <div className="info-txt">
-                  <h6>Track key events</h6>
-                  <p>Set up key event to track onboarding are maintains here</p>
-                </div>
-                <div className="progress-bar"></div>
-              </a>
+              {tabs.map((tab, index) => (
+                <a
+                  key={tab.id}
+                  className={`nav-link ${activeTab === tab.id ? "active" : ""}`}
+                  aria-selected={activeTab === tab.id}
+                  role="tab"
+                  href={tab.id}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleTabClick(tab.id);
+                  }}
+                >
+                  <div className="icon">
+                    <img
+                      src={`/images/home_3/fast-deal-${index + 1}.svg`}
+                      alt="Track key events icon"
+                    />
+                  </div>
+                  <div className="info-txt">
+                    <h6>Track key events</h6>
+                    <p>
+                      Set up key events to track onboarding and maintenance
+                      here.
+                    </p>
+                  </div>
+                  <div className="progress-bar"></div>
+                </a>
+              ))}
             </div>
           </div>
           <div className="col-lg-7 ps-lg-0">
             <div className="tab-content">
-              <div
-                className="tab-pane fade"
-                id="payment-track-one"
-                role="tabpanel"
-              >
-                <div className="main-img" data-wow-delay="0.1s">
-                  <img src="/images/home_3/fast-deal-4.png" alt="" />
-                  <img src="/images/home_3/fast-deal-5.png" alt="" />
+              {tabs.map((tab) => (
+                <div
+                  key={tab.id}
+                  className={`tab-pane fade ${
+                    activeTab === tab.id ? "show active" : ""
+                  }`}
+                  id={tab.id.substring(1)}
+                  role="tabpanel"
+                >
+                  <div className="main-img" data-wow-delay="0.1s">
+                    {tab.imgSrc.map((src, idx) => (
+                      <img
+                        key={idx}
+                        src={src}
+                        alt={`Payment track ${idx + 1}`}
+                      />
+                    ))}
+                  </div>
                 </div>
-              </div>
-              <div
-                className="tab-pane fade"
-                id="payment-track-two"
-                role="tabpanel"
-              >
-                <div className="main-img" data-wow-delay="0.1s">
-                  <img src="/images/home_3/fast-deal-6.png" alt="" />
-                  <img src="/images/home_3/fast-deal-7.png" alt="" />
-                </div>
-              </div>
-              <div
-                className="tab-pane fade"
-                id="payment-track-three"
-                role="tabpanel"
-              >
-                <div className="main-img" data-wow-delay="0.1s">
-                  <img src="/images/home_3/fast-deal-4.png" alt="" />
-                  <img src="/images/home_3/fast-deal-5.png" alt="" />
-                </div>
-              </div>
+              ))}
             </div>
           </div>
         </div>

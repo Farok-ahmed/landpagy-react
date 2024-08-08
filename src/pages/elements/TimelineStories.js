@@ -1,5 +1,15 @@
 import React from "react";
+import ElementsLayout from "../../components/Layout/ElementsLayout";
+import ElementsBreadcrumb from "../../components/Layout/ElementsBreadcrumb";
+import AboutHistory from "../../components/About/AboutHistory";
+import OurStory from "../../components/About/OurStory";
 
 export default function TimelineStories() {
-  return <div>TimelineStories</div>;
+  return (
+    <ElementsLayout>
+      <ElementsBreadcrumb title="Our Stories" />
+      <AboutHistory />
+      <OurStory />
+    </ElementsLayout>
+  );
 }

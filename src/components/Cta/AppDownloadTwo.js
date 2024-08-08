@@ -1,10 +1,14 @@
 import React from "react";
 
-export default function AppDownloadTwo() {
+export default function AppDownloadTwo({ hasSpace }) {
   return (
     <section className="app-cta-area">
       <div className="container">
-        <div className="app-cta-bg">
+        <div
+          className={`app-cta-bg ${
+            hasSpace ? "mt-80 mb-80 mt-lg-150 mb-lg-150" : ""
+          }`}
+        >
           <div className="row align-items-center">
             <div className="col-lg-7 wow fadeInDown" data-wow-delay="0.2s">
               <div className="app-cta-content">

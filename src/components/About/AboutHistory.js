@@ -1,12 +1,34 @@
-import React from "react";
+import React, { useRef, useState, useEffect } from "react";
 import Slider from "react-slick";
 
 export default function AboutHistory() {
+  const [slideIndex, setSlideIndex] = useState(0);
+  const sliderRef = useRef(null);
+
+  const calculatePillStyle = () => {
+    if (sliderRef.current) {
+      const sliderWidth = sliderRef.current.innerSlider.list.clientWidth;
+      const slidesToShow = sliderRef.current.innerSlider.props.slidesToShow;
+      const slideWidth = sliderWidth / slidesToShow;
+      const totalSlides = sliderRef.current.innerSlider.list.children.length;
+
+      const pillWidth = 20; // Width of the pill button
+      const newWidth = (slideWidth / sliderWidth) * 100; // Width as a percentage
+      const newLeft = ((slideWidth * slideIndex) / sliderWidth) * 100;
+
+      return {
+        width: `${newWidth}%`,
+        transform: `translateX(${newLeft}%)`,
+      };
+    }
+    return {};
+  };
+
   const slickOptions = {
     speed: 300,
     arrows: false,
     infinite: false,
-    loop: false,
+    loop: true,
     slidesToShow: 3,
     responsive: [
       {
@@ -24,7 +46,12 @@ export default function AboutHistory() {
         },
       },
     ],
+    afterChange: (current) => setSlideIndex(current),
+    beforeChange: (current, next) => setSlideIndex(next),
   };
+  useEffect(() => {
+    // Update the pill style when slideIndex changes
+  }, [slideIndex]);
   return (
     <section className="history-area">
       <div className="container">
@@ -38,130 +65,132 @@ export default function AboutHistory() {
 
         <div className="row">
           <div className="col-lg-12">
-            <Slider {...slickOptions} className="history-wrapper">
-              <div>
-                <div className="history-item">
-                  <div className="item-img">
-                    <img src="/images/about_2/history1.png" alt="" />
-                  </div>
-                  <div className="item-content">
-                    <h4 className="item-title">Birth of a Landpagy startup</h4>
-                    <p className="item-para">
-                      Lorem ipsum, or lipsum as it is sometimes is dummy text
-                      used in laying out printed graphic or web designs.
-                    </p>
-                    <span className="date"> 2013 </span>
-                  </div>
+            <Slider
+              ref={sliderRef}
+              {...slickOptions}
+              className="history-wrapper"
+            >
+              <div className="history-item">
+                <div className="item-img">
+                  <img src="/images/about_2/history1.png" alt="" />
+                </div>
+                <div className="item-content">
+                  <h4 className="item-title">Birth of a Landpagy startup</h4>
+                  <p className="item-para">
+                    Lorem ipsum, or lipsum as it is sometimes is dummy text used
+                    in laying out printed graphic or web designs.
+                  </p>
+                  <span className="date"> 2013 </span>
                 </div>
               </div>
-              <div>
-                <div className="history-item">
-                  <div className="item-img">
-                    <img src="/images/about_2/history3.png" alt="" />
-                  </div>
-                  <div className="item-content">
-                    <h4 className="item-title">Landpagy think about future</h4>
-                    <p className="item-para">
-                      Lorem ipsum, or lipsum as it is sometimes is dummy text
-                      used in laying out printed graphic or web designs.
-                    </p>
-                    <span className="date"> 2016 </span>
-                  </div>
+              <div className="history-item">
+                <div className="item-img">
+                  <img src="/images/about_2/history3.png" alt="" />
+                </div>
+                <div className="item-content">
+                  <h4 className="item-title">Landpagy think about future</h4>
+                  <p className="item-para">
+                    Lorem ipsum, or lipsum as it is sometimes is dummy text used
+                    in laying out printed graphic or web designs.
+                  </p>
+                  <span className="date"> 2016 </span>
                 </div>
               </div>
-              <div>
-                <div className="history-item">
-                  <div className="item-img">
-                    <img src="/images/about_2/history2.png" alt="" />
-                  </div>
-                  <div className="item-content">
-                    <h4 className="item-title">software solution company</h4>
-                    <p className="item-para">
-                      Lorem ipsum, or lipsum as it is sometimes is dummy text
-                      used in laying out printed graphic or web designs.
-                    </p>
-                    <span className="date"> 2018 </span>
-                  </div>
+              <div className="history-item">
+                <div className="item-img">
+                  <img src="/images/about_2/history2.png" alt="" />
+                </div>
+                <div className="item-content">
+                  <h4 className="item-title">software solution company</h4>
+                  <p className="item-para">
+                    Lorem ipsum, or lipsum as it is sometimes is dummy text used
+                    in laying out printed graphic or web designs.
+                  </p>
+                  <span className="date"> 2018 </span>
                 </div>
               </div>
-              <div>
-                <div className="history-item">
-                  <div className="item-img">
-                    <img src="/images/about_2/history1.png" alt="" />
-                  </div>
-                  <div className="item-content">
-                    <h4 className="item-title">Birth of a Landpagy startup</h4>
-                    <p className="item-para">
-                      Lorem ipsum, or lipsum as it is sometimes is dummy text
-                      used in laying out printed graphic or web designs.
-                    </p>
-                    <span className="date"> 2019 </span>
-                  </div>
+              <div className="history-item">
+                <div className="item-img">
+                  <img src="/images/about_2/history1.png" alt="" />
+                </div>
+                <div className="item-content">
+                  <h4 className="item-title">Birth of a Landpagy startup</h4>
+                  <p className="item-para">
+                    Lorem ipsum, or lipsum as it is sometimes is dummy text used
+                    in laying out printed graphic or web designs.
+                  </p>
+                  <span className="date"> 2019 </span>
                 </div>
               </div>
-              <div>
-                <div className="history-item">
-                  <div className="item-img">
-                    <img src="/images/about_2/history3.png" alt="" />
-                  </div>
-                  <div className="item-content">
-                    <h4 className="item-title">Landpagy think about future</h4>
-                    <p className="item-para">
-                      Lorem ipsum, or lipsum as it is sometimes is dummy text
-                      used in laying out printed graphic or web designs.
-                    </p>
-                    <span className="date"> 2020 </span>
-                  </div>
+              <div className="history-item">
+                <div className="item-img">
+                  <img src="/images/about_2/history3.png" alt="" />
+                </div>
+                <div className="item-content">
+                  <h4 className="item-title">Landpagy think about future</h4>
+                  <p className="item-para">
+                    Lorem ipsum, or lipsum as it is sometimes is dummy text used
+                    in laying out printed graphic or web designs.
+                  </p>
+                  <span className="date"> 2020 </span>
+                </div>
+              </div>{" "}
+              <div className="history-item">
+                <div className="item-img">
+                  <img src="/images/about_2/history2.png" alt="" />
+                </div>
+                <div className="item-content">
+                  <h4 className="item-title">software solution company</h4>
+                  <p className="item-para">
+                    Lorem ipsum, or lipsum as it is sometimes is dummy text used
+                    in laying out printed graphic or web designs.
+                  </p>
+                  <span className="date"> 2021 </span>
                 </div>
               </div>
-              <div>
-                {" "}
-                <div className="history-item">
-                  <div className="item-img">
-                    <img src="/images/about_2/history2.png" alt="" />
-                  </div>
-                  <div className="item-content">
-                    <h4 className="item-title">software solution company</h4>
-                    <p className="item-para">
-                      Lorem ipsum, or lipsum as it is sometimes is dummy text
-                      used in laying out printed graphic or web designs.
-                    </p>
-                    <span className="date"> 2021 </span>
-                  </div>
+              <div className="history-item">
+                <div className="item-img">
+                  <img src="/images/about_2/history1.png" alt="" />
+                </div>
+                <div className="item-content">
+                  <h4 className="item-title">software solution company</h4>
+                  <p className="item-para">
+                    Lorem ipsum, or lipsum as it is sometimes is dummy text used
+                    in laying out printed graphic or web designs.
+                  </p>
+                  <span className="date"> 2022 </span>
                 </div>
               </div>
-              <div>
-                <div className="history-item">
-                  <div className="item-img">
-                    <img src="/images/about_2/history1.png" alt="" />
-                  </div>
-                  <div className="item-content">
-                    <h4 className="item-title">software solution company</h4>
-                    <p className="item-para">
-                      Lorem ipsum, or lipsum as it is sometimes is dummy text
-                      used in laying out printed graphic or web designs.
-                    </p>
-                    <span className="date"> 2022 </span>
-                  </div>
+              <div className="history-item">
+                <div className="item-img">
+                  <img src="/images/about_2/history2.png" alt="" />
+                </div>
+                <div className="item-content">
+                  <h4 className="item-title">software solution company</h4>
+                  <p className="item-para">
+                    Lorem ipsum, or lipsum as it is sometimes is dummy text used
+                    in laying out printed graphic or web designs.
+                  </p>
+                  <span className="date"> 2023 </span>
                 </div>
               </div>
-              <div>
-                <div className="history-item">
-                  <div className="item-img">
-                    <img src="/images/about_2/history2.png" alt="" />
-                  </div>
-                  <div className="item-content">
-                    <h4 className="item-title">software solution company</h4>
-                    <p className="item-para">
-                      Lorem ipsum, or lipsum as it is sometimes is dummy text
-                      used in laying out printed graphic or web designs.
-                    </p>
-                    <span className="date"> 2023 </span>
-                  </div>
+              <div className="history-item">
+                <div className="item-img">
+                  <img src="/images/about_2/history1.png" alt="" />
+                </div>
+                <div className="item-content">
+                  <h4 className="item-title">software solution company</h4>
+                  <p className="item-para">
+                    Lorem ipsum, or lipsum as it is sometimes is dummy text used
+                    in laying out printed graphic or web designs.
+                  </p>
+                  <span className="date"> 2023 </span>
                 </div>
               </div>
             </Slider>
-            <div className="history-scrollbar"></div>
+            <div className="history-scrollbar">
+              <div className="ui-handle" style={calculatePillStyle()}></div>
+            </div>
           </div>
         </div>
       </div>

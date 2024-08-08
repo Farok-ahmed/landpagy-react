@@ -45,58 +45,60 @@ export default function TestimonialBilling() {
           </div>
         </div>
 
-        <div id="billing-testimonial" className="position-relative pb-80">
-          <Swiper {...swiperOptions}>
-            <SwiperSlide>
-              <div className="testimonial-content">
-                <div className="testimonial-img">
-                  <img src="/images/home_8/testimonial-img1.png" alt="" />
+        <div id="billing-testimonial">
+          <div className="position-relative">
+            <Swiper {...swiperOptions} className="pb-80">
+              <SwiperSlide>
+                <div className="testimonial-content">
+                  <div className="testimonial-img">
+                    <img src="/images/home_8/testimonial-img1.png" alt="" />
+                  </div>
+                  <div className="testimonial-text">
+                    <p className="author-text">
+                      “Having a billing system that lets you stay nimble to
+                      respond to customers' needs is really critical. Stripe
+                      gives you that flexibility. It's something we wish we had
+                      years before.”
+                    </p>
+                    <p className="author-name">Jaylon Levin</p>
+                  </div>
                 </div>
-                <div className="testimonial-text">
-                  <p className="author-text">
-                    “Having a billing system that lets you stay nimble to
-                    respond to customers' needs is really critical. Stripe gives
-                    you that flexibility. It's something we wish we had years
-                    before.”
-                  </p>
-                  <p className="author-name">Jaylon Levin</p>
+              </SwiperSlide>
+              <SwiperSlide>
+                <div className="testimonial-content">
+                  <div className="testimonial-img">
+                    <img src="/images/home_8/testimonial-img2.png" alt="" />
+                  </div>
+                  <div className="testimonial-text">
+                    <p className="author-text">
+                      “Having a billing system that lets you stay nimble to
+                      respond to customers' needs is really critical. Stripe
+                      gives you that flexibility. It's something we wish we had
+                      years before.”
+                    </p>
+                    <p className="author-name">Juhan Ahamed</p>
+                  </div>
                 </div>
-              </div>
-            </SwiperSlide>
-            <SwiperSlide>
-              <div className="testimonial-content">
-                <div className="testimonial-img">
-                  <img src="/images/home_8/testimonial-img2.png" alt="" />
+              </SwiperSlide>
+              <SwiperSlide>
+                <div className="testimonial-content">
+                  <div className="testimonial-img">
+                    <img src="/images/home_8/testimonial-img1.png" alt="" />
+                  </div>
+                  <div className="testimonial-text">
+                    <p className="author-text">
+                      “Having a billing system that lets you stay nimble to
+                      respond to customers' needs is really critical. Stripe
+                      gives you that flexibility. It's something we wish we had
+                      years before.”
+                    </p>
+                    <p className="author-name">Jaylon Levin</p>
+                  </div>
                 </div>
-                <div className="testimonial-text">
-                  <p className="author-text">
-                    “Having a billing system that lets you stay nimble to
-                    respond to customers' needs is really critical. Stripe gives
-                    you that flexibility. It's something we wish we had years
-                    before.”
-                  </p>
-                  <p className="author-name">Juhan Ahamed</p>
-                </div>
-              </div>
-            </SwiperSlide>
-            <SwiperSlide>
-              <div className="testimonial-content">
-                <div className="testimonial-img">
-                  <img src="/images/home_8/testimonial-img1.png" alt="" />
-                </div>
-                <div className="testimonial-text">
-                  <p className="author-text">
-                    “Having a billing system that lets you stay nimble to
-                    respond to customers' needs is really critical. Stripe gives
-                    you that flexibility. It's something we wish we had years
-                    before.”
-                  </p>
-                  <p className="author-name">Jaylon Levin</p>
-                </div>
-              </div>
-            </SwiperSlide>
-          </Swiper>
-          <div className="swiper-pagination"></div>
+              </SwiperSlide>
+              <div className="three swiper-pagination"></div>
+            </Swiper>
+          </div>
         </div>
       </div>
     </section>

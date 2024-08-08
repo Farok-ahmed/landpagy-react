@@ -1,7 +1,8 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 
 export default function CloudTestimonial() {
-  const [activeUser, setActiveUser] = useState("user1");
+  const [activeTab, setActiveTab] = useState("user1");
+  const [timer, setTimer] = useState(null);
 
   const users = [
     {
@@ -62,6 +63,29 @@ export default function CloudTestimonial() {
     },
   ];
 
+  const startAutoTabSwitch = () => {
+    const nextTab = (index) => {
+      setTimer(
+        setTimeout(() => {
+          setActiveTab(users[(index + 1) % users.length].id);
+          nextTab((index + 1) % users.length);
+        }, 5000)
+      );
+    };
+    nextTab(users.findIndex((user) => user.id === activeTab));
+  };
+
+  useEffect(() => {
+    startAutoTabSwitch();
+    return () => clearTimeout(timer);
+  }, []);
+
+  const handleTabClick = (tabId) => {
+    clearTimeout(timer);
+    setActiveTab(tabId);
+    startAutoTabSwitch();
+  };
+
   return (
     <section className="cloud-testimonial-area pt-125">
       <div className="container">
@@ -104,7 +128,7 @@ export default function CloudTestimonial() {
                 <button
                   key={index}
                   className={`nav-link ${
-                    activeUser === user.id ? "active" : ""
+                    activeTab === user.id ? "active" : ""
                   }`}
                   id={`${user.id}-tab`}
                   data-bs-toggle="tab"
@@ -112,8 +136,8 @@ export default function CloudTestimonial() {
                   type="button"
                   role="tab"
                   aria-controls={user.id}
-                  aria-selected={activeUser === user.id}
-                  onClick={() => setActiveUser(user.id)}
+                  aria-selected={activeTab === user.id}
+                  onClick={() => handleTabClick(user.id)}
                 >
                   <img
                     src={`/images/home_9/users/${user.logo}`}
@@ -129,11 +153,11 @@ export default function CloudTestimonial() {
                 <div
                   key={index}
                   className={`tab-pane fade ${
-                    activeUser === user.id ? "show active" : ""
+                    activeTab === user.id ? "show active" : ""
                   }`}
                   id={user.id}
                   role="tabpanel"
-                  aria-labelledby={`${user.id}-tab`}
+                  aria-labelledby={`${user.id}`}
                 >
                   <div className="user-content">
                     <div className="progress-bar"></div>
@@ -159,16 +183,16 @@ export default function CloudTestimonial() {
                 <button
                   key={index}
                   className={`nav-link ${
-                    activeUser === user.id ? "active" : ""
+                    activeTab === user.id ? "active" : ""
                   }`}
-                  id={`${user.id}-tab`}
+                  id={`${user.id}`}
                   data-bs-toggle="tab"
                   data-bs-target={`#${user.id}`}
                   type="button"
                   role="tab"
                   aria-controls={user.id}
-                  aria-selected={activeUser === user.id}
-                  onClick={() => setActiveUser(user.id)}
+                  aria-selected={activeTab === user.id}
+                  onClick={() => handleTabClick(user.id)}
                 >
                   <img
                     src={`/images/home_9/users/${user.logo}`}

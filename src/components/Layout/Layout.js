@@ -5,6 +5,7 @@ import { useLocation } from "react-router-dom";
 export default function Layout({ children }) {
   const [isVisible, setIsVisible] = useState(false);
   const location = useLocation();
+
   // Function to handle scroll to top
   const scrollToTop = () => {
     window.scrollTo({

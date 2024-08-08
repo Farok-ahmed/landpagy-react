@@ -542,13 +542,14 @@ Contact Page CSS
   }
 }
 
-.tippy-box[data-theme~='tooltip'] {
+.tippy-box {
   font-size: 12px;
   color: #5d5d66;
   max-width: 173px;
   border-radius: rem(10px);
   background-color: $white;
   top: 0;
+  padding: 5px 10px;
   border: 1px solid #fff;
 
   @include pseudo(bottom -12px left 50%) {
@@ -578,11 +579,13 @@ Contact Page CSS
   }
 }
 
-.tippy-box[data-theme~='tooltip'][data-placement^='top'] > .tippy-arrow::before {
+.tippy-box[data-theme~="tooltip"][data-placement^="top"]
+  > .tippy-arrow::before {
   border-top-color: #ffffff;
 }
 
-.tippy-box[data-theme~='tooltip'][data-placement^='bottom'] > .tippy-arrow::before {
+.tippy-box[data-theme~="tooltip"][data-placement^="bottom"]
+  > .tippy-arrow::before {
   border-bottom-color: #ffffff;
 }
 
@@ -710,7 +713,7 @@ Contact Page Two CSS
       position: relative;
       z-index: 1;
       &:before {
-        content: '';
+        content: "";
         box-shadow: 0px 2px 6px 0px rgba(0, 0, 0, 0.1);
         position: absolute;
         width: 100%;
@@ -905,7 +908,8 @@ Contact Page Two CSS
     border-radius: 6px;
     .item-icon {
       img {
-        filter: invert(34%) sepia(97%) saturate(1550%) hue-rotate(331deg) brightness(101%) contrast(85%);
+        filter: invert(34%) sepia(97%) saturate(1550%) hue-rotate(331deg)
+          brightness(101%) contrast(85%);
       }
     }
     .item-title {

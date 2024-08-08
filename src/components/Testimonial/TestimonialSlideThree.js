@@ -1,6 +1,34 @@
 import React from "react";
 import Slider from "react-slick";
 
+const SlickArrowLeft = ({ currentSlide, slideCount, ...props }) => (
+  <button
+    type="button"
+    aria-hidden="true"
+    aria-disabled={currentSlide === 0 ? true : false}
+    {...props}
+    className={
+      "slick-prev slick-arrow" + (currentSlide === 0 ? " slick-disabled" : "")
+    }
+  >
+    <i className="arrow_left slick-arrow"></i>
+  </button>
+);
+const SlickArrowRight = ({ currentSlide, slideCount, ...props }) => (
+  <button
+    {...props}
+    className={
+      "slick-next slick-arrow" +
+      (currentSlide === slideCount - 1 ? " slick-disabled" : "")
+    }
+    aria-hidden="true"
+    aria-disabled={currentSlide === slideCount - 1 ? true : false}
+    type="button"
+  >
+    Next
+  </button>
+);
+
 export default function TestimonialSlideThree() {
   const slickOptions = {
     dots: false,
@@ -22,12 +50,12 @@ export default function TestimonialSlideThree() {
     ],
     prevArrow: (
       <button type="button">
-        <i class="arrow_left slick-arrow"></i>
+        <i className="arrow_left slick-arrow"></i>
       </button>
     ),
     nextArrow: (
       <button type="button">
-        <i class="arrow_right slick-arrow"></i>
+        <i className="arrow_right slick-arrow"></i>
       </button>
     ),
   };

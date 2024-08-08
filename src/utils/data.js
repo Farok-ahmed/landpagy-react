@@ -83,7 +83,7 @@ const elementsLinks = {
       submenu: [
         { name: "Testimonials", link: "/testimonials" },
         { name: "Video", link: "/videos" },
-        { name: "Contact Form", link: "/contact-form" },
+        { name: "Contact Form", link: "/contact-forms" },
         { name: "Process", link: "/process" },
       ],
     },

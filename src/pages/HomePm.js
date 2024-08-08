@@ -28,7 +28,6 @@ export default function HomePm() {
       <FeatureThree />
       <WorkFlowTwo />
       <IntegrationOne />
-      {/* Todo: Swiper Active */}
       <TestimonialSlideOne />
       <FaqOne />
       <NewsLetter />

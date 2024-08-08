@@ -14,12 +14,12 @@ export default function TestimonialSlideFour() {
     slidesToScroll: 1,
     prevArrow: (
       <button type="button" className="slick-prev">
-        <i class="arrow_left"></i>
+        <i className="arrow_left"></i>
       </button>
     ),
     nextArrow: (
       <button type="button" className="slick-next">
-        <i class="arrow_right"></i>
+        <i className="arrow_right"></i>
       </button>
     ),
   };

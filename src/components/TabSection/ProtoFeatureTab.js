@@ -1,6 +1,6 @@
-import React, { useEffect, useRef } from "react";
+import React from "react";
 
-const Features = () => {
+const ProtoFeatureTab = () => {
   return (
     <section className="features-area-13 pt-135 pb-120">
       <div className="container">
@@ -158,4 +158,4 @@ const Features = () => {
   );
 };
 
-export default Features;
+export default ProtoFeatureTab;

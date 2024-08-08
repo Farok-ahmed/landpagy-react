@@ -11,13 +11,13 @@ export default function BlogSlider() {
     infinite: true,
     slidesToScroll: 3,
     prevArrow: (
-      <button type="button" class="slick-prev">
-        <i class="arrow_left"></i>
+      <button type="button" className="slick-prev">
+        <i className="arrow_left"></i>
       </button>
     ),
     nextArrow: (
-      <button type="button" class="slick-next">
-        <i class="arrow_right"></i>
+      <button type="button" className="slick-next">
+        <i className="arrow_right"></i>
       </button>
     ),
     responsive: [

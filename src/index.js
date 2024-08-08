@@ -1,5 +1,10 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
+import App from "./App";
+import reportWebVitals from "./reportWebVitals";
+import { BrowserRouter } from "react-router-dom";
+import Layout from "./components/Layout/Layout";
+import { ParallaxProvider } from "react-scroll-parallax";
 
 // Styles must use direct files imports
 import "swiper/css";
@@ -10,17 +15,14 @@ import "slick-carousel/slick/slick-theme.css";
 
 // Bootstrap Bundle JS
 import "bootstrap/dist/js/bootstrap.bundle.min";
+import "./assets/css/scale.css";
 import "./assets/css/fontawesome.min.css";
 import "./assets/css/elegant-icons.min.css";
 import "./assets/css/bootstrap.min.css";
 import "./assets/css/animate.min.css";
 import "./assets/scss/style.scss";
 import "./assets/css/responsive.css";
-import App from "./App";
-import reportWebVitals from "./reportWebVitals";
-import { BrowserRouter } from "react-router-dom";
-import Layout from "./components/Layout/Layout";
-import { ParallaxProvider } from "react-scroll-parallax";
+import "glightbox/dist/css/glightbox.min.css";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(

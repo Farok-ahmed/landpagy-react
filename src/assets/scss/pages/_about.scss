@@ -267,10 +267,7 @@
     width: 100%;
   }
 
-  .ui-state-active,
-  .ui-state-hover,
-  .ui-state-focus,
-  .ui-slider-handle {
+  .ui-handle {
     display: block;
     width: 90px;
     height: 15px;
@@ -282,6 +279,7 @@
     position: absolute;
     transition: all 0.1s ease;
   }
+
   span {
     &:focus {
       border: none;
@@ -310,7 +308,6 @@
 .history-item {
   cursor: pointer;
   transition: transform 1s ease;
-  transform: translateX(2vw);
 
   &.slick-active {
     transform: translateX(0vw);
