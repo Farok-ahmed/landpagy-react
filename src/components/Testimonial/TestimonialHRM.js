@@ -1,11 +1,19 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { SwiperSlide, Swiper } from "swiper/react";
 import { Navigation } from "swiper/modules";
+import GLightbox from "glightbox";
 
 export default function TestimonialHRM() {
+  useEffect(() => {
+    // eslint-disable-next-line
+    let lightbox = GLightbox({
+      selector: ".play-btn",
+      touchNavigation: true,
+      loop: false,
+    });
+  }, []);
   const swiperOptions = {
     loop: true,
-    navigation: true,
     modules: [Navigation],
     navigation: {
       nextEl: ".swiper-button-next",
@@ -57,7 +65,6 @@ export default function TestimonialHRM() {
               />
               <a
                 className="play-btn"
-                data-fancybox
                 href="https://www.youtube.com/watch?v=8Q1OPYfTJ1c"
               >
                 <i className="fas fa-play"></i>
@@ -86,7 +93,7 @@ export default function TestimonialHRM() {
                         className="author-logo"
                       />
                     </div>
-                    <a className="check-more" href="#">
+                    <a className="check-more" href="/">
                       Check more collaboration in 2021
                     </a>
                   </div>
@@ -111,7 +118,7 @@ export default function TestimonialHRM() {
                         className="author-logo"
                       />
                     </div>
-                    <a className="check-more" href="#">
+                    <a className="check-more" href="/">
                       Check more collaboration in 2021
                     </a>
                   </div>
@@ -136,13 +143,12 @@ export default function TestimonialHRM() {
                         className="author-logo"
                       />
                     </div>
-                    <a className="check-more" href="#">
+                    <a className="check-more" href="/">
                       Check more collaboration in 2021
                     </a>
                   </div>
                 </SwiperSlide>
               </Swiper>
-
               <div className="slider-navigation">
                 <div className="swiper-button-prev">
                   <i className="arrow_left"></i>

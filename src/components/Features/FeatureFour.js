@@ -1,50 +1,39 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function FeatureFour() {
+  // Parallax instances for each shape
+  const shape1Parallax = useParallax({
+    translateX: [-50, 0, "easeInQuad"],
+    translateY: [20, 0, "easeInQuad"],
+    rotateZ: [500, 0, "easeInQuad"],
+  });
+
+  const shape2Parallax = useParallax({
+    translateX: [50, 0, "easeInQuad"],
+    translateY: [-20, 0, "easeInQuad"],
+    rotateZ: 0,
+  });
   return (
     <section className="features-area-ten pt-150">
       <div className="bg-shapes">
-        <div className="shapes">
-          <img
-            data-parallax='{"x":-50, "y": 20, "rotateZ":500}'
-            src="/images/home_2/object2.svg"
-            alt="Object"
-          />
+        <div className="shapes" ref={shape1Parallax.ref}>
+          <img src="/images/home_2/object2.svg" alt="Object" />
         </div>
-        <div className="shapes">
-          <img
-            data-parallax='{"x":50, "y": -20, "rotateZ":0}'
-            src="/images/home_2/object1.svg"
-            alt="Object"
-          />
+        <div className="shapes" ref={shape2Parallax.ref}>
+          <img src="/images/home_2/object1.svg" alt="Object" />
         </div>
-        <div className="shapes">
-          <img
-            data-parallax='{"x":-50, "y": 20, "rotateZ":500}'
-            src="/images/home_2/object2.svg"
-            alt="Object"
-          />
+        <div className="shapes" ref={shape1Parallax.ref}>
+          <img src="/images/home_2/object2.svg" alt="Object" />
         </div>
-        <div className="shapes">
-          <img
-            data-parallax='{"x":-50, "y": 20, "rotateZ":500}'
-            src="/images/home_2/object2.svg"
-            alt="Object"
-          />
+        <div className="shapes" ref={shape1Parallax.ref}>
+          <img src="/images/home_2/object2.svg" alt="Object" />
         </div>
-        <div className="shapes">
-          <img
-            data-parallax='{"x":50, "y": -20, "rotateZ":0}'
-            src="/images/home_2/object1.svg"
-            alt="Object"
-          />
+        <div className="shapes" ref={shape2Parallax.ref}>
+          <img src="/images/home_2/object1.svg" alt="Object" />
         </div>
-        <div className="shapes">
-          <img
-            data-parallax='{"x":-50, "y": 20, "rotateZ":500}'
-            src="/images/home_2/object2.svg"
-            alt="Object"
-          />
+        <div className="shapes" ref={shape1Parallax.ref}>
+          <img src="/images/home_2/object2.svg" alt="Object" />
         </div>
       </div>
       <div className="container">

@@ -1,6 +1,12 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function HeroBannerFour() {
+  const shapeParallax = useParallax({
+    translateX: [0, 200, "easeInQuad"],
+    translateY: [0, -100, "easeOutQuad"],
+    rotate: 0,
+  });
   return (
     <section className="banner-area-3" id="banner_animation">
       <div className="banner-shape">
@@ -57,10 +63,7 @@ export default function HeroBannerFour() {
             alt=""
           />
         </div>
-        <div
-          data-parallax='{"x":200, "y": -100, "rotateY":0}'
-          className="shape"
-        >
+        <div ref={shapeParallax.ref} className="shape">
           <img src="/images/home_3/bird.png" alt="" />
         </div>
         <div className="shape">

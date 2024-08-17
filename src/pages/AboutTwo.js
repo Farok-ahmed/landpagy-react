@@ -12,7 +12,6 @@ export default function AboutTwo() {
   return (
     <ElementsLayout>
       <AboutTwoHero />
-      {/* Todo: History Slider Progress bar */}
       <AboutHistory />
       <AwardArea />
       <StatisticsGrid />

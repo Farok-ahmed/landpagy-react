@@ -1,50 +1,61 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function HeroCloud() {
+  // Parallax instances
+  const shape1Parallax = useParallax({
+    translateX: [0, 50, "easeInQuad"],
+    translateY: [0, 70, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape2Parallax = useParallax({
+    translateX: [0, -50, "easeInQuad"],
+    translateY: [0, -40, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape3Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [0, 30, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape4Parallax = useParallax({
+    translateX: [0, 60, "easeInQuad"],
+    translateY: [0, 60, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape5Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [0, -70, "easeInQuad"],
+    rotateY: 0,
+  });
   return (
     <section className="cloud-banner-area pt-160 pb-130">
       <div className="container position-relative">
         <div className="bg-shapes">
-          <div className="shape">
-            <img
-              data-parallax='{"x":50, "y":70, "rotateY":0}'
-              src="/images/home_9/shapes/shape1.svg"
-              alt=""
-            />
+          <div className="shape" ref={shape1Parallax.ref}>
+            <img src="/images/home_9/shapes/shape1.svg" alt="Shape 1" />
+          </div>
+          <div className="shape" ref={shape2Parallax.ref}>
+            <img src="/images/home_9/shapes/shape2.svg" alt="Shape 2" />
+          </div>
+          <div className="shape" ref={shape3Parallax.ref}>
+            <img src="/images/home_9/shapes/shape3.svg" alt="Shape 3" />
+          </div>
+          <div className="shape" ref={shape4Parallax.ref}>
+            <img src="/images/home_9/shapes/shape4.svg" alt="Shape 4" />
+          </div>
+          <div className="shape" ref={shape5Parallax.ref}>
+            <img src="/images/home_9/shapes/shape5.svg" alt="Shape 5" />
           </div>
           <div className="shape">
-            <img
-              data-parallax='{"x":-50, "y":-40, "rotateY":0}'
-              src="/images/home_9/shapes/shape2.svg"
-              alt=""
-            />
+            <img src="/images/home_9/shapes/shape6.svg" alt="Shape 6" />
           </div>
           <div className="shape">
-            <img
-              data-parallax='{"x":0, "y":30, "rotateY":0}'
-              src="/images/home_9/shapes/shape3.svg"
-              alt=""
-            />
-          </div>
-          <div className="shape">
-            <img
-              data-parallax='{"x":60, "y":60, "rotateY":0}'
-              src="/images/home_9/shapes/shape4.svg"
-              alt=""
-            />
-          </div>
-          <div className="shape">
-            <img
-              data-parallax='{"x":0, "y":-70, "rotateY":0}'
-              src="/images/home_9/shapes/shape5.svg"
-              alt=""
-            />
-          </div>
-          <div className="shape">
-            <img src="/images/home_9/shapes/shape6.svg" alt="" />
-          </div>
-          <div className="shape">
-            <img src="/images/home_9/shapes/shape7.svg" alt="" />
+            <img src="/images/home_9/shapes/shape7.svg" alt="Shape 7" />
           </div>
         </div>
         <div className="row">

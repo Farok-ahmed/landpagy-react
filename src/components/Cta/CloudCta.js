@@ -1,29 +1,60 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function CloudCta() {
+  // Parallax instances
+  const shape1Parallax = useParallax({
+    translateX: [0, 50, "easeInQuad"],
+    translateY: [0, 70, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape2Parallax = useParallax({
+    translateX: [0, -50, "easeInQuad"],
+    translateY: [0, -40, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape3Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [0, 30, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape4Parallax = useParallax({
+    translateX: [0, 60, "easeInQuad"],
+    translateY: [0, 60, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape5Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [0, -70, "easeInQuad"],
+    rotateY: 0,
+  });
   return (
     <section className="cloud-cta-area bg-blue-light pt-130 pb-140">
       <div className="bg-shapes">
-        <div
-          className="shape"
-          data-parallax='{"x":0, "y":0, "rotateY":100}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x":0, "y":0, "rotateY":200}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x":0, "y":0, "rotateY":300}'
-        ></div>
-        <div className="shape" data-parallax='{"x":-80, "y":0, "rotateY":0}'>
-          <img src="./assets/images/home_9/shapes/shape12.svg" alt="" />
+        <div className="shape" ref={shape1Parallax.ref}>
+          <img src="/images/home_9/shapes/shape1.svg" alt="Shape 1" />
         </div>
-        <div className="shape" data-parallax='{"x":-80, "y":0, "rotateY":0}'>
-          <img src="./assets/images/home_9/shapes/shape13.svg" alt="" />
+        <div className="shape" ref={shape2Parallax.ref}>
+          <img src="/images/home_9/shapes/shape2.svg" alt="Shape 2" />
+        </div>
+        <div className="shape" ref={shape3Parallax.ref}>
+          <img src="/images/home_9/shapes/shape3.svg" alt="Shape 3" />
+        </div>
+        <div className="shape" ref={shape4Parallax.ref}>
+          <img src="/images/home_9/shapes/shape4.svg" alt="Shape 4" />
+        </div>
+        <div className="shape" ref={shape5Parallax.ref}>
+          <img src="/images/home_9/shapes/shape5.svg" alt="Shape 5" />
         </div>
         <div className="shape">
-          <img src="./assets/images/home_9/shapes/shape14.svg" alt="" />
+          <img src="/images/home_9/shapes/shape6.svg" alt="Shape 6" />
+        </div>
+        <div className="shape">
+          <img src="/images/home_9/shapes/shape7.svg" alt="Shape 7" />
         </div>
       </div>
       <div className="container">

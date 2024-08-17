@@ -1,5 +1,6 @@
 import React from "react";
 import Slider from "react-slick";
+import CountUp from "react-countup";
 export default function StatisticsGrid() {
   const slickOptions = {
     dots: true,
@@ -20,15 +21,36 @@ export default function StatisticsGrid() {
                 <div className="col-7">
                   <Slider {...slickOptions} className="statistics-slider h-100">
                     <div className="widget-content widget-1">
-                      <h1 className="counter">15,000</h1>
+                      <h1 className="counter">
+                        <CountUp
+                          start={0}
+                          end={15000}
+                          delay={1}
+                          duration={2.5}
+                        />
+                      </h1>
                       <p>We employ 15,000 people around the world</p>
                     </div>
                     <div className="widget-content widget-1">
-                      <h1 className="counter">10,000</h1>
+                      <h1 className="counter">
+                        <CountUp
+                          start={0}
+                          end={10000}
+                          delay={1}
+                          duration={2.5}
+                        />
+                      </h1>
                       <p>We employ 15,000 people around the world</p>
                     </div>
                     <div className="widget-content widget-1">
-                      <h1 className="counter">25,000</h1>
+                      <h1 className="counter">
+                        <CountUp
+                          start={0}
+                          end={25000}
+                          delay={1}
+                          duration={2.5}
+                        />
+                      </h1>
                       <p>We employ 15,000 people around the world</p>
                     </div>
                   </Slider>
@@ -49,7 +71,9 @@ export default function StatisticsGrid() {
               data-wow-delay="0.2s"
             >
               <div className="widget-content widget-2">
-                <h1 className="counter">125</h1>
+                <h1 className="counter">
+                  <CountUp start={0} end={125} delay={1} duration={2.5} />
+                </h1>
                 <p>Our colleagues come from 125 different countries</p>
               </div>
             </div>
@@ -64,7 +88,9 @@ export default function StatisticsGrid() {
                   data-wow-delay="0.1s"
                 >
                   <div className="widget-content widget-3">
-                    <h1 className="counter">75</h1>
+                    <h1 className="counter">
+                      <CountUp start={0} end={75} delay={1} duration={2.5} />
+                    </h1>
                     <p>More than 75 years in business</p>
                   </div>
                 </div>
@@ -75,7 +101,9 @@ export default function StatisticsGrid() {
                   data-wow-delay="0.3s"
                 >
                   <div className="widget-content widget-4">
-                    <h1 className="counter">450</h1>
+                    <h1 className="counter">
+                      <CountUp start={0} end={450} delay={1} duration={2.5} />
+                    </h1>
                     <p>450 branches worldwide</p>
                   </div>
                 </div>
@@ -86,7 +114,9 @@ export default function StatisticsGrid() {
                   data-wow-delay="0.5s"
                 >
                   <div className="widget-content widget-5">
-                    <h1 className="counter">25</h1>
+                    <h1 className="counter">
+                      <CountUp start={0} end={25} delay={1} duration={2.5} />
+                    </h1>
                     <p>We are present in 25 markets</p>
                   </div>
                 </div>
@@ -118,7 +148,9 @@ export default function StatisticsGrid() {
                 className="widget-content widget-7"
                 style={{ background: "url(/images/about_2/statistic3.png)" }}
               >
-                <h1 className="counter">35</h1>
+                <h1 className="counter">
+                  <CountUp start={0} end={35} delay={1} duration={2.5} />
+                </h1>
                 <p>
                   Among the top 35 largest companies listed on the United States
                   Stock Exchange
@@ -141,7 +173,9 @@ export default function StatisticsGrid() {
                 </div>
                 <div className="col-7">
                   <div className="widget-content widget-8">
-                    <h1 className="counter">2</h1>
+                    <h1 className="counter">
+                      <CountUp start={0} end={2} delay={1} duration={2.5} />
+                    </h1>
                     <p>We’re listed on two of Asia’s largest stock exchanges</p>
                   </div>
                 </div>

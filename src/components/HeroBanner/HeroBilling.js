@@ -1,7 +1,31 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { useParallax } from "react-scroll-parallax";
 
 export default function HeroBilling() {
+  const shape1Parallax = useParallax({
+    translateX: [-20, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape2Parallax = useParallax({
+    translateX: [-30, 0, "easeInQuad"],
+    translateY: [0, 0],
+    rotateY: 0,
+  });
+
+  const shape3Parallax = useParallax({
+    translateX: [30, 0, "easeInQuad"],
+    translateY: [0, 0],
+    rotateY: 0,
+  });
+
+  const shape4Parallax = useParallax({
+    translateX: [20, 0, "easeInQuad"],
+    translateY: [0, 0],
+    rotateY: 0,
+  });
   return (
     <section className="billing-banner-area bg-feta pt-140 pb-140">
       <div className="bg-shapes">
@@ -16,35 +40,35 @@ export default function HeroBilling() {
           <img src="/images/home_8/icons/Poly2.svg" alt="" />
         </div>
         <div className="shape wow fadeInLeft" data-wow-delay="0.2s">
-          <img src="/images/home_8/icons/logo1.svg" alt="" />
+          <img src="/images/home_8/icons/logo1.svg" alt="Logo 1" />
           <img
             src="/images/home_8/icons/shape1.svg"
-            alt=""
-            data-parallax='{"x":-20, "y": 0, "rotateY":0}'
+            alt="Shape 1"
+            ref={shape1Parallax.ref}
           />
         </div>
         <div className="shape wow fadeInLeft" data-wow-delay="0.2s">
-          <img src="/images/home_8/icons/logo2.svg" alt="" />
+          <img src="/images/home_8/icons/logo2.svg" alt="Logo 2" />
           <img
             src="/images/home_8/icons/shape2.svg"
-            alt=""
-            data-parallax='{"x":-30, "y": 0, "rotateY":0}'
+            alt="Shape 2"
+            ref={shape2Parallax.ref}
           />
         </div>
         <div className="shape wow fadeInRight" data-wow-delay="0.2s">
-          <img src="/images/home_8/icons/logo3.svg" alt="" />
+          <img src="/images/home_8/icons/logo3.svg" alt="Logo 3" />
           <img
             src="/images/home_8/icons/shape3.svg"
-            alt=""
-            data-parallax='{"x":30, "y": 0, "rotateY":0}'
+            alt="Shape 3"
+            ref={shape3Parallax.ref}
           />
         </div>
         <div className="shape wow fadeInRight" data-wow-delay="0.2s">
-          <img src="/images/home_8/icons/logo4.svg" alt="" />
+          <img src="/images/home_8/icons/logo4.svg" alt="Logo 4" />
           <img
             src="/images/home_8/icons/shape4.svg"
-            alt=""
-            data-parallax='{"x":20, "y": 0, "rotateY":0}'
+            alt="Shape 4"
+            ref={shape4Parallax.ref}
           />
         </div>
         <div className="shape">

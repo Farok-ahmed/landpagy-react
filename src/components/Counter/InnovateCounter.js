@@ -1,4 +1,5 @@
 import React from "react";
+import CountUp from "react-countup";
 
 export default function InnovateCounter() {
   return (
@@ -27,7 +28,10 @@ export default function InnovateCounter() {
               <div className="col-md-3 col-6">
                 <div className="count-item">
                   <h3>
-                    <span className="counter">80</span>+
+                    <span className="counter">
+                      <CountUp start={0} end={80} delay={1} duration={2.5} />
+                    </span>
+                    +
                   </h3>
                   <p>
                     Team <br />
@@ -38,7 +42,11 @@ export default function InnovateCounter() {
               <div className="col-md-3 col-6">
                 <div className="count-item">
                   <h3>
-                    <span className="counter">17</span>+
+                    <span className="counter">
+                      {" "}
+                      <CountUp start={0} end={17} delay={1} duration={2.5} />
+                    </span>
+                    +
                   </h3>
                   <p>
                     Amazing <br />
@@ -49,7 +57,10 @@ export default function InnovateCounter() {
               <div className="col-md-3 col-6">
                 <div className="count-item">
                   <h3>
-                    <span className="counter">100</span>+
+                    <span className="counter">
+                      <CountUp start={0} end={100} delay={1} duration={2.5} />
+                    </span>
+                    +
                   </h3>
                   <p>
                     Happy <br />
@@ -60,7 +71,10 @@ export default function InnovateCounter() {
               <div className="col-md-3 col-6">
                 <div className="count-item">
                   <h3>
-                    <span className="counter">160</span>+
+                    <span className="counter">
+                      <CountUp start={0} end={160} delay={1} duration={2.5} />
+                    </span>
+                    +
                   </h3>
                   <p>
                     Countries <br />

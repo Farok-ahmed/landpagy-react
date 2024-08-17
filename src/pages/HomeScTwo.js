@@ -20,7 +20,6 @@ export default function HomeThree() {
       <PortFolioWithFilter />
       <ClientThree />
       <WorkFlowThree />
-      {/* Todo: Counter */}
       <InnovateCounter />
       <FeatureWithImgOne />
       <TestimonialSlideThree />

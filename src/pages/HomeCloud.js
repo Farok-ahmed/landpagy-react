@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import HeaderOne from "../components/Layout/Header/HeaderOne";
 import HeroCloud from "../components/HeroBanner/HeroCloud";
 import CloudService from "../components/Service/CloudService";
@@ -11,10 +11,38 @@ import CloudCounter from "../components/Counter/CloudCounter";
 import CloudCta from "../components/Cta/CloudCta";
 
 export default function HomeCloud() {
+  useEffect(() => {
+    const handleScroll = () => {
+      const offset = window.scrollY + window.innerHeight;
+      const animatables = document.querySelectorAll(".animatable");
+
+      if (animatables.length === 0) {
+        window.removeEventListener("scroll", handleScroll);
+      }
+
+      animatables.forEach((animatable) => {
+        if (
+          animatable.getBoundingClientRect().top +
+            animatable.clientHeight -
+            20 <
+          offset
+        ) {
+          animatable.classList.remove("animatable");
+          animatable.classList.add("animatedes");
+        }
+      });
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    handleScroll(); // Trigger the animation check on mount
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
   return (
     <div>
       <HeaderOne />
-      {/* Todo: Need to fix parallax */}
       <HeroCloud />
       <CloudService />
       <CloudFeature />

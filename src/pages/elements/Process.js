@@ -11,7 +11,6 @@ export default function Process() {
   return (
     <ElementsLayout>
       <ElementsBreadcrumb title="Take Control Of Your Business Precess" />
-      {/* Todo Add Counter */}
       <ProcessSteps />
       <HiringProcess />
       <VerticalProcess />

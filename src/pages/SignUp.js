@@ -1,7 +1,13 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { useParallax } from "react-scroll-parallax";
 
 export default function SignUp() {
+  const parallaxOne = useParallax({
+    translateX: [0, -30, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: 0,
+  });
   return (
     <section className="sign-up-wrapper overflow-hidden pt-215 pb-165">
       <div className="container">
@@ -10,10 +16,7 @@ export default function SignUp() {
             <div className="shape">
               <img src="/images/signup/shape2.svg" alt="Shape" />
             </div>
-            <div
-              className="shape"
-              data-parallax='{"x":-30, "y": 0, "rotateY":0}'
-            >
+            <div className="shape" ref={parallaxOne}>
               <img src="/images/signup/shape3.svg" alt="Shape" />
             </div>
             <div className="shape">

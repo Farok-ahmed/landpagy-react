@@ -1,31 +1,50 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function FooterPrototype() {
+  const kiteParallax = useParallax({
+    translateX: [0, 100, "easeInQuad"],
+    translateY: [0, -100, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const womenParallax = useParallax({
+    translateX: [0, 100, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const leafParallax = useParallax({
+    translateX: [0, 100, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: 0,
+  });
   return (
     <footer className="footer-proto footer-common bg-black">
       <div className="bg-shapes">
         <div className="shape">
           <img
-            data-parallax='{"x":100, "y": -100, "rotateY":0}'
             src="/images/home_6/kite.svg"
-            alt="Shape"
+            alt="Kite"
+            ref={kiteParallax.ref}
           />
         </div>
         <div className="shape">
           <img
-            data-parallax='{"x":100, "y": 0, "rotateY":0}'
             src="/images/home_6/women.svg"
-            alt="Shape"
+            alt="Women"
+            ref={womenParallax.ref}
           />
         </div>
         <div className="shape">
           <img
-            data-parallax='{"x":100, "y": 0, "rotateY":0}'
             src="/images/home_6/leaf.svg"
-            alt="Shape"
+            alt="Leaf"
+            ref={leafParallax.ref}
           />
         </div>
       </div>
+
       <div className="footer-top">
         <div className="container">
           <div className="row">

@@ -19,6 +19,7 @@ import "./assets/css/scale.css";
 import "./assets/css/fontawesome.min.css";
 import "./assets/css/elegant-icons.min.css";
 import "./assets/css/bootstrap.min.css";
+import "glightbox/dist/css/glightbox.min.css";
 import "./assets/css/animate.min.css";
 import "./assets/scss/style.scss";
 import "./assets/css/responsive.css";

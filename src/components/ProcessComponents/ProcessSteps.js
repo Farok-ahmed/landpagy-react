@@ -1,4 +1,5 @@
 import React from "react";
+import CountUp from "react-countup";
 
 export default function ProcessSteps() {
   return (
@@ -33,7 +34,10 @@ export default function ProcessSteps() {
                 </div>
                 <div className="meta">
                   <p className="percent">
-                    <span className="counter">26.4</span>%
+                    <span className="counter">
+                      <CountUp start={0} end={26} delay={1} duration={2.5} />
+                    </span>
+                    %
                   </p>
                   <p className="label">of applicants pass</p>
                 </div>
@@ -71,7 +75,10 @@ export default function ProcessSteps() {
                 </div>
                 <div className="meta">
                   <p className="percent">
-                    <span className="counter">7.4</span>%
+                    <span className="counter">
+                      <CountUp start={0} end={7} delay={1} duration={2.5} />
+                    </span>
+                    %
                   </p>
                   <p className="label">of applicants pass</p>
                 </div>
@@ -147,7 +154,10 @@ export default function ProcessSteps() {
                 </div>
                 <div className="meta">
                   <p className="percent">
-                    <span className="counter">3.2</span>%
+                    <span className="counter">
+                      <CountUp start={0} end={3} delay={1} duration={2.5} />
+                    </span>
+                    %
                   </p>
                   <p className="label">of applicants pass</p>
                 </div>
@@ -185,7 +195,10 @@ export default function ProcessSteps() {
                 </div>
                 <div className="meta">
                   <p className="percent">
-                    <span className="counter">3.0</span>%
+                    <span className="counter">
+                      <CountUp start={0} end={3} delay={1} duration={2.5} />
+                    </span>
+                    %
                   </p>
                   <p className="label">of applicants pass</p>
                 </div>

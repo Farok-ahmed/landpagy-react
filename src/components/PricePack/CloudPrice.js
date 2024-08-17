@@ -1,6 +1,43 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function CloudPrice() {
+  const shape1Parallax = useParallax({
+    translateX: [-20, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape2Parallax = useParallax({
+    translateX: [20, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape3Parallax = useParallax({
+    translateX: [30, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape4Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [20, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape5Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [30, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape6Parallax = useParallax({
+    translateX: [30, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
   return (
     <section className="cloud-pricing-area bg-gray pt-130 pb-140">
       <div className="container">
@@ -41,44 +78,44 @@ export default function CloudPrice() {
                 </div>
                 <div className="shape">
                   <img
-                    data-parallax='{"x":-20, "y":0, "rotateY":0}'
                     src="/images/home_9/shapes/shape11-1.svg"
                     alt="Shape"
+                    ref={shape1Parallax.ref}
                   />
                 </div>
                 <div className="shape">
                   <img
-                    data-parallax='{"x":20, "y":0, "rotateY":0}'
                     src="/images/home_9/shapes/shape11-2.svg"
                     alt="Shape"
+                    ref={shape2Parallax.ref}
                   />
                 </div>
                 <div className="shape">
                   <img
-                    data-parallax='{"x":30, "y":0, "rotateY":0}'
                     src="/images/home_9/shapes/shape11-3.svg"
                     alt="Shape"
+                    ref={shape3Parallax.ref}
                   />
                 </div>
                 <div className="shape">
                   <img
-                    data-parallax='{"x":0, "y":20, "rotateY":0}'
                     src="/images/home_9/shapes/shape11-4.svg"
                     alt="Shape"
+                    ref={shape4Parallax.ref}
                   />
                 </div>
                 <div className="shape">
                   <img
-                    data-parallax='{"x":0, "y":30, "rotateY":0}'
                     src="/images/home_9/shapes/shape11-5.svg"
                     alt="Shape"
+                    ref={shape5Parallax.ref}
                   />
                 </div>
                 <div className="shape">
                   <img
-                    data-parallax='{"x":30, "y":0, "rotateY":0}'
                     src="/images/home_9/shapes/shape11-6.svg"
                     alt="Shape"
+                    ref={shape6Parallax.ref}
                   />
                 </div>
               </div>

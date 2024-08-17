@@ -1,32 +1,53 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function FooterThree() {
+  const kiteParallax = useParallax({
+    translateX: [0, 100, "easeInQuad"],
+    translateY: [0, -100, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const womenParallax = useParallax({
+    translateX: [0, 100, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const leafParallax = useParallax({
+    translateX: [0, 100, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: 0,
+  });
   return (
     <footer className="footer-software-2 footer-common bg-black">
       <div className="bg-shapes">
         <div className="shape">
           <img
-            data-parallax='{"x":100, "y": -100, "rotateY":0}'
             src="/images/home_6/kite.svg"
-            alt="Shape"
+            alt="Kite"
+            ref={kiteParallax.ref}
           />
         </div>
         <div className="shape">
           <img
-            data-parallax='{"x":100, "y": 0, "rotateY":0}'
             src="/images/home_6/women.svg"
-            alt="Shape"
+            alt="Women"
+            ref={womenParallax.ref}
           />
         </div>
         <div className="shape">
           <img
-            data-parallax='{"x":100, "y": 0, "rotateY":0}'
             src="/images/home_5/icons/leaf.svg"
-            alt="Shape"
+            alt="Leaf"
+            ref={leafParallax.ref}
           />
         </div>
         <div className="shape">
-          <img src=".//images/home_7/shapes/footer-shape.svg" alt="" />
+          <img
+            src="/images/home_7/shapes/footer-shape.svg"
+            alt="Footer Shape"
+          />
         </div>
       </div>
       <div className="footer-top">

@@ -1,4 +1,5 @@
 import React from "react";
+import CountUp from "react-countup";
 
 export default function AboutCounter() {
   return (
@@ -8,7 +9,12 @@ export default function AboutCounter() {
           <div className="col-sm-6 col-lg-3 mt-8 mt-lg-0">
             <div className="counter-item">
               <span className="text-red font-semi-bold">Launched in April</span>
-              <h2 className="counter">2009</h2>
+              <div className="counter-number">
+                <h2 className="counter">
+                  <CountUp start={0} end={2009} delay={1} duration={2.5} />
+                </h2>
+              </div>
+
               <span className="text-black">remote from day one</span>
             </div>
           </div>
@@ -18,7 +24,9 @@ export default function AboutCounter() {
                 Our product powers
               </span>
               <div className="counter-number">
-                <h2 className="counter">32005</h2>
+                <h2 className="counter">
+                  <CountUp start={0} end={32005} delay={1} duration={2.5} />
+                </h2>
                 <span>+</span>
               </div>
               <span className="text-black">customer-facing teams</span>
@@ -30,7 +38,9 @@ export default function AboutCounter() {
                 We serve customers in
               </span>
               <div className="counter-number">
-                <h2 className="counter">3000</h2>
+                <h2 className="counter">
+                  <CountUp start={0} end={3000} delay={1} duration={2.5} />{" "}
+                </h2>
                 <span>+</span>
               </div>
               <span className="text-black">Company</span>
@@ -42,7 +52,9 @@ export default function AboutCounter() {
                 Trusted By
               </span>
               <div className="counter-number">
-                <h2 className="counter">3000</h2>
+                <h2 className="counter">
+                  <CountUp start={0} end={3000} delay={1} duration={2.5} />
+                </h2>
                 <span>+</span>
               </div>
               <span className="text-black">Company</span>

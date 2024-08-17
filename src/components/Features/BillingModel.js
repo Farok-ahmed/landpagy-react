@@ -1,6 +1,13 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function BillingModel() {
+  // Parallax instance for the image
+  const shapeParallax = useParallax({
+    translateX: [0, 0, "easeInQuad"], // No movement on the X axis
+    translateY: [0, 30, "easeInQuad"], // Moves the shape from 0 to 30 on the Y axis
+    rotateY: 0,
+  });
   return (
     <section className="billing-features-2 pt-120 pb-170">
       <div className="container">
@@ -78,12 +85,8 @@ export default function BillingModel() {
                 <div className="shape">
                   <img src="/images/home_8/shape/shape2.svg" alt="Shape" />
                 </div>
-                <div className="shape">
-                  <img
-                    data-parallax='{"x":0, "y": 30, "rotateY":0}'
-                    src="/images/home_8/shape/shape1.svg"
-                    alt="Shape"
-                  />
+                <div className="shape" ref={shapeParallax.ref}>
+                  <img src="/images/home_8/shape/shape1.svg" alt="Shape" />
                 </div>
               </div>
               <img

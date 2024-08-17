@@ -1,29 +1,48 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { useParallax } from "react-scroll-parallax";
 
 export default function FooterPos() {
+  const kiteParallax = useParallax({
+    translateX: [0, 100, "easeInQuad"],
+    translateY: [0, -200, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const womenParallax = useParallax({
+    translateX: [0, 100, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const leafParallax = useParallax({
+    translateX: [0, 100, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
   return (
     <footer className="footer-pos footer-software footer-hrm bg-aqua pt-120">
       <div className="bg-shapes">
         <div className="shape">
           <img
-            data-parallax='{"x":100, "y": -200, "rotateY":0}'
             src="/images/home_5/icons/kite.svg"
-            alt="Shape"
+            alt="Kite"
+            ref={kiteParallax.ref}
           />
         </div>
         <div className="shape">
           <img
-            data-parallax='{"x":100, "y": 0, "rotateY":0}'
             src="/images/home_5/icons/women.svg"
-            alt="Shape"
+            alt="Women"
+            ref={womenParallax.ref}
           />
         </div>
         <div className="shape">
           <img
-            data-parallax='{"x":100, "y": 0, "rotateY":0}'
             src="/images/home_5/icons/leaf.svg"
-            alt="Shape"
+            alt="Leaf"
+            ref={leafParallax.ref}
           />
         </div>
       </div>

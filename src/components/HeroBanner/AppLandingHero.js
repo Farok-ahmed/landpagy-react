@@ -1,6 +1,56 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function AppLandingHero() {
+  // Parallax instances for each shape
+  const shape1Parallax = useParallax({
+    translateX: [-20, 0, "easeInQuad"],
+    translateY: [20, 0, "easeInQuad"],
+    rotateY: 0, // No rotation
+  });
+
+  const shape2Parallax = useParallax({
+    translateX: [30, 0, "easeInQuad"],
+    translateY: [-30, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape3Parallax = useParallax({
+    translateX: [-40, 0, "easeInQuad"],
+    translateY: [40, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape4Parallax = useParallax({
+    translateX: [-50, 0, "easeInQuad"],
+    translateY: [-50, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape5Parallax = useParallax({
+    translateX: [-25, 0, "easeInQuad"],
+    translateY: [-25, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape6Parallax = useParallax({
+    translateX: [35, 0, "easeInQuad"],
+    translateY: [-35, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape7Parallax = useParallax({
+    translateX: [-45, 0, "easeInQuad"],
+    translateY: [45, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
+  const shape8Parallax = useParallax({
+    translateX: [-55, 0, "easeInQuad"],
+    translateY: [-55, 0, "easeInQuad"],
+    rotateY: 0,
+  });
+
   return (
     <section className="app-banner-area pt-140 pb-20">
       <div className="bg-shapes">
@@ -43,38 +93,14 @@ export default function AppLandingHero() {
             </defs>
           </svg>
         </div>
-        <div
-          className="shape"
-          data-parallax='{"x":-20, "y": 20, "rotateY":0}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x":30, "y": -30, "rotateY":0}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x":-40, "y": 40, "rotateY":0}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x":-50, "y": -50, "rotateY":0}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x":-25, "y": -25, "rotateY":0}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x":35, "y": -35, "rotateY":0}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x":-45, "y": 45, "rotateY":0}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x":-55, "y": -55, "rotateY":0}'
-        ></div>
+        <div className="shape" ref={shape1Parallax.ref}></div>
+        <div className="shape" ref={shape2Parallax.ref}></div>
+        <div className="shape" ref={shape3Parallax.ref}></div>
+        <div className="shape" ref={shape4Parallax.ref}></div>
+        <div className="shape" ref={shape5Parallax.ref}></div>
+        <div className="shape" ref={shape6Parallax.ref}></div>
+        <div className="shape" ref={shape7Parallax.ref}></div>
+        <div className="shape" ref={shape8Parallax.ref}></div>
       </div>
       <div className="container">
         <div className="row align-items-center flex-column-reverse flex-md-row">

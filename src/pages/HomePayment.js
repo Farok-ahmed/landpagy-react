@@ -19,7 +19,6 @@ export default function HomePayment() {
       <HeroBannerFour />
       <AboutPayment />
       <ServiceOne />
-      {/* Todo: Tab Animation */}
       <DealTab />
       <AppDownload />
       <IntegrationTwo />
@@ -27,7 +26,6 @@ export default function HomePayment() {
       <TestimonialSlideFour />
       <FaqTab />
       <NewsLetterTwo />
-      {/* Todo: Need to fix select plugin */}
       <FooterPayment />
     </div>
   );

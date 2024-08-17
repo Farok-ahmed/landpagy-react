@@ -1,14 +1,27 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function ProtoCta() {
+  // Parallax instances
+  const shape1Parallax = useParallax({
+    translateX: [-10, 0],
+    translateY: [0, 0],
+    rotateY: 0,
+  });
+
+  const shape2Parallax = useParallax({
+    translateX: [10, 0],
+    translateY: [0, 0],
+    rotateY: 0,
+  });
   return (
     <section className="cta-area-7 pt-80 pb-80 wow fadeInUp">
       <div className="bg-shapes">
-        <div data-parallax='{"x":-10, "y": 0, "rotateY":0}' className="shape">
-          <img src="/images/home_6/cta-shape2.png" alt="" />
+        <div className="shape" ref={shape1Parallax.ref}>
+          <img src="/images/home_6/cta-shape2.png" alt="Shape 1" />
         </div>
-        <div data-parallax='{"x":10, "y": 0, "rotateY":0}' className="shape">
-          <img src="/images/home_6/cta-shape3.png" alt="" />
+        <div className="shape" ref={shape2Parallax.ref}>
+          <img src="/images/home_6/cta-shape3.png" alt="Shape 2" />
         </div>
       </div>
       <div className="container">

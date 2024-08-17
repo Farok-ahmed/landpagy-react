@@ -17,7 +17,6 @@ export default function HomeHRM() {
     <div>
       <HeaderOne />
       <HeroHRM />
-      {/* Todo: Video Gallery */}
       <TestimonialHRM />
       <FeatureHRM />
       <IntegrationHRM />

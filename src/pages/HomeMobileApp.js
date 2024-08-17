@@ -18,12 +18,10 @@ export default function HomeMobileApp() {
       <HeaderOne />
       <AppLandingHero />
       <AppFeature />
-      {/* Todo: Active Video */}
       <AppVideo />
       <AppHowItWorks />
       <AppPrice />
       <AppTestimonial />
-      {/* Todo: Active Counter */}
       <AppCounter />
       <BlogSlider />
       <AppDownloadTwo />

@@ -1,6 +1,15 @@
-import React from "react";
+import React, { useEffect } from "react";
+import GLightbox from "glightbox";
 
 export default function HelpDoc() {
+  useEffect(() => {
+    // eslint-disable-next-line
+    let lightbox = GLightbox({
+      selector: ".play-buttons",
+      touchNavigation: true,
+      loop: false,
+    });
+  }, []);
   return (
     <section className="block-area section-padding-xl">
       <div className="container">
@@ -36,11 +45,11 @@ export default function HelpDoc() {
             <div className="block-item-wrapper">
               <div className="block-article">
                 <div className="block-icon">
-                  <img src="/images/shape/shape17.svg" alt="Image" />
+                  <img src="/images/shape/shape17.svg" alt="Shape" />
                 </div>
                 <div className="block-text">
                   <h4>
-                    <a href="#">How to getting started with Landpagy</a>
+                    <a href="/">How to getting started with Landpagy</a>
                   </h4>
                   <div className="meta-teg">
                     <span>product guide</span>
@@ -49,84 +58,84 @@ export default function HelpDoc() {
               </div>
               <div className="block-article">
                 <div className="block-icon">
-                  <img src="/images/shape/shape17.svg" alt="Image" />
+                  <img src="/images/shape/shape17.svg" alt="Shape" />
                 </div>
                 <div className="block-text">
                   <h4>
-                    <a href="#">How to use code and webhooks?</a>
+                    <a href="/">How to use code and webhooks?</a>
                   </h4>
                   <div className="meta-teg">
                     <span>Help doc</span>
                     <span>
-                      <a href="#">Create Lands</a>
+                      <a href="/">Create Lands</a>
                     </span>
                   </div>
                 </div>
               </div>
               <div className="block-article">
                 <div className="block-icon">
-                  <img src="/images/shape/shape17.svg" alt="Image" />
+                  <img src="/images/shape/shape17.svg" alt="Shape" />
                 </div>
                 <div className="block-text">
                   <h4>
-                    <a href="#">
+                    <a href="/">
                       How do you Understand tasks at the same time?
                     </a>
                   </h4>
                   <div className="meta-teg">
                     <span>Help doc</span>
                     <span>
-                      <a href="#">Manage Lands</a>
+                      <a href="/">Manage Lands</a>
                     </span>
                   </div>
                 </div>
               </div>
               <div className="block-article">
                 <div className="block-icon">
-                  <img src="/images/shape/shape17.svg" alt="Image" />
+                  <img src="/images/shape/shape17.svg" alt="Shape" />
                 </div>
                 <div className="block-text">
                   <h4>
-                    <a href="#">
+                    <a href="/">
                       How do you identify key concepts in research?
                     </a>
                   </h4>
                   <div className="meta-teg">
                     <span>Help doc</span>
                     <span>
-                      <a href="#">Create Lands</a>
+                      <a href="/">Create Lands</a>
                     </span>
                   </div>
                 </div>
               </div>
               <div className="block-article">
                 <div className="block-icon">
-                  <img src="/images/shape/shape17.svg" alt="Image" />
+                  <img src="/images/shape/shape17.svg" alt="Shape" />
                 </div>
                 <div className="block-text">
                   <h4>
-                    <a href="#">What is a lands management system?</a>
+                    <a href="/">What is a lands management system?</a>
                   </h4>
                   <div className="meta-teg">
                     <span>Help doc</span>
                     <span>
-                      <a href="#">Manage Lands</a>
+                      <a href="/">Manage Lands</a>
                     </span>
                   </div>
                 </div>
               </div>
               <div className="block-article">
                 <div className="block-icon">
-                  <img src="/images/shape/shape17.svg" alt="Image" />
+                  <img src="/images/shape/shape17.svg" alt="Shape" />
                 </div>
                 <div className="block-text">
                   <h4>
-                    <a href="#">How to getting started with Landpagy</a>
+                    <a href="/">How to getting started with Landpagy</a>
                   </h4>
                   <div className="meta-teg">
                     <span>Help doc</span>
                     <span>
-                      <a href="#">Account & Billing</a>
+                      <a href="/">Account & Billing</a>
                     </span>
                   </div>
                 </div>

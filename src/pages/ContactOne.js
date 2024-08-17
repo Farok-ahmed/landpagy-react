@@ -9,7 +9,6 @@ export default function ContactOne() {
     <ElementsLayout>
       <ContactOneHero />
       <ContactWidgets />
-      {/* Todo: Map Active */}
       <ContactMap />
     </ElementsLayout>
   );

@@ -1,4 +1,5 @@
-import React from 'react'
+import React from "react";
+import CountUp from "react-countup";
 
 export default function AppCounter() {
   return (
@@ -13,7 +14,10 @@ export default function AppCounter() {
                 alt="Icon"
               />
               <p className="item-amout">
-                <span className="counter">22</span>k +
+                <span className="counter">
+                  <CountUp start={0} end={22} delay={1} duration={2.5} />
+                </span>
+                k +
               </p>
               <p className="item-title">Active Users</p>
             </div>
@@ -26,7 +30,11 @@ export default function AppCounter() {
                 alt="Icon"
               />
               <p className="item-amout">
-                <span className="counter">22</span>k +
+                <span className="counter">
+                  {" "}
+                  <CountUp start={0} end={22} delay={1} duration={2.5} />
+                </span>
+                k +
               </p>
               <p className="item-title">Total Download</p>
             </div>
@@ -39,7 +47,10 @@ export default function AppCounter() {
                 alt="Icon"
               />
               <p className="item-amout">
-                <span className="counter">22</span>k +
+                <span className="counter">
+                  <CountUp start={0} end={22} delay={1} duration={2.5} />
+                </span>
+                k +
               </p>
               <p className="item-title">Customars</p>
             </div>
@@ -52,7 +63,9 @@ export default function AppCounter() {
                 alt="Icon"
               />
               <p className="item-amout">
-                <span className="counter">130</span>
+                <span className="counter">
+                  <CountUp start={0} end={130} delay={1} duration={2.5} />
+                </span>
               </p>
               <p className="item-title">Team Members</p>
             </div>

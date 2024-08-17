@@ -1,6 +1,15 @@
-import React from "react";
+import React, { useEffect } from "react";
+import GLightbox from "glightbox";
 
 export default function AppVideo() {
+  useEffect(() => {
+    // eslint-disable-next-line
+    let lightbox = GLightbox({
+      selector: ".play-btn",
+      touchNavigation: true,
+      loop: false,
+    });
+  }, []);
   return (
     <section className="app-video-area">
       <div className="container">
@@ -9,7 +18,6 @@ export default function AppVideo() {
             <div className="app-video-wrapp">
               <a
                 className="play-btn"
-                data-fancybox=""
                 href="https://www.youtube.com/watch?v=eNrCEqucHb4"
               >
                 <i className="fas fa-play"></i>

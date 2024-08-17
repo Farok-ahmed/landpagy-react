@@ -1,7 +1,17 @@
-import React from "react";
+import React, { useEffect } from "react";
+import { Link } from "react-router-dom";
 import Slider from "react-slick";
+import GLightbox from "glightbox";
 
 export default function AboutVideo() {
+  useEffect(() => {
+    // eslint-disable-next-line
+    let lightbox = GLightbox({
+      selector: ".play-btn",
+      touchNavigation: true,
+      loop: false,
+    });
+  }, []);
   var settings = {
     dots: true,
     arrows: false,
@@ -25,14 +35,13 @@ export default function AboutVideo() {
                     src="/images/home_2/user-slide.png"
                     alt=""
                   />
-                  <a
+                  <Link
                     className="play-btn"
-                    data-fancybox
-                    href="https://www.youtube.com/watch?v=xcJtL7QggTI"
+                    to="https://www.youtube.com/watch?v=xcJtL7QggTI"
                   >
                     {" "}
                     <i className="fas fa-play"></i>
-                  </a>
+                  </Link>
                   <div className="smile-icon">
                     <img src="/images/home_2/smile.png" alt="" />
                   </div>
@@ -55,14 +64,13 @@ export default function AboutVideo() {
                     src="/images/home_2/user-slide.png"
                     alt=""
                   />
-                  <a
+                  <Link
                     className="play-btn"
-                    data-fancybox
-                    href="https://www.youtube.com/watch?v=xcJtL7QggTI"
+                    to="https://www.youtube.com/watch?v=xcJtL7QggTI"
                   >
                     {" "}
                     <i className="fas fa-play"></i>
-                  </a>
+                  </Link>
                   <div className="smile-icon">
                     <img src="/images/home_2/smile.png" alt="" />
                   </div>
@@ -85,14 +93,13 @@ export default function AboutVideo() {
                     src="/images/home_2/user-slide.png"
                     alt=""
                   />
-                  <a
+                  <Link
                     className="play-btn"
-                    data-fancybox
-                    href="https://www.youtube.com/watch?v=xcJtL7QggTI"
+                    to="https://www.youtube.com/watch?v=xcJtL7QggTI"
                   >
                     {" "}
                     <i className="fas fa-play"></i>
-                  </a>
+                  </Link>
                   <div className="smile-icon">
                     <img src="/images/home_2/smile.png" alt="" />
                   </div>
@@ -112,9 +119,9 @@ export default function AboutVideo() {
           </div>
           <div className="row-item wow fadeInUp">
             <h3>Trusted by more than 8,000 business in 140 countries.</h3>
-            <a className="btn" href="">
+            <Link className="btn" to="/testimonials">
               Meet our coustomers
-            </a>
+            </Link>
             <div className="row justify-content-center mt-lg-80 mt-60">
               <div className="col-md-4">
                 <div

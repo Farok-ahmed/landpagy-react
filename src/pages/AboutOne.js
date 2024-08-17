@@ -15,7 +15,6 @@ export default function AboutOne() {
     <div>
       <HeaderOne />
       <AboutOneHero />
-      {/* Todo: Active Counter */}
       <AboutCounter />
       <OurStory />
       <AboutTestimonial />
