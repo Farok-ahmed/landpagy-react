@@ -7,66 +7,148 @@
   overflow: hidden;
   position: relative;
   z-index: 1;
-  .shape {
-    position: absolute;
-    z-index: -1;
-    &:not(.shape-svg) {
-      border-radius: 50%;
-      background-color: $app-color;
-    }
-    &:nth-child(1) {
-      left: 0;
-      bottom: 0;
-    }
-    &:nth-child(2) {
-      width: 10px;
-      height: 10px;
-      left: 12%;
-      top: 25%;
-    }
-    &:nth-child(3) {
-      width: 5px;
-      height: 5px;
-      left: 30%;
-      top: 10%;
-    }
-    &:nth-child(4) {
-      width: 5px;
-      height: 5px;
-      left: 18%;
-      bottom: 30%;
-    }
-    &:nth-child(5) {
-      width: 8px;
-      height: 8px;
-      left: 43%;
-      bottom: 17%;
-    }
-    &:nth-child(6) {
-      width: 9px;
-      height: 9px;
-      left: 58%;
-      bottom: 40%;
-    }
-    &:nth-child(7) {
-      width: 5px;
-      height: 5px;
-      right: 41%;
-      top: 26%;
-    }
-    &:nth-child(8) {
-      width: 5px;
-      height: 5px;
-      right: 9%;
-      top: 24%;
-    }
-    &:nth-child(9) {
-      width: 6px;
-      height: 6px;
-      right: 16%;
-      bottom: 17%;
+
+  .circle-shapes {
+    .shape {
+      position: absolute;
+      z-index: -1;
+      &.shape-svg {
+        left: 0;
+        bottom: 0;
+      }
+      &:not(.shape-svg) {
+        span {
+          border-radius: 50%;
+          background-color: $app-color;
+          display: inline-block;
+        }
+      }
+      &:nth-child(2) {
+        left: 12%;
+        top: 25%;
+        span {
+          width: 10px;
+          height: 10px;
+        }
+      }
+      &:nth-child(3) {
+        left: 30%;
+        top: 10%;
+        span {
+          width: 5px;
+          height: 5px;
+        }
+      }
+      &:nth-child(4) {
+        left: 18%;
+        bottom: 30%;
+        span {
+          width: 5px;
+          height: 5px;
+        }
+      }
+      &:nth-child(5) {
+        left: 43%;
+        bottom: 17%;
+        span {
+          width: 8px;
+          height: 8px;
+        }
+      }
+      &:nth-child(6) {
+        left: 58%;
+        bottom: 40%;
+        span {
+          width: 9px;
+          height: 9px;
+        }
+      }
+      &:nth-child(7) {
+        right: 41%;
+        top: 26%;
+        span {
+          width: 5px;
+          height: 5px;
+        }
+      }
+      &:nth-child(8) {
+        right: 9%;
+        top: 24%;
+        span {
+          width: 5px;
+          height: 5px;
+        }
+      }
+      &:nth-child(9) {
+        right: 16%;
+        bottom: 17%;
+        span {
+          width: 6px;
+          height: 6px;
+        }
+      }
     }
   }
+  // .shape {
+  //   position: absolute;
+  //   z-index: -1;
+  //   &:not(.shape-svg) {
+  //     border-radius: 50%;
+  //     background-color: $app-color;
+  //   }
+  //   &:nth-child(1) {
+  //     left: 0;
+  //     bottom: 0;
+  //   }
+  //   &:nth-child(2) {
+  //     width: 10px;
+  //     height: 10px;
+  //     left: 12%;
+  //     top: 25%;
+  //   }
+  //   &:nth-child(3) {
+  //     width: 5px;
+  //     height: 5px;
+  //     left: 30%;
+  //     top: 10%;
+  //   }
+  //   &:nth-child(4) {
+  //     width: 5px;
+  //     height: 5px;
+  //     left: 18%;
+  //     bottom: 30%;
+  //   }
+  //   &:nth-child(5) {
+  //     width: 8px;
+  //     height: 8px;
+  //     left: 43%;
+  //     bottom: 17%;
+  //   }
+  //   &:nth-child(6) {
+  //     width: 9px;
+  //     height: 9px;
+  //     left: 58%;
+  //     bottom: 40%;
+  //   }
+  //   &:nth-child(7) {
+  //     width: 5px;
+  //     height: 5px;
+  //     right: 41%;
+  //     top: 26%;
+  //   }
+  //   &:nth-child(8) {
+  //     width: 5px;
+  //     height: 5px;
+  //     right: 9%;
+  //     top: 24%;
+  //   }
+  //   &:nth-child(9) {
+  //     width: 6px;
+  //     height: 6px;
+  //     right: 16%;
+  //     bottom: 17%;
+  //   }
+  // }
 }
 
 .app-banner-content {

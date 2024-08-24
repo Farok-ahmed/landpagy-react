@@ -1,105 +1,131 @@
 import React from "react";
-import { useParallax } from "react-scroll-parallax";
+import { Parallax } from "react-scroll-parallax";
 
 export default function AppLandingHero() {
-  // Parallax instances for each shape
-  const shape1Parallax = useParallax({
-    translateX: [-20, 20, "easeInQuad"],
-    translateY: [20, 0, "easeInQuad"],
-    rotateY: [0, 0],
-  });
-  const shape2Parallax = useParallax({
-    translateX: [30, 0, "easeInQuad"],
-    translateY: [-30, 30, "easeInQuad"],
-    rotateY: [0, 0],
-  });
-
-  const shape3Parallax = useParallax({
-    translateX: [-40, 40, "easeInQuad"],
-    translateY: [40, 0, "easeInQuad"],
-    rotateY: [0, 0],
-  });
-
-  const shape4Parallax = useParallax({
-    translateX: [-50, 50, "easeInQuad"],
-    translateY: [-50, 50, "easeInQuad"],
-    rotateY: [0, 0],
-  });
-
-  const shape5Parallax = useParallax({
-    translateX: [-25, 25, "easeInQuad"],
-    translateY: [-25, 25, "easeInQuad"],
-    rotateY: [0, 0],
-  });
-
-  const shape6Parallax = useParallax({
-    translateX: [35, 0, "easeInQuad"],
-    translateY: [-35, 35, "easeInQuad"],
-    rotateY: [0, 0],
-  });
-
-  const shape7Parallax = useParallax({
-    translateX: [-45, 45, "easeInQuad"],
-    translateY: [45, 0, "easeInQuad"],
-    rotateY: [0, 0],
-  });
-
-  const shape8Parallax = useParallax({
-    translateX: [-55, 55, "easeInQuad"],
-    translateY: [-55, 55, "easeInQuad"],
-    rotateY: [0, 0],
-  });
-
   return (
     <section className="pb-20 app-banner-area pt-140">
       <div className="bg-shapes">
-        <div className="shape shape-svg">
-          <svg
-            width="806"
-            height="886"
-            viewBox="0 0 806 886"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <g opacity="0.6" filter="url(#filter0_f_975:6)">
-              <path
-                d="M426.726 457.227C178.252 302.381 115.234 134.932 0 359.999V635.48H284.484C529.356 635.48 675.199 612.073 426.726 457.227Z"
-                fill="#EEF5C1"
-              />
-            </g>
-            <defs>
-              <filter
-                id="filter0_f_975:6"
-                x="-250"
-                y="0.559082"
-                width="1055.56"
-                height="884.921"
-                filterUnits="userSpaceOnUse"
-                color-interpolation-filters="sRGB"
-              >
-                <feFlood flood-opacity="0" result="BackgroundImageFix" />
-                <feBlend
-                  mode="normal"
-                  in="SourceGraphic"
-                  in2="BackgroundImageFix"
-                  result="shape"
+        <ul className="circle-shapes">
+          <li className="shape shape-svg">
+            <svg
+              width="806"
+              height="886"
+              viewBox="0 0 806 886"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <g opacity="0.6" filter="url(#filter0_f_975:6)">
+                <path
+                  d="M426.726 457.227C178.252 302.381 115.234 134.932 0 359.999V635.48H284.484C529.356 635.48 675.199 612.073 426.726 457.227Z"
+                  fill="#EEF5C1"
                 />
-                <feGaussianBlur
-                  stdDeviation="125"
-                  result="effect1_foregroundBlur_975:6"
-                />
-              </filter>
-            </defs>
-          </svg>
-        </div>
-        <div className="shape" ref={shape1Parallax.ref}></div>
-        <div className="shape" ref={shape2Parallax.ref}></div>
-        <div className="shape" ref={shape3Parallax.ref}></div>
-        <div className="shape" ref={shape4Parallax.ref}></div>
-        <div className="shape" ref={shape5Parallax.ref}></div>
-        <div className="shape" ref={shape6Parallax.ref}></div>
-        <div className="shape" ref={shape7Parallax.ref}></div>
-        <div className="shape" ref={shape8Parallax.ref}></div>
+              </g>
+              <defs>
+                <filter
+                  id="filter0_f_975:6"
+                  x="-250"
+                  y="0.559082"
+                  width="1055.56"
+                  height="884.921"
+                  filterUnits="userSpaceOnUse"
+                  color-interpolation-filters="sRGB"
+                >
+                  <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                  <feBlend
+                    mode="normal"
+                    in="SourceGraphic"
+                    in2="BackgroundImageFix"
+                    result="shape"
+                  />
+                  <feGaussianBlur
+                    stdDeviation="125"
+                    result="effect1_foregroundBlur_975:6"
+                  />
+                </filter>
+              </defs>
+            </svg>
+          </li>
+          <li className="shape">
+            <Parallax
+              translateX={["-20px", "20px"]}
+              translateY={["20px", "0px"]}
+              rotateY={[0, 0]}
+              easing="easeInQuad"
+            >
+              <span></span>
+            </Parallax>
+          </li>
+          <li className="shape">
+            <Parallax
+              translateX={["30px", "20px"]}
+              translateY={["-30px", "30px"]}
+              rotateY={[0, 0]}
+              easing="easeInQuad"
+            >
+              <span></span>
+            </Parallax>
+          </li>
+          <li className="shape">
+            <Parallax
+              translateX={["-40px", "40px"]}
+              translateY={["40px", "0px"]}
+              rotateY={[0, 0]}
+              easing="easeInQuad"
+            >
+              <span></span>
+            </Parallax>
+          </li>
+          <li className="shape">
+            <Parallax
+              translateX={["-50px", "50px"]}
+              translateY={["-40px", "50px"]}
+              rotateY={[0, 0]}
+              easing="easeInQuad"
+            >
+              <span></span>
+            </Parallax>
+          </li>{" "}
+          <li className="shape">
+            <Parallax
+              translateX={["-25px", "25px"]}
+              translateY={["-25px", "25px"]}
+              rotateY={[0, 0]}
+              easing="easeInQuad"
+            >
+              <span></span>
+            </Parallax>
+          </li>{" "}
+          <li className="shape">
+            <Parallax
+              translateX={["35px", "0px"]}
+              translateY={["-35px", "35px"]}
+              rotateY={[0, 0]}
+              easing="easeInQuad"
+            >
+              <span></span>
+            </Parallax>
+          </li>
+          <li className="shape">
+            <Parallax
+              translateX={["-45px", "45px"]}
+              translateY={["45px", "0px"]}
+              rotateY={[0, 0]}
+              easing="easeInQuad"
+            >
+              <span></span>
+            </Parallax>
+          </li>{" "}
+          <li className="shape">
+            <Parallax
+              translateX={["-55px", "55px"]}
+              translateY={["-55px", "55px"]}
+              rotateY={[0, 0]}
+              easing="easeInQuad"
+            >
+              <span></span>
+            </Parallax>
+          </li>
+        </ul>
       </div>
       <div className="container">
         <div className="row align-items-center flex-column-reverse flex-md-row">
