@@ -55,7 +55,7 @@ export default function FaqPos() {
                       automatically receive a 30-day free trial of Plus. To get
                       started with Premium,
                       <span>
-                        <a href="#">contact our sales team.</a>
+                        <a href="/">contact our sales team.</a>
                       </span>
                     </p>
                   </div>
@@ -89,7 +89,7 @@ export default function FaqPos() {
                       automatically receive a 30-day free trial of Plus. To get
                       started with Premium,
                       <span>
-                        <a href="#">contact our sales team.</a>
+                        <a href="/">contact our sales team.</a>
                       </span>
                     </p>
                   </div>
@@ -123,7 +123,7 @@ export default function FaqPos() {
                       automatically receive a 30-day free trial of Plus. To get
                       started with Premium,
                       <span>
-                        <a href="#">contact our sales team.</a>
+                        <a href="/">contact our sales team.</a>
                       </span>
                     </p>
                   </div>
@@ -157,7 +157,7 @@ export default function FaqPos() {
                       automatically receive a 30-day free trial of Plus. To get
                       started with Premium,
                       <span>
-                        <a href="#">contact our sales team.</a>
+                        <a href="/">contact our sales team.</a>
                       </span>
                     </p>
                   </div>
@@ -191,7 +191,7 @@ export default function FaqPos() {
                       automatically receive a 30-day free trial of Plus. To get
                       started with Premium,
                       <span>
-                        <a href="#">contact our sales team.</a>
+                        <a href="/">contact our sales team.</a>
                       </span>
                     </p>
                   </div>
@@ -225,7 +225,7 @@ export default function FaqPos() {
                       automatically receive a 30-day free trial of Plus. To get
                       started with Premium,
                       <span>
-                        <a href="#">contact our sales team.</a>
+                        <a href="/">contact our sales team.</a>
                       </span>
                     </p>
                   </div>

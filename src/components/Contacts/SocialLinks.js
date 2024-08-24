@@ -11,22 +11,22 @@ export default function SocialLinks() {
           <div className="col-12">
             <ul className="social-links text-center mb-120">
               <li>
-                <a href="#">
+                <a href="/">
                   <i className="fab fa-facebook-f"></i>Facebook
                 </a>
               </li>
               <li>
-                <a href="#">
+                <a href="/">
                   <i className="fab fa-twitter"></i>Twitter
                 </a>
               </li>
               <li>
-                <a href="#">
+                <a href="/">
                   <i className="fab fa-linkedin-in"></i>Linkedin
                 </a>
               </li>
               <li>
-                <a href="#">
+                <a href="/">
                   <i className="fab fa-instagram"></i>Instagram
                 </a>
               </li>
@@ -40,7 +40,7 @@ export default function SocialLinks() {
               </div>
               <h3 className="item-title">Landpagy Careers</h3>
               <p className="item-para">Join our global team</p>
-              <a href="#" className="item-link">
+              <a href="/" className="item-link">
                 Learn More<i className="arrow_right"></i>
               </a>
             </div>
@@ -52,7 +52,7 @@ export default function SocialLinks() {
               </div>
               <h3 className="item-title">Landpagy Blog</h3>
               <p className="item-para">Join our global team</p>
-              <a href="#" className="item-link">
+              <a href="/" className="item-link">
                 Learn More<i className="arrow_right"></i>
               </a>
             </div>
@@ -64,7 +64,7 @@ export default function SocialLinks() {
               </div>
               <h3 className="item-title">Landpagy Proto</h3>
               <p className="item-para">Join our global team</p>
-              <a href="#" className="item-link">
+              <a href="/" className="item-link">
                 Learn More<i className="arrow_right"></i>
               </a>
             </div>
@@ -76,7 +76,7 @@ export default function SocialLinks() {
               </div>
               <h3 className="item-title">About Landpagy</h3>
               <p className="item-para">Join our global team</p>
-              <a href="#" className="item-link">
+              <a href="/" className="item-link">
                 Learn More<i className="arrow_right"></i>
               </a>
             </div>

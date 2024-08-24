@@ -2,7 +2,7 @@ import React from "react";
 
 export default function AppFeature() {
   return (
-    <section className="app-features-area overflow-hidden pt-135 pb-190">
+    <section className="overflow-hidden app-features-area pt-135 pb-190">
       <div className="container">
         <div className="row align-items-center">
           <div className="col-lg-5 col-md-4">
@@ -20,7 +20,7 @@ export default function AppFeature() {
                   <img src="/images/home_10/shapes/shape4.svg" alt="Shape" />
                 </div>
               </div>
-              <img src="/images/home_10/fetures-img.png" alt="Feature Image" />
+              <img src="/images/home_10/fetures-img.png" alt="Feature " />
             </div>
           </div>
           <div className="col-lg-6 offset-lg-1 col-md-8">

@@ -14,7 +14,7 @@ export default function ProductIntegration() {
               Expand your customer base by enabling new and emerging payment
               methods.
             </p>
-            <a href="#" className="btn btn-red">
+            <a href="/" className="btn btn-red">
               Get a Quote
             </a>
           </div>

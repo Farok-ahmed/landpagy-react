@@ -24,10 +24,10 @@ export default function HeroBannerThree() {
           <div className="col-lg-6 col-md-8">
             <div className="banner-left wow fadeInLeft">
               <h2 className="banner-title wow fadeInLeft" data-wow-delay="0.2s">
-                Create Your Desire
+                Create Your Desire {""}
                 <span>
                   Business.
-                  <img src=".//images/home_7/shapes/text-shape.svg" alt="" />
+                  <img src="./images/home_7/shapes/text-shape.svg" alt="" />
                 </span>
               </h2>
               <p className="banner-para wow fadeInLeft" data-wow-delay="0.3s">

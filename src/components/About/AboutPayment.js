@@ -9,7 +9,7 @@ export default function AboutPayment() {
             Over 15,000+ companies across 89 countries use landpagy
           </h2>
         </div>
-        <div className="row pt-20 pb-lg-70 pb-40">
+        <div className="pt-20 pb-40 row pb-lg-70">
           <div className="col-md-6">
             <div className="customer-feed wow fadeInRight">
               <p>
@@ -21,12 +21,12 @@ export default function AboutPayment() {
                 <span className="name">Ariful Haque</span>
                 <span className="pos">UI Designer, Spider Themes</span>
               </div>
-              <a href="#">
+              <a href="/">
                 See all customer stories <i className="arrow_right"></i>
               </a>
             </div>
           </div>
-          <div className="col-md-6 text-end mt-md-0 mt-4">
+          <div className="mt-4 col-md-6 text-end mt-md-0">
             <div className="customer-img wow fadeInLeft">
               <img src="/images/home_3/user-slider-1.png" alt="customer-img" />
               <img

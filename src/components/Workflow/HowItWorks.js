@@ -24,7 +24,7 @@ export default function HowItWorks() {
                 Any business that allows customers to make purchases with
                 credit/debit cards will have to pay interchange fees.
               </p>
-              <a href="#" className="btn service-btn">
+              <a href="/" className="btn service-btn">
                 Learn more <i className="arrow_right"></i>
               </a>
             </div>
@@ -37,7 +37,7 @@ export default function HowItWorks() {
                 Since the global financial crisis, the use of spending review
                 has risen dramatically across the Landpagey.
               </p>
-              <a href="#" className="btn service-btn">
+              <a href="/" className="btn service-btn">
                 Learn more <i className="arrow_right"></i>
               </a>
             </div>
@@ -53,7 +53,7 @@ export default function HowItWorks() {
                 Understand your growth, churn, and retention rates with
                 automatically generated reports.
               </p>
-              <a href="#" className="btn service-btn">
+              <a href="/" className="btn service-btn">
                 Learn more <i className="arrow_right"></i>
               </a>
             </div>

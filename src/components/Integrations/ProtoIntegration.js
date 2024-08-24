@@ -1,6 +1,42 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 
 export default function ProtoIntegration() {
+  const [timeCount, setTimeCount] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setTimeCount((prevCount) => prevCount + 1);
+    }, 4500);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  useEffect(() => {
+    const rotateApps = () => {
+      const apps = document.querySelectorAll(".integreted-app .app");
+      apps.forEach((app) => {
+        const transform = window.getComputedStyle(app).transform;
+        const matrixValues = transform.match(/matrix.*\((.+)\)/);
+        let translateX = 0;
+        let translateY = 0;
+
+        if (matrixValues && matrixValues[1]) {
+          const values = matrixValues[1].split(", ");
+          translateX = parseFloat(values[4]);
+          translateY = parseFloat(values[5]);
+        }
+
+        app.style.transform = `translateX(${translateX}px) translateY(${translateY}px) rotate(-${
+          45 * timeCount
+        }deg)`;
+      });
+
+      const integretedApp = document.querySelector(".integreted-app");
+      integretedApp.style.transform = `rotate(${45 * timeCount}deg)`;
+    };
+
+    rotateApps();
+  }, [timeCount]);
   return (
     <section className="app-itegretion-area app-itegretion-two bg-proto">
       <div className="container">

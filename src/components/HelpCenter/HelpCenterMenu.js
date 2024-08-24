@@ -9,7 +9,7 @@ export default function HelpCenterMenu() {
           <div className="col-12">
             <ul className="secondary-menu">
               <li className="dropdown">
-                <a href="#">
+                <a href="/">
                   Create Lands <i className="fas fa-angle-down"></i>
                 </a>
                 <ul className="sub-menu">
@@ -106,7 +106,7 @@ export default function HelpCenterMenu() {
                 </ul>
               </li>
               <li className="dropdown">
-                <a href="#">
+                <a href="/">
                   Manage Lands <i className="fas fa-angle-down"></i>
                 </a>
                 <ul className="sub-menu">
@@ -203,7 +203,7 @@ export default function HelpCenterMenu() {
                 </ul>
               </li>
               <li className="dropdown">
-                <a href="#">
+                <a href="/">
                   Troubleshoot <i className="fas fa-angle-down"></i>
                 </a>
                 <ul className="sub-menu">
@@ -300,7 +300,7 @@ export default function HelpCenterMenu() {
                 </ul>
               </li>
               <li className="dropdown">
-                <a href="#">
+                <a href="/">
                   Account & Billing <i className="fas fa-angle-down"></i>
                 </a>
                 <ul className="sub-menu">

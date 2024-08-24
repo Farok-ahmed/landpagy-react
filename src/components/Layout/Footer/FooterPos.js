@@ -161,7 +161,7 @@ export default function FooterPos() {
             <div className="col-lg-3 text-sm-center text-md-start">
               <ul>
                 <li>
-                  <a href="#">
+                  <a href="/">
                     <img
                       className="d-md-block d-sm-inline-block"
                       src=".//images/logo-7.svg"
@@ -175,13 +175,13 @@ export default function FooterPos() {
               <div className="footer-bottom-menu">
                 <ul className="">
                   <li>
-                    <a href="#">Terms & Conditions</a>
+                    <a href="/">Terms & Conditions</a>
                   </li>
                   <li>
-                    <a href="#">Privacy Policy</a>
+                    <a href="/">Privacy Policy</a>
                   </li>
                   <li>
-                    <a href="#">Legal Notice</a>
+                    <a href="/">Legal Notice</a>
                   </li>
                 </ul>
               </div>
@@ -189,22 +189,22 @@ export default function FooterPos() {
             <div className="col-lg-3">
               <ul className="social-link-bg-2">
                 <li>
-                  <a href="#">
+                  <a href="/">
                     <i className="fab fa-facebook-f"></i>
                   </a>
                 </li>
                 <li>
-                  <a href="#">
+                  <a href="/">
                     <i className="fab fa-twitter"></i>
                   </a>
                 </li>
                 <li>
-                  <a href="#">
+                  <a href="/">
                     <i className="fab fa-linkedin-in"></i>
                   </a>
                 </li>
                 <li>
-                  <a href="#">
+                  <a href="/">
                     <i className="fab fa-instagram"></i>
                   </a>
                 </li>

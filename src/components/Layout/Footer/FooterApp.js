@@ -21,17 +21,17 @@ export default function FooterApp() {
                 </p>
                 <ul className="widget-social-list">
                   <li>
-                    <a href="#">
+                    <a href="/">
                       <i className="fab fa-facebook-f"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="#">
+                    <a href="/">
                       <i className="fab fa-twitter"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="#">
+                    <a href="/">
                       <i className="fab fa-google"></i>
                     </a>
                   </li>
@@ -146,13 +146,13 @@ export default function FooterApp() {
               >
                 <ul>
                   <li>
-                    <a href="#">Terms &amp; Conditions</a>
+                    <a href="/">Terms &amp; Conditions</a>
                   </li>
                   <li>
-                    <a href="#">Privacy Policy</a>
+                    <a href="/">Privacy Policy</a>
                   </li>
                   <li>
-                    <a href="#">Legal Notice</a>
+                    <a href="/">Legal Notice</a>
                   </li>
                 </ul>
               </div>

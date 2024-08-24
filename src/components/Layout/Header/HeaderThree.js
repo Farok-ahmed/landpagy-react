@@ -106,7 +106,7 @@ export default function HeaderThree() {
               </li>
 
               <li className="nav-item dropdown submenu mega-menu active">
-                <a href="#" className="nav-link dropdown-toggle">
+                <a href="/" className="nav-link dropdown-toggle">
                   Elements
                 </a>
                 <i
@@ -195,7 +195,7 @@ export default function HeaderThree() {
               </li>
             </ul>
             <div className="right-nav">
-              <a href="#" className="language-bar">
+              <a href="/" className="language-bar">
                 <span className="active">En.</span> <span>Ru</span>
               </a>
               <Link to="/sign-in">Login</Link>

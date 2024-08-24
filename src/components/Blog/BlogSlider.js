@@ -43,7 +43,7 @@ export default function BlogSlider() {
         <div className="row">
           <div className="col-lg-7">
             <h2 className="section-title cloud-heading-2 mb-20">
-              Read up on the
+              Read up on the {""}
               <span>
                 Latest.
                 <img
@@ -60,13 +60,13 @@ export default function BlogSlider() {
           <div>
             <div className="single-blog">
               <h3 className="item-title">
-                <a href="#">Designed for your safety.</a>
+                <a href="/">Designed for your safety.</a>
               </h3>
               <p className="item-text">
                 Your security and privacy are at the heart of what we do. Learn
                 how Android protects you at every turn.
               </p>
-              <a href="#" className="item-btn">
+              <a href="/" className="item-btn">
                 Read the full article
                 <img
                   className="icon"
@@ -79,13 +79,13 @@ export default function BlogSlider() {
           <div>
             <div className="single-blog">
               <h3 className="item-title">
-                <a href="#">Designed for your safety.</a>
+                <a href="/">Designed for your safety.</a>
               </h3>
               <p className="item-text">
                 Your security and privacy are at the heart of what we do. Learn
                 how Android protects you at every turn.
               </p>
-              <a href="#" className="item-btn">
+              <a href="/" className="item-btn">
                 Read the full article
                 <img
                   className="icon"
@@ -98,13 +98,13 @@ export default function BlogSlider() {
           <div>
             <div className="single-blog">
               <h3 className="item-title">
-                <a href="#">Designed for your safety.</a>
+                <a href="/">Designed for your safety.</a>
               </h3>
               <p className="item-text">
                 Your security and privacy are at the heart of what we do. Learn
                 how Android protects you at every turn.
               </p>
-              <a href="#" className="item-btn">
+              <a href="/" className="item-btn">
                 Read the full article
                 <img
                   className="icon"
@@ -117,13 +117,13 @@ export default function BlogSlider() {
           <div>
             <div className="single-blog">
               <h3 className="item-title">
-                <a href="#">Designed for your safety.</a>
+                <a href="/">Designed for your safety.</a>
               </h3>
               <p className="item-text">
                 Your security and privacy are at the heart of what we do. Learn
                 how Android protects you at every turn.
               </p>
-              <a href="#" className="item-btn">
+              <a href="/" className="item-btn">
                 Read the full article
                 <img
                   className="icon"
@@ -137,13 +137,13 @@ export default function BlogSlider() {
           <div>
             <div className="single-blog">
               <h3 className="item-title">
-                <a href="#">Designed for your safety.</a>
+                <a href="/">Designed for your safety.</a>
               </h3>
               <p className="item-text">
                 Your security and privacy are at the heart of what we do. Learn
                 how Android protects you at every turn.
               </p>
-              <a href="#" className="item-btn">
+              <a href="/" className="item-btn">
                 Read the full article
                 <img
                   className="icon"

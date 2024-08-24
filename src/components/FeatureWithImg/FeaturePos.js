@@ -28,7 +28,7 @@ export default function FeaturePos() {
                   your social media—to help you meet customers wherever they
                   shop.
                 </p>
-                <a href="#" className="features-link">
+                <a href="/" className="features-link">
                   Start selling online
                   <svg
                     className="HoverArrow"
@@ -136,7 +136,7 @@ export default function FeaturePos() {
                   your social media—to help you meet customers wherever they
                   shop.
                 </p>
-                <a href="#" className="features-link">
+                <a href="/" className="features-link">
                   Get the tools
                   <svg
                     className="HoverArrow"
@@ -166,7 +166,7 @@ export default function FeaturePos() {
                   your social media—to help you meet customers wherever they
                   shop.
                 </p>
-                <a href="#" className="features-link">
+                <a href="/" className="features-link">
                   Start selling online
                   <svg
                     className="HoverArrow"

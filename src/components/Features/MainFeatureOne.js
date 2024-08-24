@@ -7,7 +7,7 @@ export default function MainFeatureOne() {
         <div className="row">
           <div className="col-lg-6">
             <div className="feature-image">
-              <img src="/images/features/feature-6.png" alt="Features Image" />
+              <img src="/images/features/feature-6.png" alt="Features " />
             </div>
           </div>
           <div className="col-lg-6">

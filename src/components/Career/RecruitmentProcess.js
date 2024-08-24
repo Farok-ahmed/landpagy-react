@@ -96,7 +96,7 @@ export default function RecruitmentProcess() {
                 You will be invited at our head office to take a skills and
                 knowledge assessment.
               </p>
-              <a href="#">
+              <a href="/">
                 <span>Read more</span> <i className="arrow_right"></i>
               </a>
             </div>
@@ -112,7 +112,7 @@ export default function RecruitmentProcess() {
                 Find the answers to frequently asked questions about working at
                 AfrAsia.
               </p>
-              <a href="#">
+              <a href="/">
                 <span>Read more</span> <i className="arrow_right"></i>
               </a>
             </div>

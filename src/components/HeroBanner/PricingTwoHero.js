@@ -79,7 +79,7 @@ export default function PricingTwoHero() {
                 <p className="price-format">for the first year</p>
               </div>
 
-              <a href="#" className="subscribe-btn">
+              <a href="/" className="subscribe-btn">
                 Subscribe Now
               </a>
               <p className="price-note">

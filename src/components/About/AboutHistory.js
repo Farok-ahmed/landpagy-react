@@ -10,14 +10,10 @@ export default function AboutHistory() {
       const sliderWidth = sliderRef.current.innerSlider.list.clientWidth;
       const slidesToShow = sliderRef.current.innerSlider.props.slidesToShow;
       const slideWidth = sliderWidth / slidesToShow;
-      const totalSlides = sliderRef.current.innerSlider.list.children.length;
-
-      const pillWidth = 20; // Width of the pill button
-      const newWidth = (slideWidth / sliderWidth) * 100; // Width as a percentage
       const newLeft = ((slideWidth * slideIndex) / sliderWidth) * 100;
 
       return {
-        width: `${newWidth}%`,
+        animation: `slideInfinite 5s linear infinite`,
         transform: `translateX(${newLeft}%)`,
       };
     }
@@ -27,8 +23,7 @@ export default function AboutHistory() {
   const slickOptions = {
     speed: 300,
     arrows: false,
-    infinite: false,
-    loop: true,
+    infinite: true,
     slidesToShow: 3,
     responsive: [
       {
@@ -47,7 +42,6 @@ export default function AboutHistory() {
       },
     ],
     afterChange: (current) => setSlideIndex(current),
-    beforeChange: (current, next) => setSlideIndex(next),
   };
   useEffect(() => {
     // Update the pill style when slideIndex changes

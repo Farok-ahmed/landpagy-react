@@ -1,54 +1,59 @@
 import React from "react";
-import { useParallax } from "react-scroll-parallax";
+import { Parallax } from "react-scroll-parallax";
 
 export default function CloudCta() {
-  // Parallax instances
-  const shape1Parallax = useParallax({
-    translateX: [0, 50, "easeInQuad"],
-    translateY: [0, 70, "easeInQuad"],
-    rotateY: 0,
-  });
-
-  const shape2Parallax = useParallax({
-    translateX: [0, -50, "easeInQuad"],
-    translateY: [0, -40, "easeInQuad"],
-    rotateY: 0,
-  });
-
-  const shape3Parallax = useParallax({
-    translateX: [0, 0, "easeInQuad"],
-    translateY: [0, 30, "easeInQuad"],
-    rotateY: 0,
-  });
-
-  const shape4Parallax = useParallax({
-    translateX: [0, 60, "easeInQuad"],
-    translateY: [0, 60, "easeInQuad"],
-    rotateY: 0,
-  });
-
-  const shape5Parallax = useParallax({
-    translateX: [0, 0, "easeInQuad"],
-    translateY: [0, -70, "easeInQuad"],
-    rotateY: 0,
-  });
   return (
     <section className="cloud-cta-area bg-blue-light pt-130 pb-140">
       <div className="bg-shapes">
-        <div className="shape" ref={shape1Parallax.ref}>
-          <img src="/images/home_9/shapes/shape1.svg" alt="Shape 1" />
+        <div className="shape">
+          <Parallax
+            translateX={["50px", "0px"]}
+            translateY={["70px", "0px"]}
+            rotateY={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_9/shapes/shape1.svg" alt="Shape 1" />
+          </Parallax>
         </div>
-        <div className="shape" ref={shape2Parallax.ref}>
-          <img src="/images/home_9/shapes/shape2.svg" alt="Shape 2" />
+        <div className="shape">
+          <Parallax
+            translateX={["-50px", "50px"]}
+            translateY={["-40px", "40px"]}
+            rotateY={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_9/shapes/shape2.svg" alt="Shape 2" />
+          </Parallax>
         </div>
-        <div className="shape" ref={shape3Parallax.ref}>
-          <img src="/images/home_9/shapes/shape3.svg" alt="Shape 3" />
+        <div className="shape">
+          <Parallax
+            translateX={["0px", "0px"]}
+            translateY={["30px", "0px"]}
+            rotateY={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_9/shapes/shape3.svg" alt="Shape 3" />
+          </Parallax>
         </div>
-        <div className="shape" ref={shape4Parallax.ref}>
-          <img src="/images/home_9/shapes/shape4.svg" alt="Shape 4" />
+        <div className="shape">
+          <Parallax
+            translateX={["0px", "0px"]}
+            translateY={["-70px", "70px"]}
+            rotateY={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_9/shapes/shape4.svg" alt="Shape 4" />
+          </Parallax>
         </div>
-        <div className="shape" ref={shape5Parallax.ref}>
-          <img src="/images/home_9/shapes/shape5.svg" alt="Shape 5" />
+        <div className="shape">
+          <Parallax
+            translateX={["60px", "0px"]}
+            translateY={["60px", "0px"]}
+            rotateY={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_9/shapes/shape5.svg" alt="Shape 5" />
+          </Parallax>
         </div>
         <div className="shape">
           <img src="/images/home_9/shapes/shape6.svg" alt="Shape 6" />
@@ -59,9 +64,9 @@ export default function CloudCta() {
       </div>
       <div className="container">
         <div className="row">
-          <div className="col-lg-12 text-center">
+          <div className="text-center col-lg-12">
             <h2 className="cta-title cloud-heading-2 mb-85">
-              A Family of Privacy Focused Services. Start for
+              A Family of Privacy Focused Services. Start for {""}
               <span>
                 Free
                 <svg
@@ -78,9 +83,9 @@ export default function CloudCta() {
                   />
                 </svg>
               </span>
-              with 10GB.
+              {""} with 10GB.
             </h2>
-            <a href="#" className="btn btn-red">
+            <a href="/" className="btn btn-red">
               Get Started
             </a>
           </div>

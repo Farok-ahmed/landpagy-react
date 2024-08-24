@@ -25,7 +25,7 @@ export default function AutomateBilling() {
                   <img src="/images/home_8/shape/shape2.svg" alt="" />
                 </div>
               </div>
-              <img src="/images/home_8/feature-img1.png" alt="Feature Image" />
+              <img src="/images/home_8/feature-img1.png" alt="Feature " />
             </div>
           </div>
           <div className="col-lg-6">
@@ -33,7 +33,7 @@ export default function AutomateBilling() {
               className="features-content wow fadeInRight"
               data-wow-delay="0.2s"
             >
-              <h2 className="features-item-title mb-10">
+              <h2 className="mb-10 features-item-title">
                 Automate Recurring Billing
               </h2>
               <p className="features-item-text mb-45">
@@ -55,7 +55,7 @@ export default function AutomateBilling() {
                   <i className="icon_check"></i> Proration & Invoicing
                 </li>
               </ul>
-              <a href="#" className="btn-bordered">
+              <a href="/" className="btn-bordered">
                 Learn more <i className="arrow_right"></i>
               </a>
             </div>

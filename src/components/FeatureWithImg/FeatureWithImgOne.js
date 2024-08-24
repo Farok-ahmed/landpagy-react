@@ -12,7 +12,7 @@ export default function FeatureWithImgOne() {
                 The best place to ask for support. Solve any issue with the help
                 of our experts.
               </p>
-              <a className="soft-btn" href="#">
+              <a className="soft-btn" href="/">
                 Explore Now
               </a>
             </div>
@@ -69,7 +69,7 @@ export default function FeatureWithImgOne() {
                 Custumize pre-build content quick and easy with new element
                 editor – Yelow pencil.
               </p>
-              <a className="soft-btn" href="#">
+              <a className="soft-btn" href="/">
                 Explore Now
               </a>
             </div>
@@ -83,7 +83,7 @@ export default function FeatureWithImgOne() {
                 The best place to ask for support. Solve any issue with the help
                 of our experts.
               </p>
-              <a className="soft-btn" href="#">
+              <a className="soft-btn" href="/">
                 Explore Now
               </a>
             </div>

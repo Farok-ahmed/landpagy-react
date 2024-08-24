@@ -86,7 +86,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <span>Alwase Free</span>
                   </div>
                   <span className="pricing-item-user">1 user</span>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Continue
                   </a>
                   <ul>
@@ -100,7 +100,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <li className="text-gray-100">Track apps & URLs</li>
                     <li className="text-gray-100">Mobile GPS tracking=</li>
                   </ul>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Continue
                   </a>
                 </div>
@@ -117,7 +117,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                   <span className="pricing-item-user">
                     Starts at $8 Includes 2 users
                   </span>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                   <ul>
@@ -131,7 +131,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <li className="text-gray-100">Track apps & URLs</li>
                     <li className="text-gray-100">Mobile GPS tracking=</li>
                   </ul>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                 </div>
@@ -149,7 +149,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     {" "}
                     Starts at $10.4 Includes 2 users{" "}
                   </span>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                   <ul>
@@ -163,7 +163,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <li className="text-black">Track apps & URLs</li>
                     <li className="text-gray-100">Mobile GPS tracking=</li>
                   </ul>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                 </div>
@@ -181,7 +181,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     {" "}
                     Starts at $16 Includes 2 users{" "}
                   </span>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                   <ul>
@@ -195,7 +195,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <li className="text-black">Track apps & URLs</li>
                     <li className="text-black">Mobile GPS tracking=</li>
                   </ul>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                 </div>
@@ -221,7 +221,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <span>Alwase Free</span>
                   </div>
                   <span className="pricing-item-user">1 user</span>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Continue
                   </a>
                   <ul>
@@ -235,7 +235,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <li className="text-gray-100">Track apps & URLs</li>
                     <li className="text-gray-100">Mobile GPS tracking=</li>
                   </ul>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Continue
                   </a>
                 </div>
@@ -253,7 +253,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     {" "}
                     Starts at $8 Includes 2 users{" "}
                   </span>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                   <ul>
@@ -267,7 +267,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <li className="text-gray-100">Track apps & URLs</li>
                     <li className="text-gray-100">Mobile GPS tracking=</li>
                   </ul>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                 </div>
@@ -284,7 +284,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                   <span className="pricing-item-user">
                     Starts at $10.4 Includes 2 users
                   </span>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                   <ul>
@@ -298,7 +298,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <li className="text-black">Track apps & URLs</li>
                     <li className="text-gray-100">Mobile GPS tracking=</li>
                   </ul>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                 </div>
@@ -315,7 +315,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                   <span className="pricing-item-user">
                     Starts at $16 Includes 2 users
                   </span>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                   <ul>
@@ -329,7 +329,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <li className="text-black">Track apps & URLs</li>
                     <li className="text-black">Mobile GPS tracking=</li>
                   </ul>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                 </div>
@@ -350,7 +350,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <span>Alwase Free</span>
                   </div>
                   <span className="pricing-item-user">1 user</span>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Continue
                   </a>
                   <ul>
@@ -364,7 +364,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <li className="text-gray-100">Track apps & URLs</li>
                     <li className="text-gray-100">Mobile GPS tracking=</li>
                   </ul>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Continue
                   </a>
                 </div>
@@ -382,7 +382,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     {" "}
                     Starts at $8 Includes 2 users{" "}
                   </span>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                   <ul>
@@ -396,7 +396,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <li className="text-gray-100">Track apps & URLs</li>
                     <li className="text-gray-100">Mobile GPS tracking=</li>
                   </ul>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                 </div>
@@ -414,7 +414,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     {" "}
                     Starts at $10.4 Includes 2 users{" "}
                   </span>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                   <ul>
@@ -428,7 +428,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <li className="text-black">Track apps & URLs</li>
                     <li className="text-gray-100">Mobile GPS tracking=</li>
                   </ul>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                 </div>
@@ -446,7 +446,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     {" "}
                     Starts at $16 Includes 2 users{" "}
                   </span>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                   <ul>
@@ -460,7 +460,7 @@ export default function FourColumnPriceTable({ pricePageTwo }) {
                     <li className="text-black">Track apps & URLs</li>
                     <li className="text-black">Mobile GPS tracking=</li>
                   </ul>
-                  <a href="#" className="pricing-btn">
+                  <a href="/" className="pricing-btn">
                     Start Free Trial
                   </a>
                 </div>

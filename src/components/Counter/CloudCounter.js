@@ -1,4 +1,5 @@
 import React from "react";
+import CountUp from "react-countup";
 
 export default function CloudCounter() {
   return (
@@ -8,7 +9,7 @@ export default function CloudCounter() {
           <div className="col-lg-6">
             <div className="cloud-join-left">
               <h2 className="join-title cloud-heading-2 mb-10">
-                Start being
+                Start being {""}
                 <span>
                   Secure.
                   <svg
@@ -33,7 +34,7 @@ export default function CloudCounter() {
                 your data using one of the Internet’s most secure cloud and
                 communication providers.
               </p>
-              <a href="#" className="btn btn-red">
+              <a href="/" className="btn btn-red">
                 {" "}
                 Create Account{" "}
               </a>
@@ -47,7 +48,9 @@ export default function CloudCounter() {
                 </div>
                 <div className="w-70">
                   <p className="item-text">Number of registered users</p>
-                  <p className="amount counter">210500</p>
+                  <p className="amount counter">
+                    <CountUp start={0} end={210500} delay={1} duration={2.5} />
+                  </p>
                 </div>
               </div>
               <div className="right-item">
@@ -56,7 +59,9 @@ export default function CloudCounter() {
                 </div>
                 <div className="w-70">
                   <p className="item-text">Number of files uploaded</p>
-                  <p className="amount counter">5110500</p>
+                  <p className="amount counter">
+                    <CountUp start={0} end={5110500} delay={1} duration={2.5} />
+                  </p>
                 </div>
               </div>
             </div>

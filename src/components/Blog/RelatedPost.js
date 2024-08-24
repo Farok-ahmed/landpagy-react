@@ -39,7 +39,7 @@ export default function RelatedPost() {
         <div className="post-item">
           <img src="/images/blog/post3.jpg" alt="Blog Post" />
           <div className="post-content">
-            <a href="#" className="cate-btn">
+            <a href="/" className="cate-btn">
               Case Study
             </a>
             <h4 className="post-title">
@@ -53,7 +53,7 @@ export default function RelatedPost() {
             </p>
             <div className="d-flex justify-content-between">
               <div className="post-author">
-                <a href="#" className="auth-name">
+                <a href="/" className="auth-name">
                   <i className="far fa-user-circle"></i> Zain Siphron
                 </a>
               </div>

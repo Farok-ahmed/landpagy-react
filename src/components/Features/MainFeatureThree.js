@@ -7,7 +7,7 @@ export default function MainFeatureThree() {
         <div className="row">
           <div className="col-lg-6">
             <div className="feature-image">
-              <img src="/images/features/feature-7.png" alt="Features Image" />
+              <img src="/images/features/feature-7.png" alt="Features " />
               <img
                 className="features-object10 object-element"
                 data-paroller-factor="0.07"
@@ -15,12 +15,12 @@ export default function MainFeatureThree() {
                 data-paroller-direction="horizontal"
                 data-paroller-transition="transform .2s linear"
                 src="/images/features/features-object-10.svg"
-                alt="Features Image"
+                alt="Features "
               />
               <img
                 className="features-object11"
                 src="/images/features/features-object-2.svg"
-                alt="Features Image"
+                alt="Features "
               />
               <img
                 className="features-object12 object-element"
@@ -29,7 +29,7 @@ export default function MainFeatureThree() {
                 data-paroller-direction="horizontal"
                 data-paroller-transition="transform .2s linear"
                 src="/images/features/features-object-3.svg"
-                alt="Features Image"
+                alt="Features "
               />
               <img
                 className="features-object13 object-element"
@@ -37,7 +37,7 @@ export default function MainFeatureThree() {
                 data-paroller-type="foreground"
                 data-paroller-transition="transform .2s linear"
                 src="/images/features/features-object-11.svg"
-                alt="Features Image"
+                alt="Features "
               />
               <img
                 className="features-object14 object-element"
@@ -45,7 +45,7 @@ export default function MainFeatureThree() {
                 data-paroller-type="foreground"
                 data-paroller-transition="transform .2s linear"
                 src="/images/features/features-object-12.svg"
-                alt="Features Image"
+                alt="Features "
               />
             </div>
           </div>

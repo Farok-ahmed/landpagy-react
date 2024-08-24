@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function PosCta() {
   return (
@@ -22,13 +23,14 @@ export default function PosCta() {
               </p>
             </div>
             <div className="col-lg-6 col-md-4">
-              <a href="" className="btn float-md-end">
+              <Link to="/contact-one" className="btn float-md-end">
                 Request A Demo
-              </a>
+              </Link>
             </div>
           </div>
         </div>
       </div>
+      /
     </section>
   );
 }

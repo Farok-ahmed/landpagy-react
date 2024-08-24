@@ -76,7 +76,7 @@ export default function ContactWidgets() {
                   </div>
                   <div className="col-12">
                     <div className="contact-form-button">
-                      <a href="#" className="btn btn-red">
+                      <a href="/" className="btn btn-red">
                         Book A Demo
                       </a>
                     </div>

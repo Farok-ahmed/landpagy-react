@@ -5,7 +5,7 @@ export default function AboutOneHero() {
     <section className="banner-area about-banner">
       <div className="container">
         <div className="row align-items-center flex-column-reverse flex-lg-row">
-          <div className="col-lg-7 mt-8 mt-lg-0">
+          <div className="mt-8 col-lg-7 mt-lg-0">
             <div className="section-title-left">
               <h2>
                 Building the best project management software in the world.
@@ -19,11 +19,8 @@ export default function AboutOneHero() {
             </div>
           </div>
           <div className="col-lg-6 d-lg-none">
-            <div className="banner-image">
-              <img
-                src="/images/features/features-4.png"
-                alt="Illustrator Image"
-              />
+            <div className="banner-">
+              <img src="/images/features/features-4.png" alt="Illustrator " />
               <img
                 src="/images/features/features-object-6.svg"
                 alt="Features Object"
@@ -60,8 +57,8 @@ export default function AboutOneHero() {
             </div>
           </div>
         </div>
-        <div className="banner-right-two banner-image d-none d-lg-block">
-          <img src="/images/features/features-4.png" alt="Illustrator Image" />
+        <div className="banner-right-two banner- d-none d-lg-block">
+          <img src="/images/features/features-4.png" alt="Illustrator " />
           <img
             src="/images/features/features-object-6.svg"
             alt="Features Object"

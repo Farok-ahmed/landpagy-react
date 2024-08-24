@@ -1,4 +1,5 @@
 import React from "react";
+import CountUp from "react-countup";
 
 export default function ServiceClient() {
   return (
@@ -9,7 +10,10 @@ export default function ServiceClient() {
             <div className="section-title">
               <span className="red">Our Clients</span>
               <h2>
-                <span className="counter">1,50,000</span>+
+                <span className="counter">
+                  <CountUp start={0} end={150000} delay={1} duration={2.5} />
+                </span>
+                +
               </h2>
               <p>
                 Customers who depend on Lanpagy to build their business and

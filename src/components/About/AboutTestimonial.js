@@ -27,7 +27,7 @@ export default function AboutTestimonial() {
                   Continually harness functional e-business without global core
                   competencies. Interactively pontificate client-focused
                   web-readiness via quality scenarios. Professionally pursue
-                  collaborative
+                  collaborative {""}
                   <span>ideas rather than prospective imperatives.</span>
                 </p>
                 <div className="testimonial-author">
@@ -51,8 +51,8 @@ export default function AboutTestimonial() {
                   Continually harness functional e-business without global core
                   competencies. Interactively pontificate client-focused
                   web-readiness via quality scenarios. Professionally pursue
-                  collaborative
-                  <span>ideas rather than prospective imperatives.</span>
+                  collaborative {""}
+                  <span> ideas rather than prospective imperatives.</span>
                 </p>
                 <div className="testimonial-author">
                   <div className="testimonial-author-image">
@@ -75,7 +75,7 @@ export default function AboutTestimonial() {
                   Continually harness functional e-business without global core
                   competencies. Interactively pontificate client-focused
                   web-readiness via quality scenarios. Professionally pursue
-                  collaborative
+                  collaborative {""}
                   <span>ideas rather than prospective imperatives.</span>
                 </p>
                 <div className="testimonial-author">

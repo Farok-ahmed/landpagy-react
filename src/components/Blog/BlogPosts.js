@@ -9,7 +9,7 @@ export default function BlogPosts() {
           <div className="top-post-item mb-30">
             <img src="/images/blog/post1.jpg" alt="Blog Post" />
             <div className="post-content">
-              <a href="#" className="cate-btn">
+              <a href="/" className="cate-btn">
                 Development Tips
               </a>
               <h4 className="post-title">
@@ -43,7 +43,7 @@ export default function BlogPosts() {
           <div className="post-item">
             <img src="/images/blog/post2.jpg" alt="Blog Post" />
             <div className="post-content">
-              <a href="#" className="cate-btn">
+              <a href="/" className="cate-btn">
                 Product Update
               </a>
               <h4 className="post-title">
@@ -58,7 +58,7 @@ export default function BlogPosts() {
               </p>
               <div className="d-flex justify-content-between">
                 <div className="post-author">
-                  <a href="#" className="auth-name">
+                  <a href="/" className="auth-name">
                     <i className="far fa-user-circle"></i> Zain Siphron
                   </a>
                 </div>
@@ -75,7 +75,7 @@ export default function BlogPosts() {
           <div className="post-item">
             <img src="/images/blog/post3.jpg" alt="Blog Post" />
             <div className="post-content">
-              <a href="#" className="cate-btn">
+              <a href="/" className="cate-btn">
                 Case Study
               </a>
               <h4 className="post-title">
@@ -90,7 +90,7 @@ export default function BlogPosts() {
               </p>
               <div className="d-flex justify-content-between">
                 <div className="post-author">
-                  <a href="#" className="auth-name">
+                  <a href="/" className="auth-name">
                     <i className="far fa-user-circle"></i> Zain Siphron
                   </a>
                 </div>
@@ -107,7 +107,7 @@ export default function BlogPosts() {
           <div className="post-item">
             <img src="/images/blog/post4.jpg" alt="Blog Post" />
             <div className="post-content">
-              <a href="#" className="cate-btn">
+              <a href="/" className="cate-btn">
                 Development Tips
               </a>
               <h4 className="post-title">
@@ -122,7 +122,7 @@ export default function BlogPosts() {
               </p>
               <div className="d-flex justify-content-between">
                 <div className="post-author">
-                  <a href="#" className="auth-name">
+                  <a href="/" className="auth-name">
                     <i className="far fa-user-circle"></i> Juhan Ahamed
                   </a>
                 </div>
@@ -139,7 +139,7 @@ export default function BlogPosts() {
           <div className="post-item">
             <img src="/images/blog/post5.jpg" alt="Blog Post" />
             <div className="post-content">
-              <a href="#" className="cate-btn">
+              <a href="/" className="cate-btn">
                 Creative
               </a>
               <h4 className="post-title">
@@ -154,7 +154,7 @@ export default function BlogPosts() {
               </p>
               <div className="d-flex justify-content-between">
                 <div className="post-author">
-                  <a href="#" className="auth-name">
+                  <a href="/" className="auth-name">
                     <i className="far fa-user-circle"></i> Eh Jewel
                   </a>
                 </div>
@@ -171,7 +171,7 @@ export default function BlogPosts() {
           <div className="post-item">
             <img src="/images/blog/post6.jpg" alt="Blog Post" />
             <div className="post-content">
-              <a href="#" className="cate-btn">
+              <a href="/" className="cate-btn">
                 Product Update
               </a>
               <h4 className="post-title">
@@ -186,7 +186,7 @@ export default function BlogPosts() {
               </p>
               <div className="d-flex justify-content-between">
                 <div className="post-author">
-                  <a href="#" className="auth-name">
+                  <a href="/" className="auth-name">
                     <i className="far fa-user-circle"></i> Zain Siphron
                   </a>
                 </div>
@@ -203,7 +203,7 @@ export default function BlogPosts() {
           <div className="post-item">
             <img src="/images/blog/post7.jpg" alt="Blog Post" />
             <div className="post-content">
-              <a href="#" className="cate-btn">
+              <a href="/" className="cate-btn">
                 Case Study
               </a>
               <h4 className="post-title">
@@ -218,7 +218,7 @@ export default function BlogPosts() {
               </p>
               <div className="d-flex justify-content-between">
                 <div className="post-author">
-                  <a href="#" className="auth-name">
+                  <a href="/" className="auth-name">
                     <i className="far fa-user-circle"></i> Zain Siphron
                   </a>
                 </div>
@@ -235,7 +235,7 @@ export default function BlogPosts() {
           <div className="post-item">
             <img src="/images/blog/post8.jpg" alt="Blog Post" />
             <div className="post-content">
-              <a href="#" className="cate-btn">
+              <a href="/" className="cate-btn">
                 Development Tips
               </a>
               <h4 className="post-title">
@@ -250,7 +250,7 @@ export default function BlogPosts() {
               </p>
               <div className="d-flex justify-content-between">
                 <div className="post-author">
-                  <a href="#" className="auth-name">
+                  <a href="/" className="auth-name">
                     <i className="far fa-user-circle"></i> Juhan Ahamed
                   </a>
                 </div>
@@ -267,7 +267,7 @@ export default function BlogPosts() {
           <div className="post-item">
             <img src="/images/blog/post9.jpg" alt="Blog Post" />
             <div className="post-content">
-              <a href="#" className="cate-btn">
+              <a href="/" className="cate-btn">
                 Creative
               </a>
               <h4 className="post-title">
@@ -282,7 +282,7 @@ export default function BlogPosts() {
               </p>
               <div className="d-flex justify-content-between">
                 <div className="post-author">
-                  <a href="#" className="auth-name">
+                  <a href="/" className="auth-name">
                     <i className="far fa-user-circle"></i> Eh Jewel
                   </a>
                 </div>

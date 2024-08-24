@@ -1,5 +1,4 @@
 import React from "react";
-import ElementsLayout from "../components/Layout/ElementsLayout";
 import HelpCenterHero from "../components/HeroBanner/HelpCenterHero";
 import HelpCenterCta from "../components/Cta/HelpCenterCta";
 import HelpTestimonial from "../components/Testimonial/HelpTestimonial";
@@ -8,10 +7,13 @@ import HelpCenterMenu from "../components/HelpCenter/HelpCenterMenu";
 import HelpDoc from "../components/HelpCenter/HelpDoc";
 import HelpFeature from "../components/HelpCenter/HelpFeature";
 import CommunityLinks from "../components/HelpCenter/CommunityLinks";
+import FooterOne from "../components/Layout/Footer/FooterOne";
+import HeaderOne from "../components/Layout/Header/HeaderOne";
 
 export default function HomeHelpCenter() {
   return (
-    <ElementsLayout>
+    <>
+      <HeaderOne />
       <HelpCenterHero />
       <HelpCenterMenu />
       <HelpDoc />
@@ -20,6 +22,7 @@ export default function HomeHelpCenter() {
       <FaqHelp />
       <HelpTestimonial />
       <HelpCenterCta />
-    </ElementsLayout>
+      <FooterOne />
+    </>
   );
 }

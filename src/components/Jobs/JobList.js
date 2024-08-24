@@ -253,7 +253,7 @@ export default function JobList() {
       </div>
 
       <div className="text-center mt-70 wow fadeInUp">
-        <a href="#" className="btn">
+        <a href="/" className="btn">
           More jobs
         </a>
       </div>

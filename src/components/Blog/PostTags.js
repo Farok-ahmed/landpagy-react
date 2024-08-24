@@ -8,13 +8,13 @@ export default function PostTags() {
           <p>Tags :</p>
         </li>
         <li>
-          <a href="#">WordPress</a>
+          <a href="/">WordPress</a>
         </li>
         <li>
-          <a href="#">web design</a>
+          <a href="/">web design</a>
         </li>
         <li>
-          <a href="#">software</a>
+          <a href="/">software</a>
         </li>
       </ul>
     </div>

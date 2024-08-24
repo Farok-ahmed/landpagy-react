@@ -126,7 +126,7 @@ export default function ContactTwoFormTab() {
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
-                        <a href="#" className="btn btn-red">
+                        <a href="/" className="btn btn-red">
                           Send Message
                         </a>
                       </div>
@@ -169,7 +169,7 @@ export default function ContactTwoFormTab() {
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
-                        <a href="#" className="btn btn-red">
+                        <a href="/" className="btn btn-red">
                           Send Message
                         </a>
                       </div>
@@ -212,7 +212,7 @@ export default function ContactTwoFormTab() {
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
-                        <a href="#" className="btn btn-red">
+                        <a href="/" className="btn btn-red">
                           Send Message
                         </a>
                       </div>
@@ -255,7 +255,7 @@ export default function ContactTwoFormTab() {
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
-                        <a href="#" className="btn btn-red">
+                        <a href="/" className="btn btn-red">
                           Send Message
                         </a>
                       </div>
@@ -298,7 +298,7 @@ export default function ContactTwoFormTab() {
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
-                        <a href="#" className="btn btn-red">
+                        <a href="/" className="btn btn-red">
                           Send Message
                         </a>
                       </div>

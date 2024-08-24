@@ -20,7 +20,7 @@ export default function IntegrationTwo() {
                 <i className="icon_check"></i> Orci lacus velit augue
               </li>
             </ul>
-            <a href="#" className="btn">
+            <a href="/" className="btn">
               Start your free trial
             </a>
           </div>

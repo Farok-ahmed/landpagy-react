@@ -23,7 +23,7 @@ export default function TestimonialSlideOne() {
                 Continually harness functional e-business without global core
                 competencies. Interactively pontificate client-focused
                 web-readiness via quality scenarios. Professionally pursue
-                collaborative
+                collaborative {""}
                 <span>ideas rather than prospective imperatives.</span>
               </p>
               <div className="testimonial-author">
@@ -47,7 +47,7 @@ export default function TestimonialSlideOne() {
                 Continually harness functional e-business without global core
                 competencies. Interactively pontificate client-focused
                 web-readiness via quality scenarios. Professionally pursue
-                collaborative
+                collaborative {""}
                 <span>ideas rather than prospective imperatives.</span>
               </p>
               <div className="testimonial-author">
@@ -71,7 +71,7 @@ export default function TestimonialSlideOne() {
                 Continually harness functional e-business without global core
                 competencies. Interactively pontificate client-focused
                 web-readiness via quality scenarios. Professionally pursue
-                collaborative
+                collaborative {""}
                 <span>ideas rather than prospective imperatives.</span>
               </p>
               <div className="testimonial-author">

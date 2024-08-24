@@ -7,7 +7,7 @@ export default function OpenPosition() {
       <div className="container">
         <div className="row">
           <div className="col-12">
-            <div className="section-title text-center">
+            <div className="text-center section-title">
               <span className="wow fadeInUp" data-wow-delay="0.1s">
                 Careers
               </span>
@@ -156,11 +156,7 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.&nbsp;</li>
                     </ul>
 
-                    <Link
-                      className="btn btn--apply"
-                      to="/job-details"
-                      target="_blank"
-                    >
+                    <Link className="btn btn--apply" to="/job-details">
                       Apply For This Job
                     </Link>
                   </div>
@@ -292,11 +288,7 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.</li>
                     </ul>
 
-                    <Link
-                      className="btn btn--apply"
-                      to="/job-details"
-                      target="_blank"
-                    >
+                    <Link className="btn btn--apply" to="/job-details">
                       Apply For This Job
                     </Link>
                   </div>
@@ -406,11 +398,7 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.&nbsp;</li>
                     </ul>
 
-                    <Link
-                      className="btn btn--apply"
-                      to="/job-details"
-                      target="_blank"
-                    >
+                    <Link className="btn btn--apply" to="/job-details">
                       Apply For This Job
                     </Link>
                   </div>
@@ -534,11 +522,7 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.&nbsp;</li>
                     </ul>
 
-                    <Link
-                      className="btn btn--apply"
-                      to="/job-details"
-                      target="_blank"
-                    >
+                    <Link className="btn btn--apply" to="/job-details">
                       Apply For This Job
                     </Link>
                   </div>
@@ -695,7 +679,6 @@ export default function OpenPosition() {
                     <a
                       className="btn btn--apply"
                       href="https://jobs.lever.co/siteground/6ec03c39-ddba-45ad-b674-94b0774759e8/apply"
-                      target="_blank"
                     >
                       Apply For This Job
                     </a>
@@ -834,7 +817,6 @@ export default function OpenPosition() {
                     <a
                       className="btn btn--apply"
                       href="https://jobs.lever.co/siteground/7f66b102-7645-4fa5-a3c6-2216646877c0/apply"
-                      target="_blank"
                     >
                       Apply For This Job
                     </a>
@@ -996,7 +978,6 @@ export default function OpenPosition() {
                     <a
                       className="btn btn--apply"
                       href="https://jobs.lever.co/siteground/1cd0d828-8ce6-4774-8117-64f5d57681f2/apply"
-                      target="_blank"
                     >
                       Apply For This Job
                     </a>
@@ -1139,7 +1120,6 @@ export default function OpenPosition() {
                     <a
                       className="btn btn--apply"
                       href="https://jobs.lever.co/siteground/95584271-7f58-4b2d-959c-0e45940d71c4/apply"
-                      target="_blank"
                     >
                       Apply For This Job
                     </a>
@@ -1293,7 +1273,6 @@ export default function OpenPosition() {
                     <a
                       className="btn btn--apply"
                       href="https://jobs.lever.co/siteground/08c9b9b5-c1d2-41db-9cbe-e282654d00a4/apply"
-                      target="_blank"
                     >
                       Apply For This Job
                     </a>
@@ -1455,11 +1434,7 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.</li>
                     </ul>
 
-                    <Link
-                      className="btn btn--apply"
-                      to="/job-details"
-                      target="_blank"
-                    >
+                    <Link className="btn btn--apply" to="/job-details">
                       Apply For This Job
                     </Link>
                   </div>
@@ -1601,11 +1576,7 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.</li>
                     </ul>
 
-                    <Link
-                      className="btn btn--apply"
-                      to="/job-details"
-                      target="_blank"
-                    >
+                    <Link className="btn btn--apply" to="/job-details">
                       Apply For This Job
                     </Link>
                   </div>
@@ -1746,11 +1717,7 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.</li>
                     </ul>
 
-                    <Link
-                      className="btn btn--apply"
-                      to="/job-details"
-                      target="_blank"
-                    >
+                    <Link className="btn btn--apply" to="/job-details">
                       Apply For This Job
                     </Link>
                   </div>
@@ -1916,11 +1883,7 @@ export default function OpenPosition() {
                       <li>Reduced working hours every Friday.</li>
                     </ul>
 
-                    <Link
-                      className="btn btn--apply"
-                      to="/job-details"
-                      target="_blank"
-                    >
+                    <Link className="btn btn--apply" to="/job-details">
                       Apply For This Job
                     </Link>
                   </div>

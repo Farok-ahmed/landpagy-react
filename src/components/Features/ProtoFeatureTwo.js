@@ -19,7 +19,7 @@ export default function ProtoFeatureTwo() {
                 high-fidelity mockup. Test different styles instantly with the
                 power
               </p>
-              <a href="#" className="btn btn-yellow">
+              <a href="/" className="btn btn-yellow">
                 Explore Wireframe
               </a>
             </div>
@@ -81,7 +81,7 @@ export default function ProtoFeatureTwo() {
                 and paper, Uizard can automatically transform them into
                 customizable screens for your project.
               </p>
-              <a href="#" className="btn btn-yellow">
+              <a href="/" className="btn btn-yellow">
                 Create Prototype
               </a>
             </div>
@@ -98,7 +98,7 @@ export default function ProtoFeatureTwo() {
                 share a link to your project and start designing interactive
                 prototypes collaboratively straight from your web browser.
               </p>
-              <a href="#" className="btn btn-yellow">
+              <a href="/" className="btn btn-yellow">
                 Collaborate Now
               </a>
             </div>

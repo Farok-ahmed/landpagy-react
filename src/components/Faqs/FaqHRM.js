@@ -183,7 +183,7 @@ export default function FaqHRM() {
 
         <div className="faq-btn-area text-center pt-60">
           <h4 className="faq-btn-text pb-20">Still have a question?</h4>
-          <a href="#" className="btn btn-red">
+          <a href="/" className="btn btn-red">
             Contact Us
           </a>
         </div>

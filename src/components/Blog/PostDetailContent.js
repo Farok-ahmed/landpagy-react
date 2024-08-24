@@ -3,7 +3,7 @@ import React from "react";
 export default function PostDetailContent() {
   return (
     <div className="single-post-item">
-      <a className="post-img" href="#">
+      <a className="post-img" href="/">
         <img
           className="mb-20"
           src="/images/blog/single-post1.jpg"

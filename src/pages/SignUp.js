@@ -69,22 +69,22 @@ export default function SignUp() {
 
                   <ul className="create-with-list mt-45 mb-35">
                     <li>
-                      <a href="#">
+                      <a href="/">
                         <img src="/images/signup/icon1.svg" alt="Icon" />
                       </a>
                     </li>
                     <li>
-                      <a href="#">
+                      <a href="/">
                         <img src="/images/signup/icon2.svg" alt="Icon" />
                       </a>
                     </li>
                     <li>
-                      <a href="#">
+                      <a href="/">
                         <img src="/images/signup/icon3.svg" alt="Icon" />
                       </a>
                     </li>
                     <li>
-                      <a href="#">
+                      <a href="/">
                         <img src="/images/signup/icon4.svg" alt="Icon" />
                       </a>
                     </li>
@@ -142,7 +142,7 @@ export default function SignUp() {
                       </p>
                       <p className="form-text mt-15">
                         By clicking “Sign up” you agree to our
-                        <a href="#">Terms of Service.</a>
+                        <a href="/">Terms of Service.</a>
                       </p>
                     </div>
                   </div>

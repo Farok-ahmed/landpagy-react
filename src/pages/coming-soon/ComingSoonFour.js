@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import Timer from "../../components/Timer/Timer";
 
 export default function ComingSoonFour() {
   return (
@@ -59,11 +60,9 @@ export default function ComingSoonFour() {
                 Subscribe to the newslater to stay in the latest updates.
               </p>
 
-              <div
-                className="comming-countdown"
-                id="timer"
-                data-endtime="25 june 2030 10:00:00 GMT+01:00"
-              ></div>
+              {/* Timer */}
+
+              <Timer endTime="2024-12-31T23:59:59" />
 
               <form className="form-group">
                 <input

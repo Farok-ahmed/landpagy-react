@@ -22,7 +22,7 @@ export default function FeatureTwo() {
           </div>
           <div className="col-md-6 col-lg-7">
             <div className="features-image">
-              <img src="/images/features/features-2.png" alt="Features Image" />
+              <img src="/images/features/features-2.png" alt="Features " />
             </div>
           </div>
         </div>

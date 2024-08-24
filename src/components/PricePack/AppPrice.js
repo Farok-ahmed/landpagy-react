@@ -30,7 +30,7 @@ export default function AppPrice() {
                   alt="Border"
                 />
               </span>
-              Price
+              {""} Price
             </h2>
             <p className="title-text text-center mb-40">
               <span className="offer">Save over 30%</span> when you select
@@ -118,7 +118,7 @@ export default function AppPrice() {
                         <li>Order Notifications</li>
                         <li>Landing Pages</li>
                       </ul>
-                      <a href="#" className="btn">
+                      <a href="/" className="btn">
                         Start Free Trial
                       </a>
                     </div>
@@ -162,7 +162,7 @@ export default function AppPrice() {
                         <li>Order Notifications</li>
                         <li>Landing Pages</li>
                       </ul>
-                      <a href="#" className="btn">
+                      <a href="/" className="btn">
                         Start Free Trial
                       </a>
                     </div>
@@ -201,7 +201,7 @@ export default function AppPrice() {
                         <li>Order Notifications</li>
                         <li>Landing Pages</li>
                       </ul>
-                      <a href="#" className="btn">
+                      <a href="/" className="btn">
                         Start Free Trial
                       </a>
                     </div>
@@ -246,7 +246,7 @@ export default function AppPrice() {
                         <li>Order Notifications</li>
                         <li>Landing Pages</li>
                       </ul>
-                      <a href="#" className="btn">
+                      <a href="/" className="btn">
                         Start Free Trial
                       </a>
                     </div>
@@ -287,7 +287,7 @@ export default function AppPrice() {
                         <li>Order Notifications</li>
                         <li>Landing Pages</li>
                       </ul>
-                      <a href="#" className="btn">
+                      <a href="/" className="btn">
                         Start Free Trial
                       </a>
                     </div>
@@ -323,7 +323,7 @@ export default function AppPrice() {
                         <li>Order Notifications</li>
                         <li>Landing Pages</li>
                       </ul>
-                      <a href="#" className="btn">
+                      <a href="/" className="btn">
                         Start Free Trial
                       </a>
                     </div>
@@ -343,7 +343,7 @@ export default function AppPrice() {
               <h5 className="question-title mb-10">Have any questions?</h5>
               <p className="question-text">
                 If you have any question about the pricing, feel free to
-                <a href="#">get in touch</a> with us, we will be happy to assist
+                <a href="/">get in touch</a> with us, we will be happy to assist
                 you.
               </p>
             </div>

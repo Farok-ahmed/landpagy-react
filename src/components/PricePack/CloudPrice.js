@@ -1,50 +1,14 @@
 import React from "react";
-import { useParallax } from "react-scroll-parallax";
+import { Parallax } from "react-scroll-parallax";
 
 export default function CloudPrice() {
-  const shape1Parallax = useParallax({
-    translateX: [-20, 0, "easeInQuad"],
-    translateY: [0, 0, "easeInQuad"],
-    rotateY: 0,
-  });
-
-  const shape2Parallax = useParallax({
-    translateX: [20, 0, "easeInQuad"],
-    translateY: [0, 0, "easeInQuad"],
-    rotateY: 0,
-  });
-
-  const shape3Parallax = useParallax({
-    translateX: [30, 0, "easeInQuad"],
-    translateY: [0, 0, "easeInQuad"],
-    rotateY: 0,
-  });
-
-  const shape4Parallax = useParallax({
-    translateX: [0, 0, "easeInQuad"],
-    translateY: [20, 0, "easeInQuad"],
-    rotateY: 0,
-  });
-
-  const shape5Parallax = useParallax({
-    translateX: [0, 0, "easeInQuad"],
-    translateY: [30, 0, "easeInQuad"],
-    rotateY: 0,
-  });
-
-  const shape6Parallax = useParallax({
-    translateX: [30, 0, "easeInQuad"],
-    translateY: [0, 0, "easeInQuad"],
-    rotateY: 0,
-  });
-
   return (
     <section className="cloud-pricing-area bg-gray pt-130 pb-140">
       <div className="container">
         <div className="row">
           <div className="col-lg-8 offset-lg-2">
-            <h2 className="pricing-title text-center cloud-heading-2 mb-55">
-              Find the Storage
+            <h2 className="text-center pricing-title cloud-heading-2 mb-55">
+              Find the Storage {""}
               <span>
                 Plan
                 <svg
@@ -61,7 +25,7 @@ export default function CloudPrice() {
                   />
                 </svg>
               </span>
-              that’s Right for You.
+              {""} that’s Right for You.
             </h2>
           </div>
         </div>
@@ -77,52 +41,88 @@ export default function CloudPrice() {
                   <img src="/images/home_9/shapes/shape10.svg" alt="Shape" />
                 </div>
                 <div className="shape">
-                  <img
-                    src="/images/home_9/shapes/shape11-1.svg"
-                    alt="Shape"
-                    ref={shape1Parallax.ref}
-                  />
+                  <Parallax
+                    translateX={["-20px", "20px"]}
+                    translateY={["0px", "0px"]}
+                    rotateY={[0, 0]}
+                    easing="easeInQuad"
+                  >
+                    <img
+                      src="/images/home_9/shapes/shape11-1.svg"
+                      alt="Shape"
+                    />
+                  </Parallax>
                 </div>
                 <div className="shape">
-                  <img
-                    src="/images/home_9/shapes/shape11-2.svg"
-                    alt="Shape"
-                    ref={shape2Parallax.ref}
-                  />
+                  <Parallax
+                    translateX={["20px", "0px"]}
+                    translateY={["0px", "0px"]}
+                    rotateY={[0, 0]}
+                    easing="easeInQuad"
+                  >
+                    <img
+                      data-parallax='{"x":20, "y":0, "rotateY":0}'
+                      src="/images/home_9/shapes/shape11-2.svg"
+                      alt="Shape"
+                    />
+                  </Parallax>
                 </div>
                 <div className="shape">
-                  <img
-                    src="/images/home_9/shapes/shape11-3.svg"
-                    alt="Shape"
-                    ref={shape3Parallax.ref}
-                  />
+                  <Parallax
+                    translateX={["30px", "0px"]}
+                    translateY={["0px", "0px"]}
+                    rotateY={[0, 0]}
+                    easing="easeInQuad"
+                  >
+                    <img
+                      src="/images/home_9/shapes/shape11-3.svg"
+                      alt="Shape"
+                    />
+                  </Parallax>
                 </div>
                 <div className="shape">
-                  <img
-                    src="/images/home_9/shapes/shape11-4.svg"
-                    alt="Shape"
-                    ref={shape4Parallax.ref}
-                  />
+                  <Parallax
+                    translateX={["0px", "0px"]}
+                    translateY={["20px", "0px"]}
+                    rotateY={[0, 0]}
+                    easing="easeInQuad"
+                  >
+                    <img
+                      src="/images/home_9/shapes/shape11-4.svg"
+                      alt="Shape"
+                    />
+                  </Parallax>
                 </div>
                 <div className="shape">
-                  <img
-                    src="/images/home_9/shapes/shape11-5.svg"
-                    alt="Shape"
-                    ref={shape5Parallax.ref}
-                  />
+                  <Parallax
+                    translateX={["0px", "0px"]}
+                    translateY={["30px", "0px"]}
+                    rotateY={[0, 0]}
+                    easing="easeInQuad"
+                  >
+                    <img
+                      src="/images/home_9/shapes/shape11-5.svg"
+                      alt="Shape"
+                    />
+                  </Parallax>
                 </div>
                 <div className="shape">
-                  <img
-                    src="/images/home_9/shapes/shape11-6.svg"
-                    alt="Shape"
-                    ref={shape6Parallax.ref}
-                  />
+                  <Parallax
+                    translateX={["30px", "0px"]}
+                    translateY={["0px", "0px"]}
+                    rotateY={[0, 0]}
+                    easing="easeInQuad"
+                  >
+                    <img
+                      src="/images/home_9/shapes/shape11-6.svg"
+                      alt="Shape"
+                    />
+                  </Parallax>
                 </div>
               </div>
               <img src="/images/home_9/pricing-img.png" alt="Image" />
             </div>
           </div>
-
           <div className="col-lg-8">
             <div
               className="cloud-pricing-wrapp wow fadeInRight"
@@ -198,7 +198,7 @@ export default function CloudPrice() {
                     </div>
                     <div className="price">
                       <p className="type">$1.99/month</p>
-                      <a href="#" className="btn-purchase">
+                      <a href="/" className="btn-purchase">
                         Purchase
                       </a>
                     </div>
@@ -216,7 +216,7 @@ export default function CloudPrice() {
                     </div>
                     <div className="price">
                       <p className="type">$4.99/month</p>
-                      <a href="#" className="btn-purchase">
+                      <a href="/" className="btn-purchase">
                         Purchase
                       </a>
                     </div>
@@ -235,7 +235,7 @@ export default function CloudPrice() {
                     </div>
                     <div className="price">
                       <p className="type">$9.99/month</p>
-                      <a href="#" className="btn-purchase">
+                      <a href="/" className="btn-purchase">
                         Purchase
                       </a>
                     </div>
@@ -281,7 +281,7 @@ export default function CloudPrice() {
                     </div>
                     <div className="price">
                       <p className="type">$19.99/annual</p>
-                      <a href="#" className="btn-purchase">
+                      <a href="/" className="btn-purchase">
                         Purchase
                       </a>
                     </div>
@@ -299,7 +299,7 @@ export default function CloudPrice() {
                     </div>
                     <div className="price">
                       <p className="type">$49.99/annual</p>
-                      <a href="#" className="btn-purchase">
+                      <a href="/" className="btn-purchase">
                         Purchase
                       </a>
                     </div>
@@ -318,7 +318,7 @@ export default function CloudPrice() {
                     </div>
                     <div className="price">
                       <p className="type">$99.99/annual</p>
-                      <a href="#" className="btn-purchase">
+                      <a href="/" className="btn-purchase">
                         Purchase
                       </a>
                     </div>

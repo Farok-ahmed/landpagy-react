@@ -90,7 +90,7 @@ export default function AppTestimonial() {
               className="section-title cloud-heading-2 wow fadeInDown mb-55"
               data-wow-delay="0.2s"
             >
-              What Our
+              What Our {""}
               <span>
                 Client
                 <img
@@ -99,7 +99,7 @@ export default function AppTestimonial() {
                   alt="Border"
                 />
               </span>
-              Say
+              {""} Say
             </h2>
           </div>
         </div>
@@ -119,19 +119,19 @@ export default function AppTestimonial() {
                     <span className="role">{client.role}</span>
                   </div>
                   <div className="rating">
-                    <a href="#">
+                    <a href="/">
                       <i className="icon_star"></i>
                     </a>
-                    <a href="#">
+                    <a href="/">
                       <i className="icon_star"></i>
                     </a>
-                    <a href="#">
+                    <a href="/">
                       <i className="icon_star"></i>
                     </a>
-                    <a href="#">
+                    <a href="/">
                       <i className="icon_star"></i>
                     </a>
-                    <a href="#">
+                    <a href="/">
                       <i className="icon_star"></i>
                     </a>
                   </div>

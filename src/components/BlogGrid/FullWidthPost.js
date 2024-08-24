@@ -15,12 +15,12 @@ export default function FullWidthPost() {
           <div className="col-lg-5 p-0">
             <div className="b_top_post_content">
               <div className="post_tag">
-                <a href="#">9 Min Read</a>
-                <a className="c_blue" href="#">
+                <a href="/">9 Min Read</a>
+                <a className="c_blue" href="/">
                   WordPress
                 </a>
               </div>
-              <a href="#">
+              <a href="/">
                 <h3>10 WordPress Security Issues And How to Fix Them</h3>
               </a>
               <p>
@@ -28,7 +28,7 @@ export default function FullWidthPost() {
                 sir jolly good such a fibber up the kyver golly gosh David, naff
                 chap.!
               </p>
-              <a href="#" className="learn_btn">
+              <a href="/" className="learn_btn">
                 Continue Reading<i className="arrow_right"></i>
               </a>
               <div className="media post_author">

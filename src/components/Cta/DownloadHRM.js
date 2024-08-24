@@ -31,7 +31,7 @@ export default function DownloadHRM() {
           <div className="col-md-4 col-lg-6">
             <div className="store-wrap text-md-end">
               <a
-                href="#"
+                href="/"
                 className="app-store-link wow fadeInLeft"
                 data-wow-delay="0.4s"
               >
@@ -41,7 +41,7 @@ export default function DownloadHRM() {
                 </p>
               </a>
               <a
-                href="#"
+                href="/"
                 className="app-store-link ms-lg-4 ms-0 mt-lg-0 mt-3 wow fadeInRight"
                 data-wow-delay="0.4s"
               >

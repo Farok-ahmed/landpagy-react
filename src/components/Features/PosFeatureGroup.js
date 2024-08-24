@@ -23,7 +23,7 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="#" className="features-name">
+              <a href="/" className="features-name">
                 Clothing store
               </a>
             </div>
@@ -35,7 +35,7 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="#" className="features-name">
+              <a href="/" className="features-name">
                 Coffee shop
               </a>
             </div>
@@ -47,7 +47,7 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="#" className="features-name">
+              <a href="/" className="features-name">
                 Furniture store
               </a>
             </div>
@@ -59,7 +59,7 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="#" className="features-name">
+              <a href="/" className="features-name">
                 Jewelry store
               </a>
             </div>
@@ -71,7 +71,7 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="#" className="features-name">
+              <a href="/" className="features-name">
                 Food truck
               </a>
             </div>
@@ -83,7 +83,7 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="#" className="features-name">
+              <a href="/" className="features-name">
                 Gift store
               </a>
             </div>
@@ -95,7 +95,7 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="#" className="features-name">
+              <a href="/" className="features-name">
                 Pet store
               </a>
             </div>
@@ -107,7 +107,7 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="#" className="features-name">
+              <a href="/" className="features-name">
                 Retail examples
               </a>
             </div>

@@ -32,10 +32,10 @@ export default function HelpTestimonial() {
           <Swiper {...swiperOptions}>
             <SwiperSlide className=" testimonial-wrapper-four">
               <div className="testimonial-item">
-                <div className="testimonial-image">
+                <div className="testimonial-">
                   <img
-                    src="/images/testimonial/testimonial-image.png"
-                    alt="Testimonial Image"
+                    src="/images/testimonial/testimonial-.png"
+                    alt="Testimonial "
                   />
                 </div>
                 <div className="testimonial-right-content">
@@ -80,10 +80,10 @@ export default function HelpTestimonial() {
             </SwiperSlide>
             <SwiperSlide className=" testimonial-wrapper-four">
               <div className="testimonial-item">
-                <div className="testimonial-image">
+                <div className="testimonial-">
                   <img
-                    src="/images/testimonial/testimonial-image.png"
-                    alt="Testimonial Image"
+                    src="/images/testimonial/testimonial-.png"
+                    alt="Testimonial "
                   />
                 </div>
                 <div className="testimonial-right-content">
@@ -128,10 +128,10 @@ export default function HelpTestimonial() {
             </SwiperSlide>
             <SwiperSlide className="testimonial-wrapper-four">
               <div className="testimonial-item">
-                <div className="testimonial-image">
+                <div className="testimonial-">
                   <img
-                    src="/images/testimonial/testimonial-image.png"
-                    alt="Testimonial Image"
+                    src="/images/testimonial/testimonial-.png"
+                    alt="Testimonial "
                   />
                 </div>
                 <div className="testimonial-right-content">

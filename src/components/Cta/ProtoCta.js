@@ -40,7 +40,7 @@ export default function ProtoCta() {
               Empower your entire team today
             </p>
             <a
-              href="#"
+              href="/"
               className="cta-btn btn-yellow wow fadeInRight"
               data-wow-delay="0.2s"
             >

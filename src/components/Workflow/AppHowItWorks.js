@@ -21,7 +21,7 @@ const slides = [
       <>
         Setup your account and tell us a bit about your employment and salary so
         we can tell you how much of your wage you can access today
-        <a className="btn-more" href="#">
+        <a className="btn-more" href="/">
           Learn more
           <img
             className="icon"
@@ -190,7 +190,7 @@ export default function AppHowItWorks() {
                   Setup your account and tell us a bit about your employment and
                   salary so we can tell you how much of your wage you can access
                   today
-                  <a className="btn-more" href="#">
+                  <a className="btn-more" href="/">
                     Learn more
                     <img
                       className="icon"

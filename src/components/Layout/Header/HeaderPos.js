@@ -86,7 +86,7 @@ export default function HeaderPos() {
                     >
                       {item.submenu ? (
                         <>
-                          <a href="#" className="nav-link">
+                          <a href="/" className="nav-link">
                             {item.name}
                           </a>
                           <i

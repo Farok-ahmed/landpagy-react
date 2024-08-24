@@ -8,7 +8,7 @@ import CloudTestimonial from "../components/Testimonial/CloudTestimonial";
 import CloudIntegration from "../components/Integrations/CloudIntegration";
 import CloudFooter from "../components/Layout/Footer/CloudFooter";
 import CloudCounter from "../components/Counter/CloudCounter";
-import CloudCta from "../components/Cta/CloudCta";
+import CloudCtaTwo from "../components/Cta/CloudCtaTwo";
 
 export default function HomeCloud() {
   useEffect(() => {
@@ -49,7 +49,7 @@ export default function HomeCloud() {
       <CloudPrice />
       <CloudTestimonial />
       <CloudIntegration />
-      <CloudCta />
+      <CloudCtaTwo />
       <CloudCounter />
       <CloudFooter />
     </div>

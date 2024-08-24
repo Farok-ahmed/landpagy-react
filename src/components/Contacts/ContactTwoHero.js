@@ -31,7 +31,7 @@ export default function ContactTwoHero() {
                   We’ll help you find the right products and pricing for your
                   business.
                 </p>
-                <a href="#" className="item-btn btn btn-red">
+                <a href="/" className="item-btn btn btn-red">
                   {" "}
                   Contact Sales{" "}
                 </a>
@@ -53,7 +53,7 @@ export default function ContactTwoHero() {
                   Our help center is fresh and always open for business. If you
                   can’t find the answer.
                 </p>
-                <a href="#" className="item-btn btn btn-red">
+                <a href="/" className="item-btn btn btn-red">
                   {" "}
                   Go to the help center{" "}
                 </a>

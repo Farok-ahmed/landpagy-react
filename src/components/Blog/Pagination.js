@@ -8,17 +8,17 @@ export default function Pagination() {
           <span className="page-link">1</span>
         </li>
         <li className="page-item">
-          <a className="page-link" href="#">
+          <a className="page-link" href="/">
             2
           </a>
         </li>
         <li className="page-item">
-          <a className="page-link" href="#">
+          <a className="page-link" href="/">
             3
           </a>
         </li>
         <li className="page-item">
-          <a className="page-link" href="#">
+          <a className="page-link" href="/">
             <i className="fas fa-chevron-right"></i>
           </a>
         </li>

@@ -112,7 +112,7 @@ export default function FaqsSecondary() {
                 aria-labelledby="home-tab"
               >
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.2s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       What is your refund policy and terms and conditions?
                     </h4>
@@ -125,7 +125,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.3s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many shortcodes/blocks/elements are there in Landpagy?
                     </h4>
@@ -137,7 +137,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.4s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is Landpagy Gutenberg compatible and latest WordPress
                       supported?
@@ -146,7 +146,7 @@ export default function FaqsSecondary() {
                   <p>Yes, Landpagy is compatible with Gutenberg.</p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.5s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many websites can I use Landpagy in with a regular
                       license?
@@ -159,7 +159,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.6s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is there a warranty on my item or a guarantee on my item?
                     </h4>
@@ -178,7 +178,7 @@ export default function FaqsSecondary() {
                 aria-labelledby="profile-tab"
               >
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.2s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       What is your refund policy and terms and conditions?
                     </h4>
@@ -191,7 +191,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.3s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many shortcodes/blocks/elements are there in Landpagy?
                     </h4>
@@ -203,7 +203,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.4s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is Landpagy Gutenberg compatible and latest WordPress
                       supported?
@@ -212,7 +212,7 @@ export default function FaqsSecondary() {
                   <p>Yes, Landpagy is compatible with Gutenberg.</p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.5s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many websites can I use Landpagy in with a regular
                       license?
@@ -225,7 +225,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.6s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is there a warranty on my item or a guarantee on my item?
                     </h4>
@@ -244,7 +244,7 @@ export default function FaqsSecondary() {
                 aria-labelledby="contact-tab"
               >
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.2s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       What is your refund policy and terms and conditions?
                     </h4>
@@ -257,7 +257,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.4s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many shortcodes/blocks/elements are there in Landpagy?
                     </h4>
@@ -269,7 +269,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.6s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is Landpagy Gutenberg compatible and latest WordPress
                       supported?
@@ -278,7 +278,7 @@ export default function FaqsSecondary() {
                   <p>Yes, Landpagy is compatible with Gutenberg.</p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.8s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many websites can I use Landpagy in with a regular
                       license?
@@ -291,7 +291,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.9s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is there a warranty on my item or a guarantee on my item?
                     </h4>
@@ -310,7 +310,7 @@ export default function FaqsSecondary() {
                 aria-labelledby="return-tab"
               >
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.2s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       What is your refund policy and terms and conditions?
                     </h4>
@@ -323,7 +323,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.4s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many shortcodes/blocks/elements are there in Landpagy?
                     </h4>
@@ -335,7 +335,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.6s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is Landpagy Gutenberg compatible and latest WordPress
                       supported?
@@ -344,7 +344,7 @@ export default function FaqsSecondary() {
                   <p>Yes, Landpagy is compatible with Gutenberg.</p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.8s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many websites can I use Landpagy in with a regular
                       license?
@@ -357,7 +357,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.9s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is there a warranty on my item or a guarantee on my item?
                     </h4>
@@ -376,7 +376,7 @@ export default function FaqsSecondary() {
                 aria-labelledby="online-tab"
               >
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.2s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       What is your refund policy and terms and conditions?
                     </h4>
@@ -389,7 +389,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.4s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many shortcodes/blocks/elements are there in Landpagy?
                     </h4>
@@ -401,7 +401,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.6s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is Landpagy Gutenberg compatible and latest WordPress
                       supported?
@@ -410,7 +410,7 @@ export default function FaqsSecondary() {
                   <p>Yes, Landpagy is compatible with Gutenberg.</p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.8s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many websites can I use Landpagy in with a regular
                       license?
@@ -423,7 +423,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.9s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is there a warranty on my item or a guarantee on my item?
                     </h4>
@@ -442,7 +442,7 @@ export default function FaqsSecondary() {
                 aria-labelledby="technical-tab"
               >
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.2s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       What is your refund policy and terms and conditions?
                     </h4>
@@ -455,7 +455,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.4s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many shortcodes/blocks/elements are there in Landpagy?
                     </h4>
@@ -467,7 +467,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.6s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is Landpagy Gutenberg compatible and latest WordPress
                       supported?
@@ -476,7 +476,7 @@ export default function FaqsSecondary() {
                   <p>Yes, Landpagy is compatible with Gutenberg.</p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.8s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many websites can I use Landpagy in with a regular
                       license?
@@ -489,7 +489,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.9s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is there a warranty on my item or a guarantee on my item?
                     </h4>
@@ -508,7 +508,7 @@ export default function FaqsSecondary() {
                 aria-labelledby="errors-tab"
               >
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.2s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       What is your refund policy and terms and conditions?
                     </h4>
@@ -521,7 +521,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.4s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many shortcodes/blocks/elements are there in Landpagy?
                     </h4>
@@ -533,7 +533,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.6s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is Landpagy Gutenberg compatible and latest WordPress
                       supported?
@@ -542,7 +542,7 @@ export default function FaqsSecondary() {
                   <p>Yes, Landpagy is compatible with Gutenberg.</p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.8s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       How many websites can I use Landpagy in with a regular
                       license?
@@ -555,7 +555,7 @@ export default function FaqsSecondary() {
                   </p>
                 </div>
                 <div className="ques_item wow fadeInUp" data-wow-delay="0.9s">
-                  <a href="#">
+                  <a href="/">
                     <h4>
                       Is there a warranty on my item or a guarantee on my item?
                     </h4>

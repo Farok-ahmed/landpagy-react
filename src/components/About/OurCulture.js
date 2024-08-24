@@ -20,7 +20,7 @@ export default function OurCulture() {
                 <h4 className="item-text">
                   We don’t just value differences—we celebrate them.
                 </h4>
-                <a href="#" className="item-link">
+                <a href="/" className="item-link">
                   Find out more
                 </a>
               </div>
@@ -30,7 +30,7 @@ export default function OurCulture() {
                   “Landpagy thrives because of the exceptional talent we have
                   attracted.”
                 </h4>
-                <a href="#" className="item-link">
+                <a href="/" className="item-link">
                   Zuhura Ummha <br />
                   Chairman of the Board and CTO
                 </a>
@@ -43,7 +43,7 @@ export default function OurCulture() {
                 <h4 className="item-text">
                   At Oracle, we know that sustainability is good business.
                 </h4>
-                <a href="#" className="item-link">
+                <a href="/" className="item-link">
                   Learn how
                 </a>
               </div>
@@ -52,7 +52,7 @@ export default function OurCulture() {
                 <h4 className="item-text">
                   Make a difference? You’ve come to the right place.
                 </h4>
-                <a href="#" className="item-link">
+                <a href="/" className="item-link">
                   Find opportunities
                 </a>
               </div>

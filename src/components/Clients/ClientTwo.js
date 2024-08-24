@@ -67,7 +67,7 @@ export default function ClientTwo() {
         </div>
 
         <div className="row text-center">
-          <a className="customer-more" href="#">
+          <a className="customer-more" href="/">
             More customer stories <i className="arrow_right"></i>
           </a>
         </div>

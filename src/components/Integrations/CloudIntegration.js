@@ -26,7 +26,7 @@ export default function CloudIntegration() {
               </span>{" "}
               with These Softwares
             </h2>
-            <a href="#" className="apps-btn mb-100">
+            <a href="/" className="apps-btn mb-100">
               Learn more about Integration{" "}
               <img
                 className="icon"

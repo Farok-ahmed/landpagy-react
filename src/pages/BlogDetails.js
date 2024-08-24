@@ -50,7 +50,7 @@ export default function BlogDetails() {
 
                 <div className="social-link-widget mb-55">
                   <div className="social-item">
-                    <a href="#">
+                    <a href="/">
                       <img
                         src="/images/blog/facebook-icon.svg"
                         alt="Facebook Icon"
@@ -61,7 +61,7 @@ export default function BlogDetails() {
                     </a>
                   </div>
                   <div className="social-item">
-                    <a href="#">
+                    <a href="/">
                       <img
                         src="/images/blog/twitter-icon.svg"
                         alt="Twitter Icon"
@@ -72,7 +72,7 @@ export default function BlogDetails() {
                     </a>
                   </div>
                   <div className="social-item">
-                    <a href="#">
+                    <a href="/">
                       <img
                         src="/images/blog/youtube-icon.svg"
                         alt="Youtube Icon"
@@ -88,37 +88,37 @@ export default function BlogDetails() {
                   <h4 className="widget-title">Categories</h4>
                   <ul className="list-unstyled categorie-list">
                     <li>
-                      <a href="#">
+                      <a href="/">
                         Development Tips <span>(10)</span>
                       </a>
                     </li>
                     <li>
-                      <a href="#">
+                      <a href="/">
                         Product Update <span>(9)</span>
                       </a>
                     </li>
                     <li>
-                      <a href="#">
+                      <a href="/">
                         Case Study <span>(12)</span>
                       </a>
                     </li>
                     <li>
-                      <a href="#">
+                      <a href="/">
                         Creative <span>(07)</span>
                       </a>
                     </li>
                     <li>
-                      <a href="#">
+                      <a href="/">
                         Inspiration <span>(06)</span>
                       </a>
                     </li>
                     <li>
-                      <a href="#">
+                      <a href="/">
                         Landpagy <span>(11)</span>
                       </a>
                     </li>
                     <li>
-                      <a href="#">
+                      <a href="/">
                         Lifestyle <span>(05)</span>
                       </a>
                     </li>
@@ -131,37 +131,37 @@ export default function BlogDetails() {
                   <h4 className="widget-title">Tags</h4>
                   <ul className="list-unstyled tag-list">
                     <li>
-                      <a href="#">WordPress</a>
+                      <a href="/">WordPress</a>
                     </li>
                     <li>
-                      <a href="#">web design</a>
+                      <a href="/">web design</a>
                     </li>
                     <li>
-                      <a href="#">ui/ux</a>
+                      <a href="/">ui/ux</a>
                     </li>
                     <li>
-                      <a href="#">saas</a>
+                      <a href="/">saas</a>
                     </li>
                     <li>
-                      <a href="#">software</a>
+                      <a href="/">software</a>
                     </li>
                     <li>
-                      <a href="#">creative</a>
+                      <a href="/">creative</a>
                     </li>
                     <li>
-                      <a href="#">product</a>
+                      <a href="/">product</a>
                     </li>
                     <li>
-                      <a href="#">development</a>
+                      <a href="/">development</a>
                     </li>
                     <li>
-                      <a href="#">design</a>
+                      <a href="/">design</a>
                     </li>
                     <li>
-                      <a href="#">sequrity</a>
+                      <a href="/">sequrity</a>
                     </li>
                     <li>
-                      <a href="#">agency</a>
+                      <a href="/">agency</a>
                     </li>
                   </ul>
                 </div>
@@ -169,22 +169,22 @@ export default function BlogDetails() {
                 <div className="instagram-widget">
                   <h4 className="widget-title">Instragram</h4>
                   <div className="instagram-items">
-                    <a href="#" className="instagram-item">
+                    <a href="/" className="instagram-item">
                       <img src="/images/blog/insta1.png" alt="" />
                     </a>
-                    <a href="#" className="instagram-item">
+                    <a href="/" className="instagram-item">
                       <img src="/images/blog/insta2.png" alt="" />
                     </a>
-                    <a href="#" className="instagram-item">
+                    <a href="/" className="instagram-item">
                       <img src="/images/blog/insta3.png" alt="" />
                     </a>
-                    <a href="#" className="instagram-item">
+                    <a href="/" className="instagram-item">
                       <img src="/images/blog/insta4.png" alt="" />
                     </a>
-                    <a href="#" className="instagram-item">
+                    <a href="/" className="instagram-item">
                       <img src="/images/blog/insta5.png" alt="" />
                     </a>
-                    <a href="#" className="instagram-item">
+                    <a href="/" className="instagram-item">
                       <img src="/images/blog/insta6.png" alt="" />
                     </a>
                   </div>

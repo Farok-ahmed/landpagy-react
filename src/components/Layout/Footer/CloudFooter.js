@@ -38,19 +38,19 @@ export default function CloudFooter() {
                     <h4 className="widget-title">Company</h4>
                     <ul className="widget-link-list">
                       <li>
-                        <a href="#">About us</a>
+                        <a href="/">About us</a>
                       </li>
                       <li>
-                        <a href="#">Contact us</a>
+                        <a href="/">Contact us</a>
                       </li>
                       <li>
-                        <a href="#">Plans</a>
+                        <a href="/">Plans</a>
                       </li>
                       <li>
-                        <a href="#">Security</a>
+                        <a href="/">Security</a>
                       </li>
                       <li>
-                        <a href="#">Features</a>
+                        <a href="/">Features</a>
                       </li>
                     </ul>
                   </div>
@@ -60,19 +60,19 @@ export default function CloudFooter() {
                     <h4 className="widget-title">Support</h4>
                     <ul className="widget-link-list">
                       <li>
-                        <a href="#">Help center</a>
+                        <a href="/">Help center</a>
                       </li>
                       <li>
-                        <a href="#">Contact us</a>
+                        <a href="/">Contact us</a>
                       </li>
                       <li>
-                        <a href="#">Cookies</a>
+                        <a href="/">Cookies</a>
                       </li>
                       <li>
-                        <a href="#">Privacy & terms</a>
+                        <a href="/">Privacy & terms</a>
                       </li>
                       <li>
-                        <a href="#">Sitemap</a>
+                        <a href="/">Sitemap</a>
                       </li>
                     </ul>
                   </div>
@@ -82,20 +82,20 @@ export default function CloudFooter() {
                     <h4 className="widget-title">Download</h4>
                     <ul className="widget-link-list">
                       <li>
-                        <a href="#">Drive for Mac/PC</a>
+                        <a href="/">Drive for Mac/PC</a>
                       </li>
                       <li>
-                        <a href="#">Drive for Android</a>
+                        <a href="/">Drive for Android</a>
                       </li>
                       <li>
-                        <a href="#">Drive for iOS</a>
+                        <a href="/">Drive for iOS</a>
                       </li>
                     </ul>
                   </div>
                 </div>
               </div>
             </div>
-            <div className="col-lg-4 col-md-6 mt-4 mt-lg-0">
+            <div className="mt-4 col-lg-4 col-md-6 mt-lg-0">
               <div className="footer-widget">
                 <h4 className="widget-title">Subscribe Newsletter</h4>
                 <form className="form-group">
@@ -111,17 +111,17 @@ export default function CloudFooter() {
                 <p className="mb-40">We promise to never spam your inbox.</p>
                 <ul className="widget-social-list">
                   <li>
-                    <a href="#">
+                    <a href="/">
                       <i className="fab fa-facebook-f"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="#">
+                    <a href="/">
                       <i className="fab fa-twitter"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="#">
+                    <a href="/">
                       <i className="fab fa-google"></i>
                     </a>
                   </li>
@@ -132,7 +132,7 @@ export default function CloudFooter() {
         </div>
       </div>
 
-      <div className="footer-copyright pb-40">
+      <div className="pb-40 footer-copyright">
         <div className="container">
           <div className="row align-items-center">
             <div className="col-md-3">
@@ -148,7 +148,7 @@ export default function CloudFooter() {
             <div className="col-lg-3 col-md-4">
               <div className="language-list float-md-end">
                 <form>
-                  <i className="fas fa-globe-americas"></i>
+                  <i className="fas fa-globe-americas me-1"></i>
                   <select id="select-lang">
                     <option value="English">English (United States)</option>
                     <option value="Bangla">Bangla</option>

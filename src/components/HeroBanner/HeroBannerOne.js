@@ -49,39 +49,38 @@ export default function HeroBannerOne() {
               <img
                 className="banner-shapes2 wow fadeInDown"
                 src="/images/shape/banner-shape2.svg"
-                alt="Shape Image"
+                alt="Shape "
               />
               <img
                 className="banner-shapes3 wow fadeInDownBig"
                 data-wow-duration="1.2s"
                 src="/images/shape/banner-shape3.svg"
-                alt="Shape Image"
+                alt="Shape "
               />
               <img
                 className="banner-shapes4 wow fadeInLeft"
                 src="/images/shape/banner-shape4.svg"
-                alt="Shape Image"
+                alt="Shape "
               />
               <img
                 className="banner-shapes5 wow fadeInRightBig"
                 src="/images/shape/banner-shape5.svg"
-                alt="Shape Image"
+                alt="Shape "
               />
               <img
                 className="banner-shapes6 wow fadeInDown"
                 src="/images/shape/banner-shape2.svg"
-                alt="Shape Image"
+                alt="Shape "
               />
               <img
                 className="banner-shapes7 wow fadeInRightBig"
                 src="/images/shape/banner-shape6.svg"
-                alt="Shape Image"
+                alt="Shape "
               />
             </div>
           </div>
         </div>
       </div>
-      {/* <img className="banner-shape-2" src="assets/images/shape/bg-shape-2.png" alt="Pricing Banner Shape">  */}
     </section>
   );
 }

@@ -5,9 +5,9 @@ export default function CloudFeature() {
     <section className="cloud-features-area pt-130 pb-135">
       <div className="container">
         <div className="row">
-          <div className="col-lg-12 text-center">
-            <h2 className="features-title cloud-heading-2 mb-10">
-              Secure.
+          <div className="text-center col-lg-12">
+            <h2 className="mb-10 features-title cloud-heading-2">
+              Secure. {""}
               <span>
                 Private.
                 <svg
@@ -24,17 +24,17 @@ export default function CloudFeature() {
                   />
                 </svg>
               </span>
-              Simple to use.
+              {""} Simple to use.
             </h2>
-            <p className="features-title-text mx-auto mb-65">
+            <p className="mx-auto features-title-text mb-65">
               A functional and intuitive interface with a variety of different
               customizations and features, such as encrypted file sharing.
             </p>
             <div className="features-images position-relative">
               <img
                 src="/images/home_9/features-img.png"
-                alt="Image"
-                className="features-img mx-auto mb-40"
+                alt=""
+                className="mx-auto mb-40 features-img"
               />
               <img
                 src="/images/home_9/shapes/shape9.svg"
@@ -42,7 +42,7 @@ export default function CloudFeature() {
                 className="shape"
               />
             </div>
-            <a href="#" className="features-btn">
+            <a href="/" className="features-btn">
               {" "}
               Learn more{" "}
               <img

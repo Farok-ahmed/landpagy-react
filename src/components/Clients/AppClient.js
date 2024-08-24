@@ -7,7 +7,7 @@ export default function AppClient() {
         <div className="row">
           <div className="col-lg-12">
             <h2
-              className="app-clients-title cloud-heading-2 text-center mb-35 wow fadeInUp"
+              className="text-center app-clients-title cloud-heading-2 mb-35 wow fadeInUp"
               data-wow-delay="0.3s"
             >
               <span>
@@ -18,7 +18,7 @@ export default function AppClient() {
                   alt="Border"
                 />
               </span>
-              by Companies
+              {""} by Companies
             </h2>
           </div>
         </div>
@@ -26,27 +26,27 @@ export default function AppClient() {
         <div className="row justify-content-center">
           <div className="w-50 w-md-20">
             <div className="client-image wow fadeInLeft" data-wow-delay="0.1s">
-              <img src="/images/brand/brand-1.svg" alt="Brand Image" />
+              <img src="/images/brand/brand-1.svg" alt="Brand " />
             </div>
           </div>
           <div className="w-50 w-md-20">
             <div className="client-image wow fadeInLeft" data-wow-delay="0.3s">
-              <img src="/images/brand/brand-2.svg" alt="Brand Image" />
+              <img src="/images/brand/brand-2.svg" alt="Brand " />
             </div>
           </div>
           <div className="w-50 w-md-20">
             <div className="client-image wow fadeInLeft" data-wow-delay="0.5s">
-              <img src="/images/brand/brand-3.svg" alt="Brand Image" />
+              <img src="/images/brand/brand-3.svg" alt="Brand " />
             </div>
           </div>
           <div className="w-50 w-md-20">
             <div className="client-image wow fadeInLeft" data-wow-delay="0.7s">
-              <img src="/images/brand/brand-4.svg" alt="Brand Image" />
+              <img src="/images/brand/brand-4.svg" alt="Brand " />
             </div>
           </div>
           <div className="w-50 w-md-20">
             <div className="client-image wow fadeInLeft" data-wow-delay="0.9s">
-              <img src="/images/brand/brand-5.svg" alt="Brand Image" />
+              <img src="/images/brand/brand-5.svg" alt="Brand " />
             </div>
           </div>
         </div>

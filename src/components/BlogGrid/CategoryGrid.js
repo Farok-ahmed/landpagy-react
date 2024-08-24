@@ -90,47 +90,47 @@ export default function CategoryGrid() {
         <div className="container blog-grid-container">
           <ul className="nav blog_tab">
             <li className="nav-item">
-              <Link className="nav-link active" to="/">
+              <Link className="nav-link active" to="/blog">
                 Updates
               </Link>
             </li>
             <li className="nav-item cat-woocommerce">
-              <Link className="nav-link" to="/">
+              <Link className="nav-link" to="/blog">
                 WooCommerce
               </Link>
             </li>
             <li className="nav-item cat-startups">
-              <Link className="nav-link" to="/">
+              <Link className="nav-link" to="/blog">
                 Startups
               </Link>
             </li>
             <li className="nav-item cat-laravel">
-              <Link className="nav-link" to="/">
+              <Link className="nav-link" to="/blog">
                 Laravel
               </Link>
             </li>
             <li className="nav-item cat-wordpress">
-              <Link className="nav-link" to="/">
+              <Link className="nav-link" to="/blog">
                 WordPress
               </Link>
             </li>
             <li className="nav-item cat-megento">
-              <Link className="nav-link" to="/">
+              <Link className="nav-link" to="/blog">
                 Megento
               </Link>
             </li>
             <li className="nav-item cat-startups">
-              <Link className="nav-link" to="/">
+              <Link className="nav-link" to="/blog">
                 Startups
               </Link>
             </li>
             <li className="nav-item cat-Docy">
-              <Link className="nav-link" to="/">
+              <Link className="nav-link" to="/blog">
                 Docy
               </Link>
             </li>
             <li className="nav-item cat-others">
-              <Link className="nav-link" to="/">
+              <Link className="nav-link" to="/blog">
                 Others
               </Link>
             </li>

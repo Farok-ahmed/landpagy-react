@@ -10,12 +10,12 @@ export default function ThreePostColumn() {
               <img src="/images/blog_grid/blog_grid_post7.jpg" alt="" />
               <div className="grid_post_content">
                 <div className="post_tag">
-                  <a href="#">18 Min Read</a>
-                  <a className="c_blue" href="#">
+                  <a href="/">18 Min Read</a>
+                  <a className="c_blue" href="/">
                     WordPress
                   </a>
                 </div>
-                <a href="#">
+                <a href="/">
                   <h4 className="b_title">
                     Create A WordPress Multi Step Form With weForms
                   </h4>
@@ -44,12 +44,12 @@ export default function ThreePostColumn() {
               <img src="/images/blog_grid/blog_grid_post8.jpg" alt="" />
               <div className="grid_post_content">
                 <div className="post_tag">
-                  <a href="#">18 Min Read</a>
-                  <a className="orange" href="#">
+                  <a href="/">18 Min Read</a>
+                  <a className="orange" href="/">
                     Docy
                   </a>
                 </div>
-                <a href="#">
+                <a href="/">
                   <h4 className="b_title">
                     How to Create GDPR Consent Form In WordPress
                   </h4>
@@ -78,12 +78,12 @@ export default function ThreePostColumn() {
               <img src="/images/blog_grid/blog_grid_post9.jpg" alt="" />
               <div className="grid_post_content">
                 <div className="post_tag">
-                  <a href="#">10 Min Read</a>
-                  <a className="cat-laravel" href="#">
+                  <a href="/">10 Min Read</a>
+                  <a className="cat-laravel" href="/">
                     Laravel
                   </a>
                 </div>
-                <a href="#">
+                <a href="/">
                   <h4 className="b_title">
                     Create Conditional Logic Forms & Publish
                   </h4>
@@ -108,7 +108,7 @@ export default function ThreePostColumn() {
             className="col-lg-12 text-center wow fadeInUp"
             data-wow-delay="0.3s"
           >
-            <a href="#" className="doc_border_btn all_doc_btn">
+            <a href="/" className="doc_border_btn all_doc_btn">
               Load More<i className="arrow_right"></i>
             </a>
           </div>

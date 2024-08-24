@@ -30,7 +30,7 @@ export default function BlogDetailsBreadcrumb() {
         <div className="row">
           <div className="col-lg-12">
             <div className="post-content">
-              <a href="#" className="cate-btn">
+              <a href="/" className="cate-btn">
                 Development Tips
               </a>
 
@@ -40,7 +40,7 @@ export default function BlogDetailsBreadcrumb() {
 
               <div className="d-flex">
                 <div className="post-author pr-20">
-                  <a href="#" className="auth-name">
+                  <a href="/" className="auth-name">
                     <i className="far fa-user-circle"></i> Zain Siphron
                   </a>
                 </div>

@@ -27,7 +27,7 @@ export default function CareerFeature() {
                 Our purpose is to help people and businesses prosper. That's why
                 we're simple and personal in all that we do.
               </p>
-              <a href="#" className="btn">
+              <a href="/" className="btn">
                 Learn more
               </a>
             </div>
@@ -42,7 +42,7 @@ export default function CareerFeature() {
                 Unique skills and diverse backgrounds allow us to grow and
                 prosper. See where you could make a difference.
               </p>
-              <a href="#" className="btn">
+              <a href="/" className="btn">
                 Explore
               </a>
             </div>
@@ -57,7 +57,7 @@ export default function CareerFeature() {
                 Whether you're a student purusing a graduate pursuing a career,
                 put your talents to the test at Santander US.
               </p>
-              <a href="#" className="btn">
+              <a href="/" className="btn">
                 Find out more
               </a>
             </div>
@@ -72,7 +72,7 @@ export default function CareerFeature() {
                 Learn more about the comprehensive benefits packages that we are
                 offering to you and your family.
               </p>
-              <a href="#" className="btn">
+              <a href="/" className="btn">
                 Discover
               </a>
             </div>
@@ -87,7 +87,7 @@ export default function CareerFeature() {
                 At Landpagy, we seek out all off diverse viewpoints. It's why we
                 work hard to build an inclusive environment.
               </p>
-              <a href="#" className="btn">
+              <a href="/" className="btn">
                 Read more
               </a>
             </div>
@@ -102,7 +102,7 @@ export default function CareerFeature() {
                 When you become a member of Santander's talent community, you'll
                 receive job opportunity alerts here.
               </p>
-              <a href="#" className="btn">
+              <a href="/" className="btn">
                 Join Now
               </a>
             </div>

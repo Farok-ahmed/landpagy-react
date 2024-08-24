@@ -1,5 +1,4 @@
 import React from "react";
-import ServiceFooter from "../components/Layout/Footer/ServiceFooter";
 import AboutCta from "../components/About/AboutCta";
 import AboutOneHero from "../components/About/AboutOneHero";
 import AboutOneClient from "../components/Clients/AboutOneClient";
@@ -9,10 +8,11 @@ import AboutTestimonial from "../components/About/AboutTestimonial";
 import HeaderOne from "../components/Layout/Header/HeaderOne";
 import AboutCounter from "../components/Counter/AboutCounter";
 import OurStory from "../components/About/OurStory";
+import FooterOne from "../components/Layout/Footer/FooterOne";
 
 export default function AboutOne() {
   return (
-    <div>
+    <>
       <HeaderOne />
       <AboutOneHero />
       <AboutCounter />
@@ -22,7 +22,7 @@ export default function AboutOne() {
       <AboutTeam />
       <AboutOneClient />
       <AboutCta />
-      <ServiceFooter />
-    </div>
+      <FooterOne />
+    </>
   );
 }

@@ -20,13 +20,13 @@ export default function HelpCenterHero() {
               <ul className="popular-article">
                 <li className="mr-1">Popular help articles:</li>
                 <li>
-                  <a href="#">Create Lands,</a>
+                  <a href="/">Create Lands,</a>
                 </li>
                 <li>
-                  <a href="#">Understand tasks,</a>
+                  <a href="/">Understand tasks,</a>
                 </li>
                 <li>
-                  <a href="#">Troubleshoot error codes</a>
+                  <a href="/">Troubleshoot error codes</a>
                 </li>
               </ul>
             </div>

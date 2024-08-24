@@ -18,10 +18,10 @@ export default function OfficeAddress() {
                   San Francisco, CA 94103
                 </p>
                 <p>
-                  <a href="#">www.zendesk.com</a>
+                  <a href="/">www.zendesk.com</a>
                 </p>
                 <p>
-                  <a href="#">(+10)-770-0090</a>
+                  <a href="/">(+10)-770-0090</a>
                 </p>
               </div>
               <div className="location-item">
@@ -32,10 +32,10 @@ export default function OfficeAddress() {
                   Amsterdam, Netherlands
                 </p>
                 <p>
-                  <a href="#">www.landpagy.nl</a>
+                  <a href="/">www.landpagy.nl</a>
                 </p>
                 <p>
-                  <a href="#">(+010)-770-0090</a>
+                  <a href="/">(+010)-770-0090</a>
                 </p>
               </div>
               <div className="location-item">
@@ -46,10 +46,10 @@ export default function OfficeAddress() {
                   Madrid ,Spain
                 </p>
                 <p>
-                  <a href="#">www.landpagy.es</a>
+                  <a href="/">www.landpagy.es</a>
                 </p>
                 <p>
-                  <a href="#">(+34) 00 000 0000</a>
+                  <a href="/">(+34) 00 000 0000</a>
                 </p>
               </div>
               <div className="location-item">
@@ -60,10 +60,10 @@ export default function OfficeAddress() {
                   Marina One West Tower
                 </p>
                 <p>
-                  <a href="#">www.landpagy.nl</a>
+                  <a href="/">www.landpagy.nl</a>
                 </p>
                 <p>
-                  <a href="#">(+069)-0098-087</a>
+                  <a href="/">(+069)-0098-087</a>
                 </p>
               </div>
             </div>

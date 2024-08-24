@@ -20,7 +20,7 @@ export default function CtaTwo() {
             >
               <h2>Looking for a Custom Design Landing Page?</h2>
               <p>We can create it as per your requirements.</p>
-              <a href="#">GET A QUOTE NOW</a>
+              <a href="/">GET A QUOTE NOW</a>
             </div>
           </div>
         </div>

@@ -110,7 +110,7 @@ export default function AppLandingHero() {
               data-wow-delay="0.3s"
             >
               <h1 className="banner-title mb-35">
-                Welcome to Landpagy Get the
+                Welcome to Landpagy Get the {""}
                 <span>
                   App Now
                   <img
@@ -119,14 +119,14 @@ export default function AppLandingHero() {
                     alt="Border"
                   />
                 </span>
-                & Enjoy
+                {""} & Enjoy
               </h1>
               <p className="banner-text mb-55">
                 Why I say old chap that is spiffing cobblers brolly owt to do
                 with me, gormless pukka are you taking the piss bum bag zonked
                 cup of char
               </p>
-              <a href="#" className="btn btn-red">
+              <a href="/" className="btn btn-red">
                 Try for free
                 <img
                   className="icon"

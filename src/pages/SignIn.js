@@ -5,7 +5,7 @@ import { useParallax } from "react-scroll-parallax";
 export default function SignIn() {
   const shapeParallax = useParallax({
     translateX: [-30, 0, "easeInQuad"],
-    translateY: [0, 0, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
     rotateY: 0,
   });
 
@@ -17,7 +17,7 @@ export default function SignIn() {
             <div className="shape">
               <img src="/images/signup/shape2.svg" alt="Shape" />
             </div>
-            <div className="shape" ref={shapeParallax}>
+            <div className="shape" ref={shapeParallax.ref}>
               <img src="/images/signup/shape3.svg" alt="Shape" />
             </div>
             <div className="shape">
@@ -67,22 +67,22 @@ export default function SignIn() {
 
                   <ul className="create-with-list mt-45 mb-35">
                     <li>
-                      <a href="#">
+                      <a href="/">
                         <img src="/images/signup/icon1.svg" alt="Icon" />
                       </a>
                     </li>
                     <li>
-                      <a href="#">
+                      <a href="/">
                         <img src="/images/signup/icon2.svg" alt="Icon" />
                       </a>
                     </li>
                     <li>
-                      <a href="#">
+                      <a href="/">
                         <img src="/images/signup/icon3.svg" alt="Icon" />
                       </a>
                     </li>
                     <li>
-                      <a href="#">
+                      <a href="/">
                         <img src="/images/signup/icon4.svg" alt="Icon" />
                       </a>
                     </li>
@@ -110,7 +110,7 @@ export default function SignIn() {
                       </label>
                     </div>
                     <div className="col-6">
-                      <a className="forgot-link float-end" href="#">
+                      <a className="forgot-link float-end" href="/">
                         Forgot Password?
                       </a>
                     </div>

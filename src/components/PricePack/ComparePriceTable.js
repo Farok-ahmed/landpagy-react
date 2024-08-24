@@ -80,7 +80,7 @@ export default function ComparePriceTable() {
                       <p className="saving-price">$45.25% OFF</p>
                     </div>
 
-                    <a href="#" className="subscribe-btn">
+                    <a href="/" className="subscribe-btn">
                       Subscribe Now
                     </a>
                     <p className="price-note">
@@ -643,7 +643,7 @@ export default function ComparePriceTable() {
                       <p className="current-price">$99.49/year</p>
                       <p className="price-format">for the first month</p>
                       <p className="saving-price">$45.25% OFF</p>
-                      <a href="#" className="subscribe-btn">
+                      <a href="/" className="subscribe-btn">
                         Subscribe Now
                       </a>
                       <p className="price-note">
@@ -661,7 +661,7 @@ export default function ComparePriceTable() {
                       <p className="current-price">$299.49/year</p>
                       <p className="price-format">for the first year</p>
                       <p className="saving-price">$45.25% OFF</p>
-                      <a href="#" className="subscribe-btn">
+                      <a href="/" className="subscribe-btn">
                         Subscribe Now
                       </a>
                       <p className="price-note">
@@ -1525,7 +1525,7 @@ export default function ComparePriceTable() {
                             <p className="saving-price">$45.25% OFF</p>
                           </div>
 
-                          <a href="#" className="subscribe-btn">
+                          <a href="/" className="subscribe-btn">
                             Subscribe Now
                           </a>
                           <p className="price-note">
@@ -1601,7 +1601,7 @@ export default function ComparePriceTable() {
                             <p className="saving-price">$45.25% OFF</p>
                           </div>
 
-                          <a href="#" className="subscribe-btn">
+                          <a href="/" className="subscribe-btn">
                             Subscribe Now
                           </a>
                           <p className="price-note">

@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { Parallax } from "react-scroll-parallax";
 
 export default function HeroBannerTwo() {
   return (
@@ -12,25 +13,34 @@ export default function HeroBannerTwo() {
           <img src="/images/home_2/banner-shape-4.svg" alt="shapes" />
         </div>
         <div className="shape">
-          <img
-            data-parallax='{"x":50, "y": 70, "rotateY":300}'
-            src="/images/home_2/banner-shape-1.svg"
-            alt="shapes"
-          />
+          <Parallax
+            translateX={["50px", "0px"]}
+            translateY={["70px", "0px"]}
+            rotateY={[360, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_2/banner-shape-1.svg" alt="shapes" />
+          </Parallax>
         </div>
         <div className="shape">
-          <img
-            data-parallax='{"x":-50, "y": 20, "rotateZ":500}'
-            src="/images/home_2/banner-shape-2.svg"
-            alt="shapes"
-          />
+          <Parallax
+            translateX={["-50px", "50px"]}
+            translateY={["20px", "0px"]}
+            rotateZ={[500, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_2/banner-shape-2.svg" alt="shapes" />
+          </Parallax>
         </div>
         <div className="shape">
-          <img
-            data-parallax='{"x":-20, "y": 70, "rotateZ":0}'
-            src="/images/home_2/banner-shape-3.svg"
-            alt="shapes"
-          />
+          <Parallax
+            translateX={["-20px", "20px"]}
+            translateY={["70px", "0px"]}
+            rotateZ={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_2/banner-shape-3.svg" alt="shapes" />
+          </Parallax>
         </div>
         <div className="shape">
           <img src="/images/home_2/banner-shape-5.svg" alt="shapes" />

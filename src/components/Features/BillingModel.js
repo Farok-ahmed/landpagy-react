@@ -4,9 +4,8 @@ import { useParallax } from "react-scroll-parallax";
 export default function BillingModel() {
   // Parallax instance for the image
   const shapeParallax = useParallax({
-    translateX: [0, 0, "easeInQuad"], // No movement on the X axis
-    translateY: [0, 30, "easeInQuad"], // Moves the shape from 0 to 30 on the Y axis
-    rotateY: 0,
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [30, -30, "easeOutQuad"],
   });
   return (
     <section className="billing-features-2 pt-120 pb-170">
@@ -21,7 +20,7 @@ export default function BillingModel() {
         <div className="row">
           <div className="col-lg-6">
             <div
-              className="feature-item wow fadeInLeft mb-40"
+              className="mb-40 feature-item wow fadeInLeft"
               data-wow-delay="0.2s"
             >
               <div className="feature-item-icon">
@@ -40,7 +39,7 @@ export default function BillingModel() {
               </div>
             </div>
             <div
-              className="feature-item wow fadeInLeft mb-40"
+              className="mb-40 feature-item wow fadeInLeft"
               data-wow-delay="0.2s"
             >
               <div className="feature-item-icon">
@@ -59,7 +58,7 @@ export default function BillingModel() {
               </div>
             </div>
             <div
-              className="feature-item wow fadeInLeft mb-40"
+              className="mb-40 feature-item wow fadeInLeft"
               data-wow-delay="0.2s"
             >
               <div className="feature-item-icon">
@@ -93,13 +92,13 @@ export default function BillingModel() {
                 className="img-1 wow fadeInRight"
                 data-wow-delay="0.3s"
                 src="/images/home_8/feature-img2.png"
-                alt="Feature Image"
+                alt="Feature "
               />
               <img
                 className="img-2 wow fadeInRight"
                 data-wow-delay="0.5s"
                 src="/images/home_8/feature-img3.png"
-                alt="Feature Image"
+                alt="Feature "
               />
             </div>
           </div>

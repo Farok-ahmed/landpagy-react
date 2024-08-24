@@ -16,7 +16,7 @@ export default function AppDownload() {
               Customers, Finances, and Support right from your pocket.
             </p>
             <a
-              href="#"
+              href="/"
               className="app-store-link wow fadeInRight"
               data-wow-delay="0.4s"
             >
@@ -26,7 +26,7 @@ export default function AppDownload() {
               </p>
             </a>
             <a
-              href="#"
+              href="/"
               className="app-store-link ml-25 wow fadeInLeft"
               data-wow-delay="0.4s"
             >

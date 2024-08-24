@@ -10,7 +10,7 @@ export default function CloudService() {
         <div className="row">
           <div className="col-lg-12">
             <h2 className="services-title cloud-heading-2 animatable fadeInDown text-center mt-100 mb-55">
-              Available on all Your
+              Available on all Your {""}
               <span>
                 Devices.
                 <svg
@@ -78,17 +78,17 @@ export default function CloudService() {
                       Easy automated synchronization between your computer and
                       your Landpagy cloud. Available for Windows, Mac and Linux.
                     </p>
-                    <a className="btn-more" href="#">
+                    <a className="btn-more" href="/">
                       {" "}
                       Learn more <i className="fas fa-arrow-right"></i>{" "}
                     </a>
-                    <a className="btn-apple" href="#">
+                    <a className="btn-apple" href="/">
                       <i className="fab fa-apple"></i>
                     </a>
-                    <a className="btn-windows" href="#">
+                    <a className="btn-windows" href="/">
                       <i className="fab fa-windows"></i>
                     </a>
-                    <a className="btn-linux" href="#">
+                    <a className="btn-linux" href="/">
                       <i className="fab fa-linux"></i>
                     </a>
                   </div>
@@ -117,17 +117,17 @@ export default function CloudService() {
                       Easy automated synchronization between your computer and
                       your Landpagy cloud. Available for Windows, Mac and Linux.
                     </p>
-                    <a className="btn-more" href="#">
+                    <a className="btn-more" href="/">
                       {" "}
                       Learn more <i className="fas fa-arrow-right"></i>{" "}
                     </a>
-                    <a className="btn-apple" href="#">
+                    <a className="btn-apple" href="/">
                       <i className="fab fa-apple"></i>
                     </a>
-                    <a className="btn-windows" href="#">
+                    <a className="btn-windows" href="/">
                       <i className="fab fa-windows"></i>
                     </a>
-                    <a className="btn-linux" href="#">
+                    <a className="btn-linux" href="/">
                       <i className="fab fa-linux"></i>
                     </a>
                   </div>
@@ -156,17 +156,17 @@ export default function CloudService() {
                       Easy automated synchronization between your computer and
                       your Landpagy cloud. Available for Windows, Mac and Linux.
                     </p>
-                    <a className="btn-more" href="#">
+                    <a className="btn-more" href="/">
                       {" "}
                       Learn more <i className="fas fa-arrow-right"></i>{" "}
                     </a>
-                    <a className="btn-apple" href="#">
+                    <a className="btn-apple" href="/">
                       <i className="fab fa-apple"></i>
                     </a>
-                    <a className="btn-windows" href="#">
+                    <a className="btn-windows" href="/">
                       <i className="fab fa-windows"></i>
                     </a>
-                    <a className="btn-linux" href="#">
+                    <a className="btn-linux" href="/">
                       <i className="fab fa-linux"></i>
                     </a>
                   </div>
@@ -195,17 +195,17 @@ export default function CloudService() {
                       Easy automated synchronization between your computer and
                       your Landpagy cloud. Available for Windows, Mac and Linux.
                     </p>
-                    <a className="btn-more" href="#">
+                    <a className="btn-more" href="/">
                       {" "}
                       Learn more <i className="fas fa-arrow-right"></i>{" "}
                     </a>
-                    <a className="btn-apple" href="#">
+                    <a className="btn-apple" href="/">
                       <i className="fab fa-apple"></i>
                     </a>
-                    <a className="btn-windows" href="#">
+                    <a className="btn-windows" href="/">
                       <i className="fab fa-windows"></i>
                     </a>
-                    <a className="btn-linux" href="#">
+                    <a className="btn-linux" href="/">
                       <i className="fab fa-linux"></i>
                     </a>
                   </div>
@@ -234,17 +234,17 @@ export default function CloudService() {
                       Easy automated synchronization between your computer and
                       your Landpagy cloud. Available for Windows, Mac and Linux.
                     </p>
-                    <a className="btn-more" href="#">
+                    <a className="btn-more" href="/">
                       {" "}
                       Learn more <i className="fas fa-arrow-right"></i>{" "}
                     </a>
-                    <a className="btn-apple" href="#">
+                    <a className="btn-apple" href="/">
                       <i className="fab fa-apple"></i>
                     </a>
-                    <a className="btn-windows" href="#">
+                    <a className="btn-windows" href="/">
                       <i className="fab fa-windows"></i>
                     </a>
-                    <a className="btn-linux" href="#">
+                    <a className="btn-linux" href="/">
                       <i className="fab fa-linux"></i>
                     </a>
                   </div>

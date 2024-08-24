@@ -41,13 +41,13 @@ export default function BlogBreadcrumb() {
                 <span className="tags-label">Popular Categories:</span>
                 <ul className="list-unstyled">
                   <li>
-                    <a href="#">Development Tips</a>
+                    <a href="/">Development Tips</a>
                   </li>
                   <li>
-                    <a href="#">Product Update</a>
+                    <a href="/">Product Update</a>
                   </li>
                   <li>
-                    <a href="#">Case Study</a>
+                    <a href="/">Case Study</a>
                   </li>
                 </ul>
               </div>

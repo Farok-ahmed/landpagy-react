@@ -16,7 +16,7 @@ export default function AppDownloadTwo({ hasSpace }) {
                   Join the revolution. Download the app today!
                 </h2>
                 <a
-                  href="#"
+                  href="/"
                   className="app-store-link wow fadeInLeft"
                   data-wow-delay="0.4s"
                   style={{
@@ -31,7 +31,7 @@ export default function AppDownloadTwo({ hasSpace }) {
                   </p>
                 </a>
                 <a
-                  href="#"
+                  href="/"
                   className="app-store-link ml-25 wow fadeInRight"
                   style={{
                     visibility: "visible",
@@ -50,31 +50,31 @@ export default function AppDownloadTwo({ hasSpace }) {
               <div className="app-cta-images">
                 <img
                   src="/images/home_10/cta-img1.svg"
-                  alt="Image"
+                  alt=""
                   className="img wow fadeInRight"
                   data-wow-delay="0.1s"
                 />
                 <img
                   src="/images/home_10/cta-img2.svg"
-                  alt="Image"
+                  alt=""
                   className="img wow fadeInRight"
                   data-wow-delay="0.5s"
                 />
                 <img
                   src="/images/home_10/cta-img3.svg"
-                  alt="Image"
+                  alt=""
                   className="img wow fadeInLeft"
                   data-wow-delay="0.7s"
                 />
                 <img
                   src="/images/home_10/cta-img4.svg"
-                  alt="Image"
+                  alt=""
                   className="img wow fadeInDown"
                   data-wow-delay="0.9s"
                 />
                 <img
                   src="/images/home_10/cta-img5.svg"
-                  alt="Image"
+                  alt=""
                   className="img wow fadeInDown"
                   data-wow-delay="0.3s"
                 />

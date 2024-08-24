@@ -4,7 +4,7 @@ export default function SocialLinks() {
   return (
     <div className="social-link-widget mb-55">
       <div className="social-item">
-        <a href="#">
+        <a href="/">
           <img
             src="/images/blog/facebook-icon.svg"
             alt="Facebook Icon"
@@ -15,7 +15,7 @@ export default function SocialLinks() {
         </a>
       </div>
       <div className="social-item">
-        <a href="#">
+        <a href="/">
           <img
             src="/images/blog/twitter-icon.svg"
             alt="Twitter Icon"
@@ -26,7 +26,7 @@ export default function SocialLinks() {
         </a>
       </div>
       <div className="social-item">
-        <a href="#">
+        <a href="/">
           <img
             src="/images/blog/youtube-icon.svg"
             alt="Youtube Icon"

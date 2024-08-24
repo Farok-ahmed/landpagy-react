@@ -7,7 +7,7 @@ export default function RecentNews() {
       <div className="news-item">
         <img src="/images/blog/news1.png" alt="" />
         <div className="news-body">
-          <a href="#">
+          <a href="/">
             <h5 className="news-title">
               Is It Worth Buying A Premium Form Builder.
             </h5>
@@ -20,7 +20,7 @@ export default function RecentNews() {
       <div className="news-item">
         <img src="/images/blog/news2.png" alt="" />
         <div className="news-body">
-          <a href="#">
+          <a href="/">
             <h5 className="news-title">10 Classic Summer Vacations</h5>
           </a>
           <p className="news-date">
@@ -31,7 +31,7 @@ export default function RecentNews() {
       <div className="news-item">
         <img src="/images/blog/news3.png" alt="" />
         <div className="news-body">
-          <a href="#">
+          <a href="/">
             <h5 className="news-title">
               How To Easily Add weForms Widget Using Elementor
             </h5>
@@ -44,7 +44,7 @@ export default function RecentNews() {
       <div className="news-item">
         <img src="/images/blog/news4.png" alt="" />
         <div className="news-body">
-          <a href="#">
+          <a href="/">
             <h5 className="news-title">
               How to Create GDPR Consent Form In WordPress
             </h5>

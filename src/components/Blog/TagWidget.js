@@ -6,37 +6,37 @@ export default function TagWidget() {
       <h4 className="widget-title">Tags</h4>
       <ul className="list-unstyled tag-list">
         <li>
-          <a href="#">WordPress</a>
+          <a href="/">WordPress</a>
         </li>
         <li>
-          <a href="#">web design</a>
+          <a href="/">web design</a>
         </li>
         <li>
-          <a href="#">ui/ux</a>
+          <a href="/">ui/ux</a>
         </li>
         <li>
-          <a href="#">saas</a>
+          <a href="/">saas</a>
         </li>
         <li>
-          <a href="#">software</a>
+          <a href="/">software</a>
         </li>
         <li>
-          <a href="#">creative</a>
+          <a href="/">creative</a>
         </li>
         <li>
-          <a href="#">product</a>
+          <a href="/">product</a>
         </li>
         <li>
-          <a href="#">development</a>
+          <a href="/">development</a>
         </li>
         <li>
-          <a href="#">design</a>
+          <a href="/">design</a>
         </li>
         <li>
-          <a href="#">sequrity</a>
+          <a href="/">sequrity</a>
         </li>
         <li>
-          <a href="#">agency</a>
+          <a href="/">agency</a>
         </li>
       </ul>
     </div>

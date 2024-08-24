@@ -34,19 +34,19 @@ export default function FooterBilling() {
                 <h4 className="widget-title">Company</h4>
                 <ul className="widget-link-list">
                   <li>
-                    <a href="#">About us</a>
+                    <a href="/">About us</a>
                   </li>
                   <li>
-                    <a href="#">Contact us</a>
+                    <a href="/">Contact us</a>
                   </li>
                   <li>
-                    <a href="#">Plans</a>
+                    <a href="/">Plans</a>
                   </li>
                   <li>
-                    <a href="#">Security</a>
+                    <a href="/">Security</a>
                   </li>
                   <li>
-                    <a href="#">Features</a>
+                    <a href="/">Features</a>
                   </li>
                 </ul>
               </div>
@@ -59,19 +59,19 @@ export default function FooterBilling() {
                 <h4 className="widget-title">Support</h4>
                 <ul className="widget-link-list">
                   <li>
-                    <a href="#">Help center</a>
+                    <a href="/">Help center</a>
                   </li>
                   <li>
-                    <a href="#">Contact us</a>
+                    <a href="/">Contact us</a>
                   </li>
                   <li>
-                    <a href="#">Cookies</a>
+                    <a href="/">Cookies</a>
                   </li>
                   <li>
-                    <a href="#">Privacy & terms</a>
+                    <a href="/">Privacy & terms</a>
                   </li>
                   <li>
-                    <a href="#">Sitemap</a>
+                    <a href="/">Sitemap</a>
                   </li>
                 </ul>
               </div>
@@ -84,17 +84,17 @@ export default function FooterBilling() {
                 <h4 className="widget-title">Follow Us</h4>
                 <ul className="widget-social-list">
                   <li>
-                    <a href="#">
+                    <a href="/">
                       <i className="fab fa-facebook-f"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="#">
+                    <a href="/">
                       <i className="fab fa-twitter"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="#">
+                    <a href="/">
                       <i className="fab fa-google"></i>
                     </a>
                   </li>

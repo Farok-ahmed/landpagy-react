@@ -95,7 +95,7 @@ export default function PosDownload() {
               <div className="app-wrapp">
                 <ul>
                   <li>
-                    <a href="#">
+                    <a href="/">
                       <img
                         src="/images/home_5/icons/apple-icon.svg"
                         alt="Icon"
@@ -104,7 +104,7 @@ export default function PosDownload() {
                     </a>
                   </li>
                   <li>
-                    <a href="#">
+                    <a href="/">
                       <img
                         src="/images/home_5/icons/android-icon.svg"
                         alt="Icon"
@@ -113,7 +113,7 @@ export default function PosDownload() {
                     </a>
                   </li>
                   <li>
-                    <a href="#">
+                    <a href="/">
                       <img
                         src="/images/home_5/icons/windows-icon.svg"
                         alt="Icon"

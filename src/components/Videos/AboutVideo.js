@@ -28,90 +28,96 @@ export default function AboutVideo() {
         <div className="custom-row">
           <div className="row-item wow fadeInUp">
             <Slider {...settings} className="user-slider">
-              <div className="single-user-slide-widget">
-                <div className="widget-top">
-                  <img
-                    className="user-img"
-                    src="/images/home_2/user-slide.png"
-                    alt=""
-                  />
-                  <Link
-                    className="play-btn"
-                    to="https://www.youtube.com/watch?v=xcJtL7QggTI"
-                  >
-                    {" "}
-                    <i className="fas fa-play"></i>
-                  </Link>
-                  <div className="smile-icon">
-                    <img src="/images/home_2/smile.png" alt="" />
+              <div>
+                <div className="single-user-slide-widget">
+                  <div className="widget-top">
+                    <img
+                      className="user-img"
+                      src="/images/home_2/user-slide.png"
+                      alt=""
+                    />
+                    <Link
+                      className="play-btn"
+                      to="https://www.youtube.com/watch?v=xcJtL7QggTI"
+                    >
+                      {" "}
+                      <i className="fas fa-play"></i>
+                    </Link>
+                    <div className="smile-icon">
+                      <img src="/images/home_2/smile.png" alt="" />
+                    </div>
                   </div>
-                </div>
-                <div className="widget-bottom">
-                  <p>
-                    I’m not sure how i would be able to do support - at Bhumi or
-                    any whare else - without Help Landpaggy.
-                  </p>
-                  <div className="author-info">
-                    <span className="name">Ariful Haque, UI Designer</span>
-                    <span className="location">Bhumi</span>
-                  </div>
-                </div>
-              </div>
-              <div className="single-user-slide-widget">
-                <div className="widget-top">
-                  <img
-                    className="user-img"
-                    src="/images/home_2/user-slide.png"
-                    alt=""
-                  />
-                  <Link
-                    className="play-btn"
-                    to="https://www.youtube.com/watch?v=xcJtL7QggTI"
-                  >
-                    {" "}
-                    <i className="fas fa-play"></i>
-                  </Link>
-                  <div className="smile-icon">
-                    <img src="/images/home_2/smile.png" alt="" />
-                  </div>
-                </div>
-                <div className="widget-bottom">
-                  <p>
-                    I’m not sure how i would be able to do support - at Bhumi or
-                    any whare else - without Help Landpaggy.
-                  </p>
-                  <div className="author-info">
-                    <span className="name">Ariful Haque, UI Designer</span>
-                    <span className="location">Bhumi</span>
+                  <div className="widget-bottom">
+                    <p>
+                      I’m not sure how i would be able to do support - at Bhumi
+                      or any whare else - without Help Landpaggy.
+                    </p>
+                    <div className="author-info">
+                      <span className="name">Ariful Haque, UI Designer</span>
+                      <span className="location">Bhumi</span>
+                    </div>
                   </div>
                 </div>
               </div>
-              <div className="single-user-slide-widget">
-                <div className="widget-top">
-                  <img
-                    className="user-img"
-                    src="/images/home_2/user-slide.png"
-                    alt=""
-                  />
-                  <Link
-                    className="play-btn"
-                    to="https://www.youtube.com/watch?v=xcJtL7QggTI"
-                  >
-                    {" "}
-                    <i className="fas fa-play"></i>
-                  </Link>
-                  <div className="smile-icon">
-                    <img src="/images/home_2/smile.png" alt="" />
+              <div>
+                <div className="single-user-slide-widget">
+                  <div className="widget-top">
+                    <img
+                      className="user-img"
+                      src="/images/home_2/user-slide.png"
+                      alt=""
+                    />
+                    <Link
+                      className="play-btn"
+                      to="https://www.youtube.com/watch?v=xcJtL7QggTI"
+                    >
+                      {" "}
+                      <i className="fas fa-play"></i>
+                    </Link>
+                    <div className="smile-icon">
+                      <img src="/images/home_2/smile.png" alt="" />
+                    </div>
+                  </div>
+                  <div className="widget-bottom">
+                    <p>
+                      I’m not sure how i would be able to do support - at Bhumi
+                      or any whare else - without Help Landpaggy.
+                    </p>
+                    <div className="author-info">
+                      <span className="name">Ariful Haque, UI Designer</span>
+                      <span className="location">Bhumi</span>
+                    </div>
                   </div>
                 </div>
-                <div className="widget-bottom">
-                  <p>
-                    I’m not sure how i would be able to do support - at Bhumi or
-                    any whare else - without Help Landpaggy.
-                  </p>
-                  <div className="author-info">
-                    <span className="name">Ariful Haque, UI Designer</span>
-                    <span className="location">Bhumi</span>
+              </div>
+              <div>
+                <div className="single-user-slide-widget">
+                  <div className="widget-top">
+                    <img
+                      className="user-img"
+                      src="/images/home_2/user-slide.png"
+                      alt=""
+                    />
+                    <Link
+                      className="play-btn"
+                      to="https://www.youtube.com/watch?v=xcJtL7QggTI"
+                    >
+                      {" "}
+                      <i className="fas fa-play"></i>
+                    </Link>
+                    <div className="smile-icon">
+                      <img src="/images/home_2/smile.png" alt="" />
+                    </div>
+                  </div>
+                  <div className="widget-bottom">
+                    <p>
+                      I’m not sure how i would be able to do support - at Bhumi
+                      or any whare else - without Help Landpaggy.
+                    </p>
+                    <div className="author-info">
+                      <span className="name">Ariful Haque, UI Designer</span>
+                      <span className="location">Bhumi</span>
+                    </div>
                   </div>
                 </div>
               </div>

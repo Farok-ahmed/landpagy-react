@@ -19,7 +19,7 @@ export default function HelpFeature() {
             <div className="features-item">
               <img src="/images/shape/shape18.svg" alt="Icon" />
               <h4>
-                <a href="#">Update Landpagy newses to the latest release</a>
+                <a href="/">Update Landpagy newses to the latest release</a>
               </h4>
               <hr />
               <p>
@@ -32,7 +32,7 @@ export default function HelpFeature() {
             <div className="features-item">
               <img src="/images/shape/shape18.svg" alt="Icon" />
               <h4>
-                <a href="#">
+                <a href="/">
                   Secure connection failed & Landpagy did not connect
                 </a>
               </h4>
@@ -47,7 +47,7 @@ export default function HelpFeature() {
             <div className="features-item">
               <img src="/images/shape/shape18.svg" alt="Icon" />
               <h4>
-                <a href="#">Insecure password warning in Landpagy</a>
+                <a href="/">Insecure password warning in Landpagy</a>
               </h4>
               <hr />
               <p>

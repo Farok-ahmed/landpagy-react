@@ -7,7 +7,7 @@ export default function FeatureOne() {
         <div className="row">
           <div className="col-lg-6">
             <div className="features-image">
-              <img src="/images/features/feature.png" alt="Features Image" />
+              <img src="/images/features/feature.png" alt="Features " />
               <img
                 src="/images/features/features-object-1.svg"
                 alt="Features Object"
@@ -54,7 +54,7 @@ export default function FeatureOne() {
             <div className="features-content">
               <h2>Outstanding Features & Automations</h2>
               <h3>
-                We created world's first project visualisation software for
+                We created world's first project visualisation software for {""}
                 <span>remote teams.</span>
               </h3>
               <p>

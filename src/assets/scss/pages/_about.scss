@@ -305,13 +305,21 @@
   }
 }
 
+.history-wrapper {
+  .history-item {
+    transform: translateX(2vw);
+  }
+  .slick-active {
+    .history-item {
+      transform: translateX(0vw);
+    }
+  }
+}
+
 .history-item {
   cursor: pointer;
   transition: transform 1s ease;
 
-  &.slick-active {
-    transform: translateX(0vw);
-  }
   .item-content {
     padding-bottom: 60px;
   }
