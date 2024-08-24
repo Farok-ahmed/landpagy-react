@@ -51,73 +51,73 @@ export default function HeroHRM() {
                 className="banner-img-1 wow zoomIn"
                 data-wow-delay="0.1s"
                 src="/images/home_4/banner-bubble-icon1.svg"
-                alt="Icon Image"
+                alt="Icon "
               />
               <img
                 className="banner-img-2 wow zoomIn"
                 data-wow-delay="0.2s"
                 src="/images/home_4/banner-bubble-icon2.svg"
-                alt="Icon Image"
+                alt="Icon "
               />
               <img
                 className="banner-img-3 wow zoomIn"
                 data-wow-delay="0.3s"
                 src="/images/home_4/banner-bubble-icon3.svg"
-                alt="Icon Image"
+                alt="Icon "
               />
               <img
                 className="banner-img-4"
                 data-parallax='{"x":-50, "y": 70, "rotateY":0}'
                 src="/images/home_4/banner-frame.png"
-                alt="Icon Image"
+                alt="Icon "
               />
               <img
                 className="banner-img-5"
                 data-parallax='{"x":-50, "y": 50, "rotateY":0}'
                 src="/images/home_4/banner-frame2.png"
-                alt="Icon Image"
+                alt="Icon "
               />
               <img
                 className="banner-img-6"
                 data-parallax='{"x":0, "y": 70, "rotateY":0}'
                 src="/images/home_4/banner-frame3.png"
-                alt="Icon Image"
+                alt="Icon "
               />
               <img
                 className="banner-img-7"
                 data-parallax='{"x":0, "y": -70, "rotateZ":0}'
                 src="/images/home_4/banner-window.png"
-                alt="Icon Image"
+                alt="Icon "
               />
               <img
                 className="banner-img-8"
                 data-parallax='{"x":0, "y": -100, "rotateZ":0}'
                 src="/images/home_4/banner-window2.png"
-                alt="Icon Image"
+                alt="Icon "
               />
               <img
                 className="banner-img-9 wow fadeInRight"
                 data-wow-delay="0.3s"
                 src="/images/home_4/banner-plant.png"
-                alt="Icon Image"
+                alt="Icon "
               />
               <img
                 className="banner-img-10 wow fadeInRight"
                 data-wow-delay="0.4s"
                 src="/images/home_4/banner-man.png"
-                alt="Icon Image"
+                alt="Icon "
               />
               <img
                 className="banner-img-11 wow fadeInDown"
                 data-wow-delay="0.5s"
                 src="/images/home_4/banner-floor-bg.png"
-                alt="Icon Image"
+                alt="Icon "
               />
             </div>
           </div>
         </div>
 
-        <div className="row pt-lg-4 pt-0">
+        <div className="pt-0 row pt-lg-4">
           <div className="col-md-2 col-sm-4">
             <div className="client-image wow fadeInRight" data-wow-delay="0.1s">
               <img src="/images/brand/brand-6.svg" alt="brand" />
@@ -176,7 +176,7 @@ export default function HeroHRM() {
           </div>
         </div>
 
-        <div className="row text-center">
+        <div className="text-center row">
           <a className="customer-more" href="/">
             More customer stories <i className="arrow_right"></i>
           </a>

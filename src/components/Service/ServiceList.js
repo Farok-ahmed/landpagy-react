@@ -6,7 +6,7 @@ export default function ServiceList() {
       <div className="container">
         <div className="row">
           <div className="col-12">
-            <div className="section-title text-center">
+            <div className="text-center section-title">
               <span>Our services</span>
               <h2>We’v been providing our services with proud since 2001.</h2>
             </div>
@@ -17,7 +17,7 @@ export default function ServiceList() {
         <div className="row align-items-center">
           <div className="col-md-6">
             <div className="services-img">
-              <img src="/images/services/service1.png" alt="Service Image" />
+              <img src="/images/services/service1.png" alt="Service " />
             </div>
           </div>
           <div className="col-md-6">
@@ -45,7 +45,7 @@ export default function ServiceList() {
           </div>
           <div className="col-md-6">
             <div className="services-img">
-              <img src="/images/services/service2.png" alt="Service Image" />
+              <img src="/images/services/service2.png" alt="Service " />
             </div>
           </div>
         </div>
@@ -53,7 +53,7 @@ export default function ServiceList() {
         <div className="row align-items-center">
           <div className="col-md-6">
             <div className="services-img">
-              <img src="/images/services/service3.png" alt="Service Image" />
+              <img src="/images/services/service3.png" alt="Service " />
             </div>
           </div>
           <div className="col-md-6">
@@ -81,7 +81,7 @@ export default function ServiceList() {
           </div>
           <div className="col-md-6">
             <div className="services-img">
-              <img src="/images/services/service4.png" alt="Service Image" />
+              <img src="/images/services/service4.png" alt="Service " />
             </div>
           </div>
         </div>

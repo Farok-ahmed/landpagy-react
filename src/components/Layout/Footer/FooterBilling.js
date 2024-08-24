@@ -17,7 +17,7 @@ export default function FooterBilling() {
                 className="footer-widget wow fadeInDown"
                 data-wow-delay="0.1s"
               >
-                <Link to="/" className="footer-logo mb-10">
+                <Link to="/" className="mb-10 footer-logo">
                   <img src="/images/logo-2.png" alt="Logo" />
                 </Link>
                 <p className="footer-text">
@@ -114,7 +114,7 @@ export default function FooterBilling() {
                 data-wow-delay="0.2s"
               >
                 <form>
-                  <i className="fas fa-globe-americas"></i>
+                  <i className="fas fa-globe-americas me-1 d-inline-block"></i>
                   <select id="select-lang">
                     <option value="English">English (United States)</option>
                     <option value="Bangla">Bangla</option>

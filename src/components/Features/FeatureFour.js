@@ -1,39 +1,69 @@
 import React from "react";
-import { useParallax } from "react-scroll-parallax";
+import { Parallax } from "react-scroll-parallax";
 
 export default function FeatureFour() {
-  // Parallax instances for each shape
-  const shape1Parallax = useParallax({
-    translateX: [-50, 0, "easeInQuad"],
-    translateY: [20, 0, "easeInQuad"],
-    rotateZ: [500, 0, "easeInQuad"],
-  });
-
-  const shape2Parallax = useParallax({
-    translateX: [50, 0, "easeInQuad"],
-    translateY: [-20, 0, "easeInQuad"],
-    rotateZ: 0,
-  });
   return (
     <section className="features-area-ten pt-150">
       <div className="bg-shapes">
-        <div className="shapes" ref={shape1Parallax.ref}>
-          <img src="/images/home_2/object2.svg" alt="Object" />
+        <div className="shapes">
+          <Parallax
+            translateX={["-50px", "50px"]}
+            translateY={["20px", "0px"]}
+            rotateZ={[0, 500]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_2/object2.svg" alt="Object" />
+          </Parallax>
         </div>
-        <div className="shapes" ref={shape2Parallax.ref}>
-          <img src="/images/home_2/object1.svg" alt="Object" />
+        <div className="shapes">
+          <Parallax
+            translateX={["50px", "0px"]}
+            translateY={["-20px", "20px"]}
+            rotateZ={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_2/object1.svg" alt="Object" />
+          </Parallax>
         </div>
-        <div className="shapes" ref={shape1Parallax.ref}>
-          <img src="/images/home_2/object2.svg" alt="Object" />
+        <div className="shapes">
+          <Parallax
+            translateX={["-50px", "50px"]}
+            translateY={["20px", "0px"]}
+            rotateZ={[0, 500]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_2/object2.svg" alt="Object" />
+          </Parallax>
         </div>
-        <div className="shapes" ref={shape1Parallax.ref}>
-          <img src="/images/home_2/object2.svg" alt="Object" />
+        <div className="shapes">
+          <Parallax
+            translateX={["-50px", "50px"]}
+            translateY={["20px", "0px"]}
+            rotateZ={[0, 500]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_2/object2.svg" alt="Object" />
+          </Parallax>
         </div>
-        <div className="shapes" ref={shape2Parallax.ref}>
-          <img src="/images/home_2/object1.svg" alt="Object" />
+        <div className="shapes">
+          <Parallax
+            translateX={["50px", "0px"]}
+            translateY={["-20px", "20px"]}
+            rotateZ={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_2/object1.svg" alt="Object" />
+          </Parallax>
         </div>
-        <div className="shapes" ref={shape1Parallax.ref}>
-          <img src="/images/home_2/object2.svg" alt="Object" />
+        <div className="shapes">
+          <Parallax
+            translateX={["-50px", "50px"]}
+            translateY={["20px", "0px"]}
+            rotateZ={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_2/object2.svg" alt="Object" />
+          </Parallax>
         </div>
       </div>
       <div className="container">

@@ -1,4 +1,5 @@
 import React from "react";
+import { Parallax } from "react-scroll-parallax";
 import Slider from "react-slick";
 
 export default function TestimonialSlideFour() {
@@ -27,11 +28,14 @@ export default function TestimonialSlideFour() {
     <section className="testimonial-area-six pt-140 pb-150">
       <div className="container position-relative">
         <div className="shape">
-          <img
-            data-parallax='{ "rotateZ":90}'
-            src="/images/home_3/testimonial-shape.svg"
-            alt=""
-          />
+          <Parallax
+            translateX={["0px", "0px"]}
+            translateY={["0px", "0px"]}
+            rotateZ={[0, 90]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_3/testimonial-shape.svg" alt="" />
+          </Parallax>
         </div>
         <div className="section-title-center wow fadeInUp">
           <h2>

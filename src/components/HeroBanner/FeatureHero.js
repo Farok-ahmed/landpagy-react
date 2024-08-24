@@ -18,14 +18,14 @@ export default function FeatureHero() {
               </button>
             </div>
           </div>
-          <div className="col-md-6 d-xl-none mb-8">
+          <div className="mb-8 col-md-6 d-xl-none">
             <div className="banner-right-image">
-              <img src="/images/banner/banner.png" alt="Illustrator Image" />
+              <img src="/images/banner/banner.png" alt="Illustrator " />
             </div>
           </div>
         </div>
         <div className="banner-right-two d-none d-xl-block">
-          <img src="/images/banner/banner.png" alt="Illustrator Image" />
+          <img src="/images/banner/banner.png" alt="Illustrator " />
         </div>
       </div>
     </section>

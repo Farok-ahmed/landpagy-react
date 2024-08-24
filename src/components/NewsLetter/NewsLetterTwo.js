@@ -1,45 +1,62 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function NewsLetterTwo() {
+  const shape1Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [40, 0, "easeInQuad"],
+    rotateY: [0, 0],
+  });
+  const shape2Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateX: [0, 0],
+  });
+  const shape3Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateZ: [0, 200],
+  });
+  const shape4Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateZ: [0, 100],
+  });
+  const shape5Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: [200, 0],
+  });
+  const shape6Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [-40, 40, "easeInQuad"],
+    rotateY: [0, 0],
+  });
+  const shape7Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateZ: [0, 100],
+  });
+  const shape8Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: [0, 9],
+  });
   return (
     <section className="cta-area-four pt-105 pb-105 wow fadeInUp animate__fast">
       <div className="bg-shape">
-        <div
-          className="shape"
-          data-parallax='{"x": 0, "y": 40, "rotateY": 0}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x": 0, "y": 0, "rotateX": 0}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x": 0, "y": 0, "rotateZ": 200}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x": 0, "y": 0, "rotateZ": 100}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x": 0, "y": 0, "rotateY": 200}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x": 0, "y": -40, "rotateY":0}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x": 0, "y": 0, "rotateZ": 100}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x": 0, "y": 0, "rotateY": 0}'
-        ></div>
+        <div className="shape" ref={shape1Parallax.ref}></div>
+        <div className="shape" ref={shape2Parallax.ref}></div>
+        <div className="shape" ref={shape3Parallax.ref}></div>
+        <div className="shape" ref={shape4Parallax.ref}></div>
+        <div className="shape" ref={shape5Parallax.ref}></div>
+        <div className="shape" ref={shape6Parallax.ref}></div>
+        <div className="shape" ref={shape7Parallax.ref}></div>
+        <div className="shape" ref={shape8Parallax.ref}></div>
       </div>
       <div className="container">
         <div className="row">
-          <div className="col-12 text-center">
+          <div className="text-center col-12">
             <div className="section-title-center">
               <h2 className="mt-n3 mt-md-n4">Get free for 14 Days</h2>
               <p>
@@ -47,7 +64,7 @@ export default function NewsLetterTwo() {
                 augue fermentum dui aliquam dui vel.
               </p>
             </div>
-            <form className="form-group mx-auto mt-0">
+            <form className="mx-auto mt-0 form-group">
               <input type="email" placeholder="Enter your email to book demo" />
               <button type="submit" className="btn btn-red">
                 Book A Demo

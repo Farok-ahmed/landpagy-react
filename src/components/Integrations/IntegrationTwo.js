@@ -1,11 +1,47 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 
 export default function IntegrationTwo() {
+  const [timeCount, setTimeCount] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setTimeCount((prevCount) => prevCount + 1);
+    }, 4500);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  useEffect(() => {
+    const rotateApps = () => {
+      const apps = document.querySelectorAll(".integreted-app .app");
+      apps.forEach((app) => {
+        const transform = window.getComputedStyle(app).transform;
+        const matrixValues = transform.match(/matrix.*\((.+)\)/);
+        let translateX = 0;
+        let translateY = 0;
+
+        if (matrixValues && matrixValues[1]) {
+          const values = matrixValues[1].split(", ");
+          translateX = parseFloat(values[4]);
+          translateY = parseFloat(values[5]);
+        }
+
+        app.style.transform = `translateX(${translateX}px) translateY(${translateY}px) rotate(-${
+          45 * timeCount
+        }deg)`;
+      });
+
+      const integretedApp = document.querySelector(".integreted-app");
+      integretedApp.style.transform = `rotate(${45 * timeCount}deg)`;
+    };
+
+    rotateApps();
+  }, [timeCount]);
   return (
     <section className="app-itegretion-area">
       <div className="container">
         <div className="row align-items-center gy-lg-0 gy-4">
-          <div className="col-lg-6 order-2 order-lg-1">
+          <div className="order-2 col-lg-6 order-lg-1">
             <h2>Easily integrate with your favorite apps</h2>
             <p>
               Nullam lacinia suscipit metus, metus ut dictum tincidunt
@@ -24,8 +60,8 @@ export default function IntegrationTwo() {
               Start your free trial
             </a>
           </div>
-          <div className="col-lg-5 offset-xl-1 order-1 order-lg-2">
-            <div className="integreted-app mx-auto">
+          <div className="order-1 col-lg-5 offset-xl-1 order-lg-2">
+            <div className="mx-auto integreted-app">
               <div className="app">
                 <img src="/images/home_3/app-integrate-1.png" alt="app" />
               </div>

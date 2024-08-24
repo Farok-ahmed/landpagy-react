@@ -1,4 +1,5 @@
 import React from "react";
+import { Parallax } from "react-scroll-parallax";
 
 export default function AboutPayment() {
   return (
@@ -29,12 +30,16 @@ export default function AboutPayment() {
           <div className="mt-4 col-md-6 text-end mt-md-0">
             <div className="customer-img wow fadeInLeft">
               <img src="/images/home_3/user-slider-1.png" alt="customer-img" />
-              <img
-                data-parallax='{ "rotateZ":90}'
-                className="shape"
-                src="/images/home_3/user-shape-1.svg"
-                alt="shape"
-              />
+              <div className="shape">
+                <Parallax
+                  translateX={["0px", "0px"]}
+                  translateY={["0px", "0px"]}
+                  rotateZ={[0, 90]}
+                  easing="easeInQuad"
+                >
+                  <img src="/images/home_3/user-shape-1.svg" alt="shape" />
+                </Parallax>
+              </div>
             </div>
           </div>
         </div>

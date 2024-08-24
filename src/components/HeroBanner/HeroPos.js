@@ -85,19 +85,19 @@ export default function HeroPos() {
                 data-parallax='{"x":0, "y": -70, "rotateY":0}'
                 className="banner-img-1"
                 src="/images/home_5/banner1.png"
-                alt="Banner Image"
+                alt="Banner "
               />
               <img
                 data-parallax='{"x":30, "y": 0, "rotateY":0}'
                 className="banner-img-2"
                 src="/images/home_5/banner2.png"
-                alt="Banner Image"
+                alt="Banner "
               />
               <img
                 data-parallax='{"x":-30, "y": 0, "rotateY":0}'
                 className="banner-img-3"
                 src="/images/home_5/banner3.png"
-                alt="Banner Image"
+                alt="Banner "
               />
             </div>
           </div>

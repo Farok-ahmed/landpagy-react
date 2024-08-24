@@ -21,7 +21,7 @@ export default function PricingOneHero() {
       <img
         className="pricing-shape-4 wow fadeInRight"
         src="/images/shape/banner-shape6.svg"
-        alt="Shape Image"
+        alt="Shape "
       />
       <img
         className="pricing-shape-3"

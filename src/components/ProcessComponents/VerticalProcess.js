@@ -2,7 +2,7 @@ import React from "react";
 
 export default function VerticalProcess() {
   return (
-    <section className="process-area-3 overflow-hidden pt-140 pb-140">
+    <section className="overflow-hidden process-area-3 pt-140 pb-140">
       <div className="container">
         <div className="process-item-3 pb-105">
           <div className="row">
@@ -47,7 +47,7 @@ export default function VerticalProcess() {
           </div>
         </div>
         <div className="process-item-3 pb-140">
-          <div className="row flex-row-reverse">
+          <div className="flex-row-reverse row">
             <div className="col-lg-6 col-md-7">
               <div
                 className="process-content-3 wow fadeInRight"
@@ -116,7 +116,7 @@ export default function VerticalProcess() {
               >
                 <img
                   src="/images/features/features-4.png"
-                  alt="Features Image"
+                  alt="Features "
                   className="shape"
                 />
                 <img
@@ -154,7 +154,7 @@ export default function VerticalProcess() {
           </div>
         </div>
         <div className="process-item-3 pb-180">
-          <div className="row flex-row-reverse">
+          <div className="flex-row-reverse row">
             <div className="col-lg-6 col-md-7">
               <div
                 className="process-content-3 wow fadeInRight"
@@ -179,7 +179,7 @@ export default function VerticalProcess() {
               >
                 <img
                   src="/images/features/feature-7.png"
-                  alt="Features Image"
+                  alt="Features "
                   className="shape"
                 />
                 <img
@@ -189,12 +189,12 @@ export default function VerticalProcess() {
                   data-paroller-direction="horizontal"
                   data-paroller-transition="transform .2s linear"
                   src="/images/features/features-object-10.svg"
-                  alt="Features Image"
+                  alt="Features "
                 />
                 <img
                   className="shape"
                   src="/images/features/features-object-2.svg"
-                  alt="Features Image"
+                  alt="Features "
                 />
                 <img
                   className="shape object-element"
@@ -203,7 +203,7 @@ export default function VerticalProcess() {
                   data-paroller-direction="horizontal"
                   data-paroller-transition="transform .2s linear"
                   src="/images/features/features-object-3.svg"
-                  alt="Features Image"
+                  alt="Features "
                 />
                 <img
                   className="shape object-element"
@@ -211,7 +211,7 @@ export default function VerticalProcess() {
                   data-paroller-type="foreground"
                   data-paroller-transition="transform .2s linear"
                   src="/images/features/features-object-11.svg"
-                  alt="Features Image"
+                  alt="Features "
                 />
                 <img
                   className="shape object-element"
@@ -219,7 +219,7 @@ export default function VerticalProcess() {
                   data-paroller-type="foreground"
                   data-paroller-transition="transform .2s linear"
                   src="/images/features/features-object-12.svg"
-                  alt="Features Image"
+                  alt="Features "
                 />
               </div>
             </div>
@@ -249,7 +249,7 @@ export default function VerticalProcess() {
               >
                 <img
                   src="/images/features/feature.png"
-                  alt="Features Image"
+                  alt="Features "
                   className="shape"
                 />
                 <img

@@ -120,7 +120,7 @@ export default function CloudPrice() {
                   </Parallax>
                 </div>
               </div>
-              <img src="/images/home_9/pricing-img.png" alt="Image" />
+              <img src="/images/home_9/pricing-img.png" alt="" />
             </div>
           </div>
           <div className="col-lg-8">

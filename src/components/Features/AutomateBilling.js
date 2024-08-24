@@ -1,13 +1,7 @@
 import React from "react";
-import { useParallax } from "react-scroll-parallax";
+import { Parallax } from "react-scroll-parallax";
 
 export default function AutomateBilling() {
-  // Parallax instance for the first shape
-  const shape1Parallax = useParallax({
-    translateX: [0, 0, "easeInQuad"], // No movement on the X axis
-    translateY: [0, 30, "easeInQuad"], // Moves the shape from 0 to 30 on the Y axis
-    rotateY: 0,
-  });
   return (
     <section className="billing-features-area bg-gray pt-120 pb-140">
       <div className="container">
@@ -18,8 +12,15 @@ export default function AutomateBilling() {
               data-wow-delay="0.2s"
             >
               <div className="bg-shapes">
-                <div className="shape" ref={shape1Parallax.ref}>
-                  <img src="/images/home_8/shape/shape1.svg" alt="" />
+                <div className="shape">
+                  <Parallax
+                    translateX={["0px", "0px"]}
+                    translateY={["30px", "0px"]}
+                    rotateY={[0, 0]}
+                    easing="easeInQuad"
+                  >
+                    <img src="/images/home_8/shape/shape1.svg" alt="" />
+                  </Parallax>
                 </div>
                 <div className="shape">
                   <img src="/images/home_8/shape/shape2.svg" alt="" />

@@ -1,12 +1,7 @@
 import React from "react";
-import { useParallax } from "react-scroll-parallax";
+import { Parallax } from "react-scroll-parallax";
 
 export default function HeroBannerFour() {
-  const shapeParallax = useParallax({
-    translateX: [0, 200, "easeInQuad"],
-    translateY: [0, -100, "easeOutQuad"],
-    rotate: 0,
-  });
   return (
     <section className="banner-area-3" id="banner_animation">
       <div className="banner-shape">
@@ -18,53 +13,63 @@ export default function HeroBannerFour() {
             alt=""
           />
         </div>
-        <div
-          data-paroller-factor="0.1"
-          data-paroller-type="foreground"
-          data-paroller-direction="horizontal"
-          data-paroller-transition="transform .2s linear"
-          className="shape object-element"
-        >
-          <img
-            data-depth="0.9"
-            className="wow slideInRight layer"
-            data-wow-delay="0.1s"
-            src="/images/home_3/cloud-1.png"
-            alt=""
-          />
+        <div className="shape object-element">
+          <Parallax
+            translateX={["-90px", "90px"]}
+            translateY={["0px", "0px"]}
+            rotateY={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img
+              data-depth="0.9"
+              className="wow slideInRight layer"
+              data-wow-delay="0.1s"
+              src="/images/home_3/cloud-1.png"
+              alt=""
+            />
+          </Parallax>
         </div>
-        <div
-          data-paroller-factor="0.2"
-          data-paroller-type="foreground"
-          data-paroller-direction="horizontal"
-          data-paroller-transition="transform .2s linear"
-          className="shape object-element"
-        >
-          <img
-            data-depth="0.5"
-            className="wow slideInRight layer"
-            data-wow-delay="0.25s"
-            src="/images/home_3/cloud-2.png"
-            alt=""
-          />
+        <div className="shape object-element">
+          <Parallax
+            translateX={["-20px", "20px"]}
+            translateY={["0px", "0px"]}
+            rotateY={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img
+              data-depth="0.5"
+              className="wow slideInRight layer"
+              data-wow-delay="0.25s"
+              src="/images/home_3/cloud-2.png"
+              alt=""
+            />
+          </Parallax>
         </div>
-        <div
-          data-paroller-factor="-0.15"
-          data-paroller-type="foreground"
-          data-paroller-direction="horizontal"
-          data-paroller-transition="transform .2s linear"
-          className="shape object-element"
-        >
-          <img
-            data-depth="0.7"
-            className="wow slideInRight layer"
-            data-wow-delay="0.4s"
-            src="/images/home_3/cloud-3.png"
-            alt=""
-          />
+        <div className="shape object-element">
+          <Parallax
+            translateX={["-70px", "70px"]}
+            translateY={["0px", "0px"]}
+            rotateY={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img
+              data-depth="0.7"
+              className="wow slideInRight layer"
+              data-wow-delay="0.4s"
+              src="/images/home_3/cloud-3.png"
+              alt=""
+            />
+          </Parallax>
         </div>
-        <div ref={shapeParallax.ref} className="shape">
-          <img src="/images/home_3/bird.png" alt="" />
+        <div className="shape">
+          <Parallax
+            translateX={["200px", "0px"]}
+            translateY={["-100px", "0px"]}
+            rotateY={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_3/bird.png" alt="" />
+          </Parallax>
         </div>
         <div className="shape">
           <img src="/images/home_3/banner-bg-shape-1.png" alt="" />
@@ -99,7 +104,7 @@ export default function HeroBannerFour() {
               </span>
             </div>
           </div>
-          <div className="col-xl-5 text-center text-xl-start">
+          <div className="text-center col-xl-5 text-xl-start">
             <div className="banner-right">
               <img
                 className="tree-field"

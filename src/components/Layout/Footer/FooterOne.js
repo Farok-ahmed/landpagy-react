@@ -2,7 +2,7 @@ import React from "react";
 
 export default function FooterOne() {
   return (
-    <footer className="footer-area bg-black">
+    <footer className="bg-black footer-area">
       <div className="footer-top">
         <div className="container">
           <div className="row">
@@ -102,7 +102,7 @@ export default function FooterOne() {
             <div className="col-lg-5">
               <ul>
                 <li>
-                  <img src="/images/logo-2.png" alt="Logo Image" />
+                  <img src="/images/logo-2.png" alt="Logo " />
                 </li>
                 <li>
                   <span className="copyright">

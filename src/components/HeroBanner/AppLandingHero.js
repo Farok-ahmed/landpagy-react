@@ -4,55 +4,54 @@ import { useParallax } from "react-scroll-parallax";
 export default function AppLandingHero() {
   // Parallax instances for each shape
   const shape1Parallax = useParallax({
-    translateX: [-20, 0, "easeInQuad"],
+    translateX: [-20, 20, "easeInQuad"],
     translateY: [20, 0, "easeInQuad"],
-    rotateY: 0, // No rotation
+    rotateY: [0, 0],
   });
-
   const shape2Parallax = useParallax({
     translateX: [30, 0, "easeInQuad"],
-    translateY: [-30, 0, "easeInQuad"],
-    rotateY: 0,
+    translateY: [-30, 30, "easeInQuad"],
+    rotateY: [0, 0],
   });
 
   const shape3Parallax = useParallax({
-    translateX: [-40, 0, "easeInQuad"],
+    translateX: [-40, 40, "easeInQuad"],
     translateY: [40, 0, "easeInQuad"],
-    rotateY: 0,
+    rotateY: [0, 0],
   });
 
   const shape4Parallax = useParallax({
-    translateX: [-50, 0, "easeInQuad"],
-    translateY: [-50, 0, "easeInQuad"],
-    rotateY: 0,
+    translateX: [-50, 50, "easeInQuad"],
+    translateY: [-50, 50, "easeInQuad"],
+    rotateY: [0, 0],
   });
 
   const shape5Parallax = useParallax({
-    translateX: [-25, 0, "easeInQuad"],
-    translateY: [-25, 0, "easeInQuad"],
-    rotateY: 0,
+    translateX: [-25, 25, "easeInQuad"],
+    translateY: [-25, 25, "easeInQuad"],
+    rotateY: [0, 0],
   });
 
   const shape6Parallax = useParallax({
     translateX: [35, 0, "easeInQuad"],
-    translateY: [-35, 0, "easeInQuad"],
-    rotateY: 0,
+    translateY: [-35, 35, "easeInQuad"],
+    rotateY: [0, 0],
   });
 
   const shape7Parallax = useParallax({
-    translateX: [-45, 0, "easeInQuad"],
+    translateX: [-45, 45, "easeInQuad"],
     translateY: [45, 0, "easeInQuad"],
-    rotateY: 0,
+    rotateY: [0, 0],
   });
 
   const shape8Parallax = useParallax({
-    translateX: [-55, 0, "easeInQuad"],
-    translateY: [-55, 0, "easeInQuad"],
-    rotateY: 0,
+    translateX: [-55, 55, "easeInQuad"],
+    translateY: [-55, 55, "easeInQuad"],
+    rotateY: [0, 0],
   });
 
   return (
-    <section className="app-banner-area pt-140 pb-20">
+    <section className="pb-20 app-banner-area pt-140">
       <div className="bg-shapes">
         <div className="shape shape-svg">
           <svg
@@ -151,13 +150,13 @@ export default function AppLandingHero() {
                 className="main-img1 wow fadeInRight"
                 data-wow-delay="0.1s"
                 src="/images/home_10/banner-img1.png"
-                alt="Banner Image"
+                alt="Banner "
               />
               <img
                 className="main-img2 wow fadeInRight"
                 data-wow-delay="0.3s"
                 src="/images/home_10/banner-img2.png"
-                alt="Banner Image"
+                alt="Banner "
               />
             </div>
           </div>
