@@ -90,7 +90,7 @@ export default function PosPrice({ hasBG }) {
                         </li>
                       </ul>
                     </div>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Try Free
                     </a>
                   </div>
@@ -129,12 +129,12 @@ export default function PosPrice({ hasBG }) {
                         </li>
                       </ul>
                     </div>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Purchase
                     </a>
                   </div>
                 </div>
-                <div className="col-xl-4 col-md-6 mx-auto">
+                <div className="mx-auto col-xl-4 col-md-6">
                   <div
                     className="pricing-item wow fadeInUp"
                     data-wow-delay="0.5s"
@@ -168,7 +168,7 @@ export default function PosPrice({ hasBG }) {
                         </li>
                       </ul>
                     </div>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Purchase
                     </a>
                   </div>
@@ -213,13 +213,13 @@ export default function PosPrice({ hasBG }) {
                         </li>
                       </ul>
                     </div>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Try Free
                     </a>
                   </div>
                 </div>
                 <div className="col-xl-4 col-md-6">
-                  <div className="pricing-item active active">
+                  <div className="pricing-item active">
                     <h4>Premium</h4>
                     <div className="price">
                       55 USD <span>/mo</span>
@@ -249,12 +249,12 @@ export default function PosPrice({ hasBG }) {
                         </li>
                       </ul>
                     </div>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Purchase
                     </a>
                   </div>
                 </div>
-                <div className="col-xl-4 col-md-6 mx-auto">
+                <div className="mx-auto col-xl-4 col-md-6">
                   <div className="pricing-item">
                     <h4>Business</h4>
                     <div className="price">
@@ -285,7 +285,7 @@ export default function PosPrice({ hasBG }) {
                         </li>
                       </ul>
                     </div>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Purchase
                     </a>
                   </div>

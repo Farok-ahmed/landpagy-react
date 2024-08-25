@@ -145,22 +145,28 @@
     .shape {
       position: absolute;
       z-index: -1;
-      border: 1px solid #c6d0ff;
-
+      span {
+        border: 1px solid #c6d0ff;
+        display: inline-block;
+      }
       &:nth-child(1) {
         top: 180px;
         left: 80px;
-        border-radius: 50%;
-        width: 15px;
-        height: 15px;
+        span {
+          border-radius: 50%;
+          width: 15px;
+          height: 15px;
+        }
       }
       &:nth-child(2) {
         top: 155px;
         left: 345px;
-        width: 20px;
-        height: 20px;
-        border-radius: 3px;
-        transform: matrix(0.88, 0.48, 0.48, -0.88, 0, 0);
+
+        span {
+          width: 20px;
+          height: 20px;
+          border-radius: 3px;
+        }
       }
       &:nth-child(3) {
         top: 400px;
@@ -170,17 +176,21 @@
       &:nth-child(4) {
         bottom: 165px;
         left: 40px;
-        border-radius: 50%;
-        width: 23px;
-        height: 23px;
+        span {
+          width: 23px;
+          border-radius: 50%;
+          height: 23px;
+        }
       }
       &:nth-child(5) {
         top: 155px;
         right: 370px;
-        border-radius: 50%;
-        width: 23px;
-        height: 23px;
         z-index: 1;
+        span {
+          border-radius: 50%;
+          width: 23px;
+          height: 23px;
+        }
       }
       &:nth-child(6) {
         right: 40px;
@@ -191,18 +201,21 @@
       &:nth-child(7) {
         bottom: 360px;
         right: 140px;
-        border-radius: 50%;
-        width: 15px;
-        height: 15px;
+        span {
+          border-radius: 50%;
+          width: 15px;
+          height: 15px;
+        }
       }
       &:nth-child(8) {
         bottom: 115px;
         right: 135px;
-        width: 20px;
-        height: 20px;
-        border-radius: 3px;
-        transform: matrix(0.88, 0.48, 0.48, -0.88, 0, 0);
         z-index: 1;
+        span {
+          width: 20px;
+          height: 20px;
+          border-radius: 3px;
+        }
       }
       &:nth-child(9) {
         bottom: 0;

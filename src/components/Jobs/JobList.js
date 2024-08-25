@@ -4,19 +4,17 @@ import { Link } from "react-router-dom";
 export default function JobList() {
   return (
     <div className="job-post-widget">
-      <div className="sidebar-header d-flex justify-content-between align-items-center mt-4 mt-lg-0">
+      <div className="mt-4 sidebar-header d-flex justify-content-between align-items-center mt-lg-0">
         <div className="sidebar-title">
           <h4 className="wow fadeInRight">25 job offers</h4>
         </div>
 
         <div className="sorting-select wow fadeInLeft me-1">
           <select id="sort-select" className="nice-select-common">
-            <option value="SortBy Newest" selected>
-              SortBy Newest
-            </option>
-            <option value="SortBy Oldest">SortBy Oldest</option>
-            <option value="SortBy Popular">SortBy Popular</option>
-            <option value="SortBy Trending">SortBy Trending</option>
+            <option defaultValue="SortBy Newest">SortBy Newest</option>
+            <option defaultValue="SortBy Oldest">SortBy Oldest</option>
+            <option defaultValue="SortBy Popular">SortBy Popular</option>
+            <option defaultValue="SortBy Trending">SortBy Trending</option>
           </select>
         </div>
       </div>
@@ -27,7 +25,7 @@ export default function JobList() {
             <h6 className="job-title">
               <Link to="/job-details">Manager- Products & Marketing</Link>
             </h6>
-            <div className="d-flex flex-wrap">
+            <div className="flex-wrap d-flex">
               <div className="job-location me-lg-3 me-2">
                 <i className="icon_pin_alt"></i>NY, United States
               </div>
@@ -57,7 +55,7 @@ export default function JobList() {
                 Officer Admin and Finance (LRS Position)
               </Link>
             </h6>
-            <div className="d-flex flex-wrap">
+            <div className="flex-wrap d-flex">
               <div className="job-location me-lg-3 me-2">
                 <i className="icon_pin_alt"></i>NY, United States
               </div>
@@ -86,7 +84,7 @@ export default function JobList() {
             <h6 className="job-title">
               <Link to="/job-details">Head of Information and Technology</Link>
             </h6>
-            <div className="d-flex flex-wrap">
+            <div className="flex-wrap d-flex">
               <div className="job-location me-lg-3 me-2">
                 <i className="icon_pin_alt"></i>NY, United States
               </div>
@@ -114,7 +112,7 @@ export default function JobList() {
             <h6 className="job-title">
               <Link to="/job-details">Assistant Accounts Officer</Link>
             </h6>
-            <div className="d-flex flex-wrap">
+            <div className="flex-wrap d-flex">
               <div className="job-location me-lg-3 me-2">
                 <i className="icon_pin_alt"></i>NY, United States
               </div>
@@ -144,7 +142,7 @@ export default function JobList() {
                 Manager- Products & Marketing, Retail Business
               </Link>
             </h6>
-            <div className="d-flex flex-wrap">
+            <div className="flex-wrap d-flex">
               <div className="job-location me-lg-3 me-2">
                 <i className="icon_pin_alt"></i>NY, United States
               </div>
@@ -174,7 +172,7 @@ export default function JobList() {
                 Assistant Branch Manager II (Senior)
               </Link>
             </h6>
-            <div className="d-flex flex-wrap">
+            <div className="flex-wrap d-flex">
               <div className="job-location me-lg-3 me-2">
                 <i className="icon_pin_alt"></i>NY, United States
               </div>
@@ -204,7 +202,7 @@ export default function JobList() {
                 Manager- Products & Marketing, Retail Business
               </Link>
             </h6>
-            <div className="d-flex flex-wrap">
+            <div className="flex-wrap d-flex">
               <div className="job-location me-lg-3 me-2">
                 <i className="icon_pin_alt"></i>NY, United States
               </div>
@@ -232,7 +230,7 @@ export default function JobList() {
             <h6 className="job-title">
               <Link to="/job-details">Accounts Payable/Receivable Manager</Link>
             </h6>
-            <div className="d-flex flex-wrap">
+            <div className="flex-wrap d-flex">
               <div className="job-location me-lg-3 me-2">
                 <i className="icon_pin_alt"></i>NY, United States
               </div>

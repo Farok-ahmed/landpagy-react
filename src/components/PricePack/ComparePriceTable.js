@@ -6,7 +6,7 @@ export default function ComparePriceTable() {
       <div className="container">
         <div className="row">
           <div className="col-12">
-            <h2 className="section-title text-center">
+            <h2 className="text-center section-title">
               Compare Landpagy with LifeLock Plans
             </h2>
           </div>
@@ -1458,7 +1458,7 @@ export default function ComparePriceTable() {
                 <tbody>
                   {/* <!--======== MAIN PLAN ROW ========--> */}
                   <tr>
-                    <th colspan="2"></th>
+                    <th colSpan="2"></th>
                     <td className="product-plan table-bg">
                       <div className="text-center sub-padding">
                         <h3 className="plan-title">Landpagy Enterprise Plan</h3>
@@ -1616,7 +1616,7 @@ export default function ComparePriceTable() {
                   {/* <!--======== DEVICE SECURITY ========--> */}
                   {/* <!-- table-row-1 --> */}
                   <tr className="feature-row red-top gray-bottom">
-                    <th rowspan="12" className="feature-type">
+                    <th rowSpan="12" className="feature-type">
                       <span className="section-text nowrap">
                         Device Security
                       </span>
@@ -2122,7 +2122,7 @@ export default function ComparePriceTable() {
                   {/* <!--======== ONLINE PRIVACY ========--> */}
                   {/* <!-- table-row-13 --> */}
                   <tr className="feature-row red-top gray-bottom">
-                    <th rowspan="3" className="feature-type">
+                    <th rowSpan="3" className="feature-type">
                       <span className="section-text nowrap">
                         Online Privacy
                       </span>
@@ -2255,7 +2255,7 @@ export default function ComparePriceTable() {
                   {/* <!--======== IDENTITY THEFT PROTECTION========--> */}
                   {/* <!-- table-row-16 --> */}
                   <tr className="feature-row red-top gray-bottom">
-                    <th rowspan="17" className="feature-type">
+                    <th rowSpan="17" className="feature-type">
                       <span className="section-text nowrap">
                         Identity Theft Protection
                       </span>

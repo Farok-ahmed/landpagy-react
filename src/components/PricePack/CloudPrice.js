@@ -61,7 +61,6 @@ export default function CloudPrice() {
                     easing="easeInQuad"
                   >
                     <img
-                      data-parallax='{"x":20, "y":0, "rotateY":0}'
                       src="/images/home_9/shapes/shape11-2.svg"
                       alt="Shape"
                     />

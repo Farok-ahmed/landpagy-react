@@ -36,9 +36,9 @@ export default function CareerHeader() {
             className="collapse navbar-collapse justify-content-end"
             id="navbarText"
           >
-            <ul className="navbar-nav menu mx-auto">
+            <ul className="mx-auto navbar-nav menu">
               <li className="nav-item dropdown submenu mega-home active">
-                <Link to="#" className="nav-link dropdown-toggle">
+                <Link to="/" className="nav-link dropdown-toggle">
                   Home
                 </Link>
                 <i
@@ -61,7 +61,7 @@ export default function CareerHeader() {
                 </ul>
               </li>
               <li className="nav-item dropdown submenu active">
-                <Link to="#" className="nav-link dropdown-toggle">
+                <Link to="/" className="nav-link dropdown-toggle">
                   Pages
                 </Link>
                 <i
@@ -79,7 +79,7 @@ export default function CareerHeader() {
                     >
                       {item.submenu ? (
                         <>
-                          <a to="#" className="nav-link">
+                          <a href="/" className="nav-link">
                             {item.name}
                           </a>
                           <i
@@ -108,7 +108,7 @@ export default function CareerHeader() {
               </li>
 
               <li className="nav-item dropdown submenu mega-menu active">
-                <a to="#" className="nav-link dropdown-toggle">
+                <a href="/" className="nav-link dropdown-toggle">
                   Elements
                 </a>
                 <i
@@ -116,10 +116,12 @@ export default function CareerHeader() {
                   aria-hidden="false"
                   data-bs-toggle="dropdown"
                 ></i>
-                <ul className="dropdown-menu container">
+                <ul className="container dropdown-menu">
                   {elementsLinks.container.map((item, index) => (
                     <li key={index} className="nav-item">
-                      <a className="nav-link">{item.name}</a>
+                      <a href="/" className="nav-link">
+                        {item.name}
+                      </a>
                       <i
                         className="arrow_carrot-right mobile_dropdown_icon"
                         aria-hidden="false"

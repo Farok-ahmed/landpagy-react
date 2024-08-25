@@ -4,46 +4,33 @@ import { useParallax } from "react-scroll-parallax";
 
 export default function FooterPos() {
   const kiteParallax = useParallax({
-    translateX: [0, 100, "easeInQuad"],
-    translateY: [0, -200, "easeInQuad"],
-    rotateY: 0,
+    translateX: [-10, 140, "easeInQuad"],
+    translateY: [0, -120, "easeInQuad"],
+    rotateY: [0, 0],
   });
-
   const womenParallax = useParallax({
-    translateX: [0, 100, "easeInQuad"],
+    translateX: [0, 500, "easeInQuad"],
     translateY: [0, 0, "easeInQuad"],
-    rotateY: 0,
+    speed: [10],
+    rotateY: [0, 0],
   });
-
   const leafParallax = useParallax({
-    translateX: [0, 100, "easeInQuad"],
+    translateX: [0, 300, "easeInQuad"],
     translateY: [0, 0, "easeInQuad"],
-    rotateY: 0,
+    rotateY: [0, 0],
   });
 
   return (
     <footer className="footer-pos footer-software footer-hrm bg-aqua pt-120">
       <div className="bg-shapes">
-        <div className="shape">
-          <img
-            src="/images/home_5/icons/kite.svg"
-            alt="Kite"
-            ref={kiteParallax.ref}
-          />
+        <div className="shape" ref={kiteParallax.ref}>
+          <img src="/images/home_5/icons/kite.svg" alt="Kite" />
         </div>
-        <div className="shape">
-          <img
-            src="/images/home_5/icons/women.svg"
-            alt="Women"
-            ref={womenParallax.ref}
-          />
+        <div className="shape" ref={womenParallax.ref}>
+          <img src="/images/home_5/icons/women.svg" alt="Women" />
         </div>
-        <div className="shape">
-          <img
-            src="/images/home_5/icons/leaf.svg"
-            alt="Leaf"
-            ref={leafParallax.ref}
-          />
+        <div className="shape" ref={leafParallax.ref}>
+          <img src="/images/home_5/icons/leaf.svg" alt="Leaf" />
         </div>
       </div>
       <div className="footer-top">
@@ -135,7 +122,7 @@ export default function FooterPos() {
                     <div className="newsletter-box mt-25">
                       <p className="hrm-email">Write you email*</p>
                       <form action="#">
-                        <div className="form-group mb-10">
+                        <div className="mb-10 form-group">
                           <i className="icon_mail_alt"></i>
                           <input
                             type="text"
@@ -164,7 +151,7 @@ export default function FooterPos() {
                   <a href="/">
                     <img
                       className="d-md-block d-sm-inline-block"
-                      src=".//images/logo-7.svg"
+                      src="./images/logo-7.svg"
                       alt="Footer Logo"
                     />
                   </a>

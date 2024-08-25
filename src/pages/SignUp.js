@@ -9,7 +9,7 @@ export default function SignUp() {
     rotateY: 0,
   });
   return (
-    <section className="sign-up-wrapper overflow-hidden pt-215 pb-165">
+    <section className="overflow-hidden sign-up-wrapper pt-215 pb-165">
       <div className="container">
         <div className="sign-up-box">
           <div className="bg-shapes">
@@ -98,16 +98,16 @@ export default function SignUp() {
                     <div className="col-md-6">
                       <input type="text" placeholder="First Name*" />
                     </div>
-                    <div className="col-md-6 mt-4 mt-md-0">
+                    <div className="mt-4 col-md-6 mt-md-0">
                       <input type="text" placeholder="Last Name*" />
                     </div>
-                    <div className="col-md-12 mt-20">
+                    <div className="mt-20 col-md-12">
                       <input type="email" placeholder="Email address*" />
                     </div>
-                    <div className="col-md-12 mt-20">
+                    <div className="mt-20 col-md-12">
                       <input type="password" placeholder="Password*" />
                     </div>
-                    <div className="col-md-12 mt-10">
+                    <div className="mt-10 col-md-12">
                       <p className="meta-text">
                         Make sure it's at least 15 characters OR at least 8
                         characters including a number and a lowercase letter.
@@ -136,7 +136,7 @@ export default function SignUp() {
                     </div>
 
                     <div className="col-md-12">
-                      <p className="form-text mt-20">
+                      <p className="mt-20 form-text">
                         Already have an account?
                         <Link to="/sign-in">Sign in</Link>
                       </p>

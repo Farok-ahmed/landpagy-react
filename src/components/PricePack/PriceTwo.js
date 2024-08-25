@@ -87,13 +87,13 @@ export default function PriceTwo() {
                         Unlimitied Chat
                       </li>
                     </ul>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Buy Plan
                     </a>
                   </div>
                 </div>
               </div>
-              <div className="col-lg-4 col-md-6 order-lg-2 order-3 px-sm-0 px-3 mx-auto">
+              <div className="order-3 px-3 mx-auto col-lg-4 col-md-6 order-lg-2 px-sm-0">
                 <div
                   className="pricing-item-3 wow fadeInUp middle"
                   data-wow-delay="0.3s"
@@ -124,13 +124,13 @@ export default function PriceTwo() {
                         Unlimitied Chat
                       </li>
                     </ul>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Buy Plan
                     </a>
                   </div>
                 </div>
               </div>
-              <div className="col-lg-4 col-md-6 order-lg-3 order-2 ps-28">
+              <div className="order-2 col-lg-4 col-md-6 order-lg-3 ps-28">
                 <div
                   className="pricing-item-3 wow fadeInUp"
                   data-wow-delay="0.5s"
@@ -161,7 +161,7 @@ export default function PriceTwo() {
                         Unlimitied Chat
                       </li>
                     </ul>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Buy Plan
                     </a>
                   </div>
@@ -204,13 +204,13 @@ export default function PriceTwo() {
                         Unlimitied Chat
                       </li>
                     </ul>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Buy Plan
                     </a>
                   </div>
                 </div>
               </div>
-              <div className="col-lg-4 col-md-6 order-lg-2 order-3 px-0 mx-auto">
+              <div className="order-3 px-0 mx-auto col-lg-4 col-md-6 order-lg-2">
                 <div className="pricing-item-3 middle">
                   <h5>Business</h5>
                   <div className="price-body">
@@ -238,13 +238,13 @@ export default function PriceTwo() {
                         Unlimitied Chat
                       </li>
                     </ul>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Buy Plan
                     </a>
                   </div>
                 </div>
               </div>
-              <div className="col-lg-4 col-md-6 order-lg-3 order-2 ps-28">
+              <div className="order-2 col-lg-4 col-md-6 order-lg-3 ps-28">
                 <div className="pricing-item-3">
                   <h5>Entreprise</h5>
                   <div className="price-body">
@@ -272,7 +272,7 @@ export default function PriceTwo() {
                         Unlimitied Chat
                       </li>
                     </ul>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Buy Plan
                     </a>
                   </div>

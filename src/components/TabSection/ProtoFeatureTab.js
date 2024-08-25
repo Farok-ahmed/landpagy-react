@@ -23,6 +23,7 @@ const ProtoFeatureTab = () => {
               role="tablist"
             >
               <a
+                href="/"
                 className="nav-link active"
                 aria-selected="true"
                 role="tab"
@@ -33,6 +34,7 @@ const ProtoFeatureTab = () => {
                 <span className="circle"></span> Ideations
               </a>
               <a
+                href="/"
                 className="nav-link"
                 aria-selected="false"
                 role="tab"
@@ -43,6 +45,7 @@ const ProtoFeatureTab = () => {
                 <span className="circle"></span> Import & Export
               </a>
               <a
+                href="/"
                 className="nav-link"
                 aria-selected="false"
                 role="tab"
@@ -53,6 +56,7 @@ const ProtoFeatureTab = () => {
                 <span className="circle"></span> Visualize fast
               </a>
               <a
+                href="/"
                 className="nav-link"
                 aria-selected="false"
                 role="tab"

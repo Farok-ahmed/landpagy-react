@@ -20,7 +20,7 @@ export default function FooterThree() {
     rotateY: 0,
   });
   return (
-    <footer className="footer-software-2 footer-common bg-black">
+    <footer className="bg-black footer-software-2 footer-common">
       <div className="bg-shapes">
         <div className="shape">
           <img
@@ -141,7 +141,7 @@ export default function FooterThree() {
                 <div className="newsletter-box mt-25">
                   <p>Write you email*</p>
                   <form action="#">
-                    <div className="form-group mb-20">
+                    <div className="mb-20 form-group">
                       <i className="icon_mail_alt"></i>
                       <input
                         type="text"

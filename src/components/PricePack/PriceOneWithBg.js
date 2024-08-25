@@ -64,7 +64,7 @@ export default function PriceOneWithBg() {
                     <div className="pack-feature">
                       Up to 10 user+ $3 per user
                     </div>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Buy Plan
                     </a>
                   </div>
@@ -81,12 +81,12 @@ export default function PriceOneWithBg() {
                     <div className="pack-feature">
                       Up to 10 user+ $3 per user
                     </div>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Buy Plan
                     </a>
                   </div>
                 </div>
-                <div className="col-xl-4 col-md-6 mx-auto">
+                <div className="mx-auto col-xl-4 col-md-6">
                   <div
                     className="pricing-item-2 wow fadeInUp"
                     data-wow-delay="0.5s"
@@ -101,7 +101,7 @@ export default function PriceOneWithBg() {
                     <div className="pack-feature">
                       Up to 10 user+ $3 per user
                     </div>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Buy Plan
                     </a>
                   </div>
@@ -124,7 +124,7 @@ export default function PriceOneWithBg() {
                     <div className="pack-feature">
                       Up to 10 user+ $3 per user
                     </div>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Buy Plan
                     </a>
                   </div>
@@ -138,12 +138,12 @@ export default function PriceOneWithBg() {
                     <div className="pack-feature">
                       Up to 10 user+ $3 per user
                     </div>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Buy Plan
                     </a>
                   </div>
                 </div>
-                <div className="col-xl-4 col-md-6 mx-auto">
+                <div className="mx-auto col-xl-4 col-md-6">
                   <div className="pricing-item-2">
                     <img src="/images/home_2/user-icon-3.png" alt="icon" />
                     <h4>Entreprise</h4>
@@ -155,7 +155,7 @@ export default function PriceOneWithBg() {
                     <div className="pack-feature">
                       Up to 10 user+ $3 per user
                     </div>
-                    <a href="" className="btn">
+                    <a href="/" className="btn">
                       Buy Plan
                     </a>
                   </div>

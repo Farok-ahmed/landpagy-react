@@ -33,13 +33,15 @@ export default function OpenPosition() {
                 id="jobs-department"
                 name="department"
               >
-                <option value="">All Departments</option>
-                <option value="web-development">Web Development</option>
-                <option value="marketing">Marketing</option>
-                <option value="administration">Administration</option>
-                <option value="web-design">Web Design</option>
-                <option value="product-development">Product Development</option>
-                <option value="information-systems-operations">
+                <option defaultValue="">All Departments</option>
+                <option defaultValue="web-development">Web Development</option>
+                <option defaultValue="marketing">Marketing</option>
+                <option defaultValue="administration">Administration</option>
+                <option defaultValue="web-design">Web Design</option>
+                <option defaultValue="product-development">
+                  Product Development
+                </option>
+                <option defaultValue="information-systems-operations">
                   Information Systems (Operations)
                 </option>
               </select>
@@ -50,12 +52,12 @@ export default function OpenPosition() {
                 id="jobs-locations"
                 name="locations"
               >
-                <option value="">All Locations</option>
-                <option value="bulgaria">Bulgaria</option>
-                <option value="remote-anywhere-in-the-world">
+                <option defaultValue="">All Locations</option>
+                <option defaultValue="bulgaria">Bulgaria</option>
+                <option defaultValue="remote-anywhere-in-the-world">
                   Remote, anywhere in the world
                 </option>
-                <option value="sofia">Sofia</option>
+                <option defaultValue="sofia">Sofia</option>
               </select>
             </div>
 
@@ -81,7 +83,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-6a15e785-f9cf-406d-82e8-8a883502f1c2"
-                            value="https://careers.siteground.com/#automation-qa-engineer-bulgaria"
+                            defaultValue="https://careers.siteground.com/#automation-qa-engineer-bulgaria"
                             className="copy-link hidden-input"
                           />
                           <button
@@ -176,7 +178,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-541842a2-afae-4b4d-bcb3-8fd310608762"
-                            value="https://careers.siteground.com/#senior-php-backend-developer-sofia"
+                            defaultValue="https://careers.siteground.com/#senior-php-backend-developer-sofia"
                             className="copy-link hidden-input"
                           />
                           <button
@@ -308,7 +310,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-8d74835c-a52a-453b-a5b4-cd09ea686a32"
-                            value="https://careers.siteground.com/#senior-software-test-engineer-bulgaria"
+                            defaultValue="https://careers.siteground.com/#senior-software-test-engineer-bulgaria"
                             className="copy-link hidden-input"
                           />
                           <button
@@ -418,7 +420,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-3a8ff486-3873-4442-896b-1818dc329a66"
-                            value="https://careers.siteground.com/#senior-wordpress-developer-bulgaria"
+                            defaultValue="https://careers.siteground.com/#senior-wordpress-developer-bulgaria"
                             className="copy-link hidden-input"
                           />
                           <button
@@ -554,7 +556,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-6ec03c39-ddba-45ad-b674-94b0774759e8"
-                            value="https://careers.siteground.com/#chief-marketing-officer-remote-anywhere-in-the-world"
+                            defaultValue="https://careers.siteground.com/#chief-marketing-officer-remote-anywhere-in-the-world"
                             className="copy-link hidden-input"
                           />
                           <button
@@ -699,7 +701,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-7f66b102-7645-4fa5-a3c6-2216646877c0"
-                            value="https://careers.siteground.com/#content-writer-bulgaria"
+                            defaultValue="https://careers.siteground.com/#content-writer-bulgaria"
                             className="copy-link hidden-input"
                           />
                           <button
@@ -849,7 +851,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-1cd0d828-8ce6-4774-8117-64f5d57681f2"
-                            value="https://careers.siteground.com/#legal-advisor-sofia"
+                            defaultValue="https://careers.siteground.com/#legal-advisor-sofia"
                             className="copy-link hidden-input"
                           />
                           <button
@@ -998,7 +1000,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-95584271-7f58-4b2d-959c-0e45940d71c4"
-                            value="https://careers.siteground.com/#senior-legal-advisor-attorney-at-law-sofia"
+                            defaultValue="https://careers.siteground.com/#senior-legal-advisor-attorney-at-law-sofia"
                             className="copy-link hidden-input"
                           />
                           <button
@@ -1140,7 +1142,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-08c9b9b5-c1d2-41db-9cbe-e282654d00a4"
-                            value="https://careers.siteground.com/#tax-expert-sofia"
+                            defaultValue="https://careers.siteground.com/#tax-expert-sofia"
                             className="copy-link hidden-input"
                           />
                           <button
@@ -1305,7 +1307,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-7d729612-59c6-4145-9f1f-e5e390fc97a2"
-                            value="https://careers.siteground.com/#motion-graphic-designer-sofia"
+                            defaultValue="https://careers.siteground.com/#motion-graphic-designer-sofia"
                             className="copy-link hidden-input"
                           />
                           <button
@@ -1466,7 +1468,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-f7f15061-9210-4dc0-a23c-7dae8e0dbc7a"
-                            value="https://careers.siteground.com/#product-owner-e-commerce-solution-sofia"
+                            defaultValue="https://careers.siteground.com/#product-owner-e-commerce-solution-sofia"
                             className="copy-link hidden-input"
                           />
                           <button
@@ -1596,7 +1598,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-6f7a2f8c-c2d8-4a25-8802-656b23c01afd"
-                            value="https://careers.siteground.com/#product-owner-web-hosting-projects-sofia"
+                            defaultValue="https://careers.siteground.com/#product-owner-web-hosting-projects-sofia"
                             className="copy-link hidden-input"
                           />
                           <button
@@ -1749,7 +1751,7 @@ export default function OpenPosition() {
                           <input
                             type="text"
                             name="copy-94190104-62fc-4c58-85a4-feedde60a45f"
-                            value="https://careers.siteground.com/#senior-qa-engineer-sofia"
+                            defaultValue="https://careers.siteground.com/#senior-qa-engineer-sofia"
                             className="copy-link hidden-input"
                           />
                           <button

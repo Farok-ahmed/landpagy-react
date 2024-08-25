@@ -1,4 +1,5 @@
 import React from "react";
+import { Parallax } from "react-scroll-parallax";
 
 export default function HeroHRM() {
   return (
@@ -65,36 +66,67 @@ export default function HeroHRM() {
                 src="/images/home_4/banner-bubble-icon3.svg"
                 alt="Icon "
               />
-              <img
-                className="banner-img-4"
-                data-parallax='{"x":-50, "y": 70, "rotateY":0}'
-                src="/images/home_4/banner-frame.png"
-                alt="Icon "
-              />
-              <img
-                className="banner-img-5"
-                data-parallax='{"x":-50, "y": 50, "rotateY":0}'
-                src="/images/home_4/banner-frame2.png"
-                alt="Icon "
-              />
-              <img
-                className="banner-img-6"
-                data-parallax='{"x":0, "y": 70, "rotateY":0}'
-                src="/images/home_4/banner-frame3.png"
-                alt="Icon "
-              />
-              <img
-                className="banner-img-7"
-                data-parallax='{"x":0, "y": -70, "rotateZ":0}'
-                src="/images/home_4/banner-window.png"
-                alt="Icon "
-              />
-              <img
-                className="banner-img-8"
-                data-parallax='{"x":0, "y": -100, "rotateZ":0}'
-                src="/images/home_4/banner-window2.png"
-                alt="Icon "
-              />
+              <Parallax
+                translateX={["-50px", "50px"]}
+                translateY={["70px", "0px"]}
+                rotateY={[0, 0]}
+                easing="easeInQuad"
+              >
+                <img
+                  className="banner-img-4"
+                  src="/images/home_4/banner-frame.png"
+                  alt="Icon "
+                />
+              </Parallax>
+              <Parallax
+                translateX={["-50px", "50px"]}
+                translateY={["50px", "0px"]}
+                rotateY={[0, 0]}
+                easing="easeInQuad"
+              >
+                <img
+                  className="banner-img-5"
+                  src="/images/home_4/banner-frame2.png"
+                  alt="Icon "
+                />
+              </Parallax>
+              <Parallax
+                translateX={["0px", "0px"]}
+                translateY={["70px", "0px"]}
+                rotateY={[0, 0]}
+                easing="easeInQuad"
+              >
+                <img
+                  className="banner-img-6"
+                  src="/images/home_4/banner-frame3.png"
+                  alt="Icon "
+                />
+              </Parallax>
+              <Parallax
+                translateX={["0px", "0px"]}
+                translateY={["-70px", "70px"]}
+                rotateZ={[0, 0]}
+                easing="easeInQuad"
+              >
+                <img
+                  className="banner-img-7"
+                  src="/images/home_4/banner-window.png"
+                  alt="Icon "
+                />
+              </Parallax>
+              <Parallax
+                translateX={["0px", "0px"]}
+                translateY={["-100px", "100px"]}
+                rotateZ={[0, 0]}
+                easing="easeInQuad"
+              >
+                <img
+                  className="banner-img-8"
+                  src="/images/home_4/banner-window2.png"
+                  alt="Icon "
+                />
+              </Parallax>
+
               <img
                 className="banner-img-9 wow fadeInRight"
                 data-wow-delay="0.3s"

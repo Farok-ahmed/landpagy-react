@@ -5,7 +5,6 @@ import { Navigation } from "swiper/modules";
 export default function WhyChooseHRM() {
   const swiperOptions = {
     loop: true,
-    navigation: true,
     centeredSlides: true,
     modules: [Navigation],
     navigation: {
@@ -50,7 +49,7 @@ export default function WhyChooseHRM() {
         <div>
           <Swiper
             {...swiperOptions}
-            className="testimonial-slider-eight overflow-visible"
+            className="overflow-visible testimonial-slider-eight"
           >
             <SwiperSlide>
               <div className="testimonial-item">

@@ -6,7 +6,7 @@ export default function OfficeAddress() {
       <div className="d-flex">
         <div className="col-lg-6">
           <div className="contact-locations">
-            <h2 className="section-title text-center">
+            <h2 className="text-center section-title">
               Our offices around the world
             </h2>
             <div className="items-wrapp">
@@ -72,10 +72,11 @@ export default function OfficeAddress() {
         <div className="col-lg-6">
           <div className="contact-map">
             <iframe
+              title="YouTube video player showing a music video"
               src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d3988.8270523294163!2d103.8527512!3d1.2772197!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbd!4v1632647635261!5m2!1sen!2sbd"
               className="google-map"
               style={{ border: "0" }}
-              allowfullscreen=""
+              allowFullScreen=""
               loading="lazy"
             ></iframe>
           </div>

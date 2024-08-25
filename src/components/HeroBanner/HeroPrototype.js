@@ -1,4 +1,5 @@
 import React from "react";
+import { Parallax } from "react-scroll-parallax";
 
 export default function HeroPrototype() {
   return (
@@ -7,8 +8,15 @@ export default function HeroPrototype() {
         <div className="shape wow fadeIn" data-wow-delay="0.2s">
           <img src="/images/home_6/banner-shape1.svg" alt="shapes" />
         </div>
-        <div className="shape" data-parallax='{"x":0, "y": 70, "rotateY":100}'>
-          <img src="/images/home_6/banner-shape2.png" alt="" />
+        <div className="shape">
+          <Parallax
+            translateX={["0px", "0px"]}
+            translateY={["70px", "0px"]}
+            rotateY={[100, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_6/banner-shape2.png" alt="" />
+          </Parallax>
         </div>
         <div className="shape wow fadeInLeft">
           <img src="/images/home_6/banner-shape3.svg" alt="shapes" />
@@ -19,8 +27,15 @@ export default function HeroPrototype() {
         <div className="shape wow fadeIn" data-wow-delay="0.6s">
           <img src="/images/home_6/banner-shape5.svg" alt="" />
         </div>
-        <div className="shape" data-parallax='{"x":0, "y": 30, "rotateY":0}'>
-          <img src="/images/home_6/banner-shape6.png" alt="shapes" />
+        <div className="shape">
+          <Parallax
+            translateX={["0px", "0px"]}
+            translateY={["30px", "0px"]}
+            rotateY={[0, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_6/banner-shape6.png" alt="shapes" />
+          </Parallax>
         </div>
         <div className="shape">
           <img src="/images/home_6/banner-shape7.png" alt="" />
@@ -38,7 +53,7 @@ export default function HeroPrototype() {
       <div className="container">
         <div className="row flex-column-reverse flex-md-row">
           <div className="col-lg-10 offset-lg-1">
-            <div className="banner-center text-center">
+            <div className="text-center banner-center">
               <h1 className="banner-title wow fadeInDown" data-wow-delay="0.2s">
                 Prototype, wireframe & collaboration. All-in-one.
               </h1>

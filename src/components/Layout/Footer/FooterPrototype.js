@@ -3,45 +3,31 @@ import { useParallax } from "react-scroll-parallax";
 
 export default function FooterPrototype() {
   const kiteParallax = useParallax({
-    translateX: [0, 100, "easeInQuad"],
-    translateY: [0, -100, "easeInQuad"],
-    rotateY: 0,
+    translateX: [0, 25, "easeInQuad"],
+    translateY: [0, -30, "easeInQuad"],
+    rotateY: [0, 0],
   });
-
   const womenParallax = useParallax({
-    translateX: [0, 100, "easeInQuad"],
+    translateX: [0, 300, "easeInQuad"],
     translateY: [0, 0, "easeInQuad"],
-    rotateY: 0,
+    rotateY: [0, 0],
   });
-
   const leafParallax = useParallax({
-    translateX: [0, 100, "easeInQuad"],
+    translateX: [0, 300, "easeInQuad"],
     translateY: [0, 0, "easeInQuad"],
-    rotateY: 0,
+    rotateY: [0, 0],
   });
   return (
-    <footer className="footer-proto footer-common bg-black">
+    <footer className="bg-black footer-proto footer-common">
       <div className="bg-shapes">
-        <div className="shape">
-          <img
-            src="/images/home_6/kite.svg"
-            alt="Kite"
-            ref={kiteParallax.ref}
-          />
+        <div className="shape" ref={kiteParallax.ref}>
+          <img src="/images/home_6/kite.svg" alt="Kite" />
         </div>
-        <div className="shape">
-          <img
-            src="/images/home_6/women.svg"
-            alt="Women"
-            ref={womenParallax.ref}
-          />
+        <div className="shape" ref={womenParallax.ref}>
+          <img src="/images/home_6/women.svg" alt="Women" />
         </div>
-        <div className="shape">
-          <img
-            src="/images/home_6/leaf.svg"
-            alt="Leaf"
-            ref={leafParallax.ref}
-          />
+        <div className="shape" ref={leafParallax.ref}>
+          <img src="/images/home_6/leaf.svg" alt="Leaf" />
         </div>
       </div>
 
@@ -136,7 +122,7 @@ export default function FooterPrototype() {
                 <div className="newsletter-box mt-25">
                   <p>Write you email*</p>
                   <form action="#">
-                    <div className="form-group mb-20">
+                    <div className="mb-20 form-group">
                       <i className="icon_mail_alt"></i>
                       <input
                         type="text"

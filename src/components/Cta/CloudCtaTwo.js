@@ -4,17 +4,17 @@ import { useParallax, Parallax } from "react-scroll-parallax";
 export default function CloudCtaTwo() {
   const shape1Parallax = useParallax({
     translateX: [0, 0, "easeInQuad"],
-    translateY: [0, 0, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
     rotateY: [100, 0],
   });
   const shape2Parallax = useParallax({
     translateX: [0, 0, "easeInQuad"],
-    translateY: [0, 0, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
     rotateY: [200, 0],
   });
   const shape3Parallax = useParallax({
     translateX: [0, 0, "easeInQuad"],
-    translateY: [0, 0, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
     rotateY: [300, 0],
   });
   return (

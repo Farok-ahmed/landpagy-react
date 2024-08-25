@@ -5,7 +5,6 @@ import { Navigation, Pagination } from "swiper/modules";
 export default function ServiceTestimonial() {
   const swiperOptions = {
     loop: true,
-    navigation: true,
     modules: [Navigation, Pagination],
     pagination: {
       el: ".swiper-pagination",
@@ -30,14 +29,14 @@ export default function ServiceTestimonial() {
     },
   };
   return (
-    <section className="testimonial-area-five service-testimonial-area bg-white">
+    <section className="bg-white testimonial-area-five service-testimonial-area">
       <div className="shapes">
         <img src="/images/home_6/leaf-top.svg" alt="" />
       </div>
       <div className="container">
         <div className="row">
           <div className="col-12">
-            <div className="section-title text-center">
+            <div className="text-center section-title">
               <h2>Client's about our services</h2>
               <p>
                 We are very proud of the service we provide and stand by every

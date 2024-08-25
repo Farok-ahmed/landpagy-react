@@ -5,12 +5,12 @@ import { useParallax } from "react-scroll-parallax";
 export default function SignIn() {
   const shapeParallax = useParallax({
     translateX: [-30, 0, "easeInQuad"],
-    translateY: [0, 0, "easeOutQuad"],
+    translateY: [0, 0, "easeInQuad"],
     rotateY: 0,
   });
 
   return (
-    <section className="sign-up-wrapper overflow-hidden pt-215 pb-165">
+    <section className="overflow-hidden sign-up-wrapper pt-215 pb-165">
       <div className="container">
         <div className="sign-up-box">
           <div className="bg-shapes">
@@ -99,7 +99,7 @@ export default function SignIn() {
                         placeholder="Email address or username"
                       />
                     </div>
-                    <div className="col-md-12 mt-20">
+                    <div className="mt-20 col-md-12">
                       <input type="password" placeholder="Password*" />
                     </div>
                     <div className="col-6">
@@ -123,7 +123,7 @@ export default function SignIn() {
                     </div>
 
                     <div className="col-md-12">
-                      <p className="form-text mt-20">
+                      <p className="mt-20 form-text">
                         Don’t have an account?
                         <br />
                         <Link to="/sign-up">Create account</Link>

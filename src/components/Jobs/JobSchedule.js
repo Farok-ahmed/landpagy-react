@@ -6,16 +6,16 @@ export default function JobSchedule() {
       <div className="widget-title">
         <h5>Job Schedule</h5>
       </div>
-      <div className="widget-content pt-20 pb-20 pr-20 pl-20">
+      <div className="pt-20 pb-20 pl-20 pr-20 widget-content">
         <div className="form-check form-check-inline mr-30">
           <input
             className="form-check-input"
             type="radio"
             name="inlineRadioOptions"
             id="fulltime"
-            value="option1"
+            defaultValue="option1"
           />
-          <label className="form-check-label" for="fulltime">
+          <label className="form-check-label" htmlFor="fulltime">
             Full-time
           </label>
         </div>
@@ -25,9 +25,9 @@ export default function JobSchedule() {
             type="radio"
             name="inlineRadioOptions"
             id="parttime"
-            value="option2"
+            defaultValue="option2"
           />
-          <label className="form-check-label" for="parttime">
+          <label className="form-check-label" htmlFor="parttime">
             Part Time
           </label>
         </div>

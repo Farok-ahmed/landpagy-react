@@ -1,29 +1,36 @@
 import React from "react";
+import { Parallax } from "react-scroll-parallax";
 
 export default function BlogBreadcrumb() {
   return (
     <section className="blog-banner-area">
       <div className="banner-shapes">
         <div className="shape">
-          <img
-            src="/images/blog/banner-shape1.svg"
-            alt=""
-            data-parallax='{"x":-500, "y": 500, "rotateY":0}'
-          />
+          <Parallax
+            translateX={["-500px", "0px"]}
+            translateY={["500px", "0px"]}
+            rotateY={[0, 0]}
+          >
+            <img src="/images/blog/banner-shape1.svg" alt="" />
+          </Parallax>
         </div>
         <div className="shape">
-          <img
-            src="/images/blog/banner-shape2.svg"
-            alt=""
-            data-parallax='{"x":500, "y": -500, "rotateY":0}'
-          />
+          <Parallax
+            translateX={["500px", "0px"]}
+            translateY={["-500px", "0px"]}
+            rotateY={[0, 0]}
+          >
+            <img src="/images/blog/banner-shape2.svg" alt="" />
+          </Parallax>
         </div>
         <div className="shape">
-          <img
-            src="/images/blog/banner-shape3.svg"
-            alt=""
-            data-parallax='{"x":-500, "y": 500, "rotateY":0}'
-          />
+          <Parallax
+            translateX={["-500px", "0px"]}
+            translateY={["500px", "0px"]}
+            rotateY={[0, 0]}
+          >
+            <img src="/images/blog/banner-shape3.svg" alt="" />
+          </Parallax>
         </div>
       </div>
       <div className="container">
@@ -37,7 +44,7 @@ export default function BlogBreadcrumb() {
                 Search
               </button>
 
-              <div className="search-tags mt-20">
+              <div className="mt-20 search-tags">
                 <span className="tags-label">Popular Categories:</span>
                 <ul className="list-unstyled">
                   <li>

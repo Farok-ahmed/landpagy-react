@@ -1,29 +1,36 @@
 import React from "react";
+import { Parallax } from "react-scroll-parallax";
 
 export default function BlogDetailsBreadcrumb() {
   return (
     <section className="blog-banner-area blog-single-banner">
       <div className="banner-shapes">
         <div className="shape">
-          <img
-            src="./assets/images/blog/banner-shape1.svg"
-            alt=""
-            data-parallax='{"x":-500, "y": 500, "rotateY":0}'
-          />
+          <Parallax
+            translateX={["-500px", "0px"]}
+            translateY={["500px", "0px"]}
+            rotateY={[0, 0]}
+          >
+            <img src="/images/blog/banner-shape1.svg" alt="" />
+          </Parallax>
         </div>
         <div className="shape">
-          <img
-            src="./assets/images/blog/banner-shape2.svg"
-            alt=""
-            data-parallax='{"x":500, "y": -500, "rotateY":0}'
-          />
+          <Parallax
+            translateX={["500px", "0px"]}
+            translateY={["-500px", "0px"]}
+            rotateY={[0, 0]}
+          >
+            <img src="/images/blog/banner-shape2.svg" alt="" />
+          </Parallax>
         </div>
         <div className="shape">
-          <img
-            src="./assets/images/blog/banner-shape3.svg"
-            alt=""
-            data-parallax='{"x":-500, "y": 500, "rotateY":0}'
-          />
+          <Parallax
+            translateX={["-500px", "0px"]}
+            translateY={["500px", "0px"]}
+            rotateY={[0, 0]}
+          >
+            <img src="/images/blog/banner-shape3.svg" alt="" />
+          </Parallax>
         </div>
       </div>
       <div className="container">
@@ -39,7 +46,7 @@ export default function BlogDetailsBreadcrumb() {
               </h1>
 
               <div className="d-flex">
-                <div className="post-author pr-20">
+                <div className="pr-20 post-author">
                   <a href="/" className="auth-name">
                     <i className="far fa-user-circle"></i> Zain Siphron
                   </a>

@@ -6,7 +6,7 @@ export default function ContactTwoFormTab() {
       <div className="container">
         <div className="row">
           <div className="col-lg-8 offset-lg-2">
-            <div className="section-title text-center">
+            <div className="text-center section-title">
               <h2>
                 <span>GET IN TOUCH</span>
                 How can we help you
@@ -96,7 +96,7 @@ export default function ContactTwoFormTab() {
                   role="tabpanel"
                   aria-labelledby="nav-general-tab"
                 >
-                  <div className="contact-tab-info text-center">
+                  <div className="text-center contact-tab-info">
                     <img
                       className="mx-auto"
                       src="/images/contact_2/icons/form-icon.svg"
@@ -112,17 +112,17 @@ export default function ContactTwoFormTab() {
                   <div className="tab-form">
                     <form action="#">
                       <div className="contact-form-name">
-                        <label for="name" className="">
+                        <label htmlFor="name" className="">
                           Name*
                         </label>
                         <input type="text" id="name" placeholder="" />
                       </div>
                       <div className="contact-form-email">
-                        <label for="email">Email*</label>
+                        <label htmlFor="email">Email*</label>
                         <input type="text" id="email" placeholder="" />
                       </div>
                       <div className="contact-form-message">
-                        <label for="textarea">Message*</label>
+                        <label htmlFor="textarea">Message*</label>
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
@@ -139,7 +139,7 @@ export default function ContactTwoFormTab() {
                   role="tabpanel"
                   aria-labelledby="nav-support-tab"
                 >
-                  <div className="contact-tab-info text-center">
+                  <div className="text-center contact-tab-info">
                     <img
                       className="mx-auto"
                       src="/images/contact_2/icons/form-icon.svg"
@@ -155,17 +155,17 @@ export default function ContactTwoFormTab() {
                   <div className="tab-form">
                     <form action="#">
                       <div className="contact-form-name">
-                        <label for="name" className="">
+                        <label htmlFor="name" className="">
                           Name*
                         </label>
                         <input type="text" id="name" placeholder="" />
                       </div>
                       <div className="contact-form-email">
-                        <label for="email">Email*</label>
+                        <label htmlFor="email">Email*</label>
                         <input type="text" id="email" placeholder="" />
                       </div>
                       <div className="contact-form-message">
-                        <label for="textarea">Message*</label>
+                        <label htmlFor="textarea">Message*</label>
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
@@ -182,7 +182,7 @@ export default function ContactTwoFormTab() {
                   role="tabpanel"
                   aria-labelledby="nav-business-tab"
                 >
-                  <div className="contact-tab-info text-center">
+                  <div className="text-center contact-tab-info">
                     <img
                       className="mx-auto"
                       src="/images/contact_2/icons/form-icon.svg"
@@ -198,17 +198,17 @@ export default function ContactTwoFormTab() {
                   <div className="tab-form">
                     <form action="#">
                       <div className="contact-form-name">
-                        <label for="name" className="">
+                        <label htmlFor="name" className="">
                           Name*
                         </label>
                         <input type="text" id="name" placeholder="" />
                       </div>
                       <div className="contact-form-email">
-                        <label for="email">Email*</label>
+                        <label htmlFor="email">Email*</label>
                         <input type="text" id="email" placeholder="" />
                       </div>
                       <div className="contact-form-message">
-                        <label for="textarea">Message*</label>
+                        <label htmlFor="textarea">Message*</label>
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
@@ -225,7 +225,7 @@ export default function ContactTwoFormTab() {
                   role="tabpanel"
                   aria-labelledby="nav-partnership-tab"
                 >
-                  <div className="contact-tab-info text-center">
+                  <div className="text-center contact-tab-info">
                     <img
                       className="mx-auto"
                       src="/images/contact_2/icons/form-icon.svg"
@@ -241,17 +241,17 @@ export default function ContactTwoFormTab() {
                   <div className="tab-form">
                     <form action="#">
                       <div className="contact-form-name">
-                        <label for="name" className="">
+                        <label htmlFor="name" className="">
                           Name*
                         </label>
                         <input type="text" id="name" placeholder="" />
                       </div>
                       <div className="contact-form-email">
-                        <label for="email">Email*</label>
+                        <label htmlFor="email">Email*</label>
                         <input type="text" id="email" placeholder="" />
                       </div>
                       <div className="contact-form-message">
-                        <label for="textarea">Message*</label>
+                        <label htmlFor="textarea">Message*</label>
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
@@ -268,7 +268,7 @@ export default function ContactTwoFormTab() {
                   role="tabpanel"
                   aria-labelledby="nav-optily-tab"
                 >
-                  <div className="contact-tab-info text-center">
+                  <div className="text-center contact-tab-info">
                     <img
                       className="mx-auto"
                       src="/images/contact_2/icons/form-icon.svg"
@@ -284,17 +284,17 @@ export default function ContactTwoFormTab() {
                   <div className="tab-form">
                     <form action="#">
                       <div className="contact-form-name">
-                        <label for="name" className="">
+                        <label htmlFor="name" className="">
                           Name*
                         </label>
                         <input type="text" id="name" placeholder="" />
                       </div>
                       <div className="contact-form-email">
-                        <label for="email">Email*</label>
+                        <label htmlFor="email">Email*</label>
                         <input type="text" id="email" placeholder="" />
                       </div>
                       <div className="contact-form-message">
-                        <label for="textarea">Message*</label>
+                        <label htmlFor="textarea">Message*</label>
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">

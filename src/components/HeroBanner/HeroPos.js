@@ -1,38 +1,75 @@
 import React from "react";
+import { Parallax, useParallax } from "react-scroll-parallax";
 
 export default function HeroPos() {
+  const shape4Parallax = useParallax({
+    translateX: [5, -5, "easeInQuad"],
+    translateY: [10, -70, "easeOutQuad"],
+    rotateY: [0, 0],
+  });
+
   return (
     <section className="banner-area-5">
       <div className="banner-shapes">
-        <div className="shape"></div>
-        <div
-          className="shape"
-          data-parallax='{"x":50, "y": 70, "rotateY":50}'
-        ></div>
         <div className="shape">
-          <img
-            data-parallax='{"x":50, "y": 70, "rotateY":50}'
-            src="/images/home_5/shapes/banner-shape1.png"
-            alt="shapes"
-          />
+          <span></span>
         </div>
-        <div className="shape"></div>
-        <div className="shape"></div>
         <div className="shape">
-          <img
-            data-parallax='{"x":50, "y": 70, "rotateY":50}'
-            src="/images/home_5/shapes/banner-shape1.png"
-            alt="shapes"
-          />
+          <Parallax
+            translateX={["50px", "0px"]}
+            translateY={["70px", "0px"]}
+            rotateY={[50, 0]}
+            easing="easeInQuad"
+          >
+            <span></span>
+          </Parallax>
         </div>
-        <div
-          className="shape"
-          data-parallax='{"x":0, "y": 50, "rotateY":70}'
-        ></div>
-        <div
-          className="shape"
-          data-parallax='{"x":50, "y": 70, "rotateY":50}'
-        ></div>
+        <div className="shape">
+          <Parallax
+            translateX={["50px", "0px"]}
+            translateY={["70px", "0px"]}
+            rotateY={[50, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_5/shapes/banner-shape1.png" alt="shapes" />
+          </Parallax>
+        </div>
+        <div className="shape">
+          <span></span>
+        </div>
+        <div className="shape">
+          <span></span>
+        </div>
+        <div className="shape">
+          <Parallax
+            translateX={["50px", "0px"]}
+            translateY={["70px", "0px"]}
+            rotateY={[50, 0]}
+            easing="easeInQuad"
+          >
+            <img src="/images/home_5/shapes/banner-shape1.png" alt="shapes" />
+          </Parallax>
+        </div>
+        <div className="shape">
+          <Parallax
+            translateX={["0px", "0px"]}
+            translateY={["50px", "0px"]}
+            rotateY={[70, 0]}
+            easing="easeInQuad"
+          >
+            <span></span>
+          </Parallax>
+        </div>
+        <div className="shape">
+          <Parallax
+            translateX={["50px", "0px"]}
+            translateY={["70px", "0px"]}
+            rotateY={[50, 0]}
+            easing="easeInQuad"
+          >
+            <span></span>
+          </Parallax>
+        </div>
         <div className="shape">
           <img src="/images/home_5/shapes/banner-shape2.png" alt="shapes" />
         </div>
@@ -82,23 +119,35 @@ export default function HeroPos() {
           <div className="col-md-5">
             <div className="banner-right wow fadeInRight" data-wow-delay="0.3s">
               <img
-                data-parallax='{"x":0, "y": -70, "rotateY":0}'
-                className="banner-img-1"
                 src="/images/home_5/banner1.png"
+                className="banner-img-1"
+                ref={shape4Parallax.ref}
                 alt="Banner "
               />
-              <img
-                data-parallax='{"x":30, "y": 0, "rotateY":0}'
-                className="banner-img-2"
-                src="/images/home_5/banner2.png"
-                alt="Banner "
-              />
-              <img
-                data-parallax='{"x":-30, "y": 0, "rotateY":0}'
-                className="banner-img-3"
-                src="/images/home_5/banner3.png"
-                alt="Banner "
-              />
+              <Parallax
+                translateX={["30px", "0px"]}
+                translateY={["0px", "0px"]}
+                rotateY={[0, 0]}
+                easing="easeInQuad"
+              >
+                <img
+                  src="/images/home_5/banner2.png"
+                  className="banner-img-2"
+                  alt="Banner "
+                />
+              </Parallax>
+              <Parallax
+                translateX={["-30px", "30px"]}
+                translateY={["0px", "0px"]}
+                rotateY={[0, 0]}
+                easing="easeInQuad"
+              >
+                <img
+                  src="/images/home_5/banner3.png"
+                  className="banner-img-3"
+                  alt="Banner "
+                />
+              </Parallax>
             </div>
           </div>
         </div>

@@ -94,7 +94,7 @@ export default function AppHowItWorks() {
               ))}
             </div>
 
-            <div className="col-md-4 offset-lg-2 col-md-4">
+            <div className="col-md-4 offset-lg-2">
               <div className="app-how-images">
                 <div className="bg-shapes">
                   <div className="shape"></div>
@@ -199,7 +199,11 @@ export default function AppHowItWorks() {
                     />
                   </a>
                 </p>
-                <img className="mt-30" src="/images/home_10/works-img.png" />
+                <img
+                  className="mt-30"
+                  src="/images/home_10/works-img.png"
+                  alt="just"
+                />
               </div>
             </div>
           </div>

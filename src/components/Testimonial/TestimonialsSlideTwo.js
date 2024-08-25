@@ -5,7 +5,6 @@ import { Pagination, Navigation } from "swiper/modules";
 export default function TestimonialsSlideTwo() {
   const swiperOptions = {
     loop: true,
-    navigation: true,
     modules: [Pagination, Navigation],
     pagination: {
       el: ".swiper-pagination",
@@ -40,7 +39,7 @@ export default function TestimonialsSlideTwo() {
         </div>
       </div>
       <div className="container">
-        <div className="row align-items-center mb-40 mb-lg-80">
+        <div className="mb-40 row align-items-center mb-lg-80">
           <div className="col-md-5 col-lg-4">
             <div className="section-title-left">
               <h2>Hear From Our Clients</h2>

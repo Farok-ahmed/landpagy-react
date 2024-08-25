@@ -2,7 +2,6 @@ import React, { useState, useEffect, useCallback, useMemo } from "react";
 
 export default function CloudTestimonial() {
   const [activeTab, setActiveTab] = useState("user1");
-  const [timer, setTimer] = useState(null);
   const users = useMemo(
     () => [
       {
@@ -64,27 +63,28 @@ export default function CloudTestimonial() {
     ],
     []
   );
+
+  // Function to start the automatic tab switching
   const startAutoTabSwitch = useCallback(() => {
-    const nextTab = (index) => {
-      setTimer(
-        setTimeout(() => {
-          setActiveTab(users[(index + 1) % users.length].id);
-          nextTab((index + 1) % users.length);
-        }, 5000)
-      );
-    };
-    nextTab(users.findIndex((user) => user.id === activeTab));
+    const index = users.findIndex((user) => user.id === activeTab);
+    const nextIndex = (index + 1) % users.length;
+
+    const timer = setTimeout(() => {
+      setActiveTab(users[nextIndex].id);
+    }, 5000);
+
+    return () => clearTimeout(timer);
   }, [activeTab, users]);
 
+  // Using useEffect to trigger the automatic tab switching
   useEffect(() => {
-    startAutoTabSwitch();
-    return () => clearTimeout(timer);
-  }, [startAutoTabSwitch, timer]);
+    const cleanup = startAutoTabSwitch();
+    return cleanup;
+  }, [activeTab, startAutoTabSwitch]);
 
+  // Handle manual tab click
   const handleTabClick = (tabId) => {
-    clearTimeout(timer);
     setActiveTab(tabId);
-    startAutoTabSwitch();
   };
 
   return (

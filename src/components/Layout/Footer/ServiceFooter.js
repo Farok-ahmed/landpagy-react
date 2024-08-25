@@ -4,19 +4,21 @@ import { useParallax } from "react-scroll-parallax";
 export default function ServiceFooter() {
   const kiteParallax = useParallax({
     translateX: [0, 100, "easeInQuad"],
-    translateY: [0, -40, "easeOutQuad"],
+    translateY: [0, -40, "easeInQuad"],
+    rotateY: [0, 0],
   });
   const womenParallax = useParallax({
-    translateX: [0, 100, "easeInQuad"],
+    translateX: [0, 300, "easeInQuad"],
     translateY: [0, 0, "easeOutQuad"],
+    rotateY: [0, 0],
   });
   const leafParallax = useParallax({
-    translateX: [0, 100, "easeInQuad"],
+    translateX: [0, 300, "easeInQuad"],
     translateY: [0, 0, "easeOutQuad"],
+    rotateY: [0, 0],
   });
-
   return (
-    <footer className="footer-hrm footer-common bg-black">
+    <footer className="bg-black footer-hrm footer-common">
       <div className="bg-shapes">
         <div className="shape" ref={kiteParallax.ref}>
           <img src="/images/footer/kite.svg" alt="Shape" />
@@ -119,7 +121,7 @@ export default function ServiceFooter() {
                 <div className="newsletter-box mt-25">
                   <p>Write you email*</p>
                   <form action="#">
-                    <div className="form-group mb-20">
+                    <div className="mb-20 form-group">
                       <i className="icon_mail_alt"></i>
                       <input
                         type="text"

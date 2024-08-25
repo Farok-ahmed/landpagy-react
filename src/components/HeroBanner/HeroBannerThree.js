@@ -1,7 +1,17 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
+import { Parallax } from "react-scroll-parallax";
+import GLightbox from "glightbox";
 
 export default function HeroBannerThree() {
+  useEffect(() => {
+    // eslint-disable-next-line
+    let lightbox = GLightbox({
+      selector: ".play-btn",
+      touchNavigation: true,
+      loop: false,
+    });
+  }, []);
   return (
     <section className="banner-area-7">
       <div className="banner-shapes">
@@ -9,11 +19,13 @@ export default function HeroBannerThree() {
           <img src="/images/home_7/shapes/banner-shape2.png" alt="shapes" />
         </div>
         <div className="shape">
-          <img
-            data-parallax='{"x":50, "y": 0, "rotateY":0}'
-            src="/images/home_7/shapes/banner-shape3.png"
-            alt="shapes"
-          />
+          <Parallax
+            translateX={["50px", "0px"]}
+            translateY={["0px", "0px"]}
+            rotateY={[0, 0]}
+          >
+            <img src="/images/home_7/shapes/banner-shape3.png" alt="shapes" />
+          </Parallax>
         </div>
         <div className="shape wow fadeInDown">
           <img src="/images/home_7/banner.png" alt="shapes" />

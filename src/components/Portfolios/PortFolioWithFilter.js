@@ -49,7 +49,7 @@ export default function PortFolioWithFilter() {
           </div>
         </div>
         <div className="row">
-          <div className="col-md-12 text-center">
+          <div className="text-center col-md-12">
             <ul className="software-titles">
               <li
                 className={`${filterKey === "*" ? "active" : ""}`}
@@ -96,17 +96,17 @@ export default function PortFolioWithFilter() {
             </ul>
           </div>
         </div>
-        <div className="row software-list grid">
+        <div className="grid row software-list">
           <div className="col-md-4 col-6 creative business new software-item">
             <div className="">
               <div className="item-img">
                 <p className="new-text">New</p>
                 <img src="/images/home_7/soft-item1.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Demo
                   </a>
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Details
                   </a>
                 </div>
@@ -115,14 +115,14 @@ export default function PortFolioWithFilter() {
             </div>
           </div>
           <div className="col-md-4 col-6 business portfolio software-item">
-            <div className=" ">
+            <div className="">
               <div className="item-img">
                 <img src="/images/home_7/soft-item2.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Demo
                   </a>
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Details
                   </a>
                 </div>
@@ -135,10 +135,10 @@ export default function PortFolioWithFilter() {
               <div className="item-img">
                 <img src="/images/home_7/soft-item3.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Demo
                   </a>
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Details
                   </a>
                 </div>
@@ -152,10 +152,10 @@ export default function PortFolioWithFilter() {
                 <p className="new-text">New</p>
                 <img src="/images/home_7/soft-item4.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Demo
                   </a>
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Details
                   </a>
                 </div>
@@ -168,10 +168,10 @@ export default function PortFolioWithFilter() {
               <div className="item-img">
                 <img src="/images/home_7/soft-item5.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Demo
                   </a>
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Details
                   </a>
                 </div>
@@ -184,10 +184,10 @@ export default function PortFolioWithFilter() {
               <div className="item-img">
                 <img src="/images/home_7/soft-item6.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Demo
                   </a>
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Details
                   </a>
                 </div>
@@ -201,10 +201,10 @@ export default function PortFolioWithFilter() {
                 <p className="new-text">New</p>
                 <img src="/images/home_7/soft-item7.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Demo
                   </a>
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Details
                   </a>
                 </div>
@@ -217,10 +217,10 @@ export default function PortFolioWithFilter() {
               <div className="item-img">
                 <img src="/images/home_7/soft-item8.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Demo
                   </a>
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Details
                   </a>
                 </div>
@@ -234,10 +234,10 @@ export default function PortFolioWithFilter() {
                 <p className="new-text">New</p>
                 <img src="/images/home_7/soft-item9.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Demo
                   </a>
-                  <a className="item-link" href="">
+                  <a className="item-link" href="/">
                     View Details
                   </a>
                 </div>

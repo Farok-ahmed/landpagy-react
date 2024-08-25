@@ -39,7 +39,7 @@ export default function HeaderPrototype() {
             className="collapse navbar-collapse justify-content-end"
             id="navbarText"
           >
-            <ul className="navbar-nav menu mx-auto">
+            <ul className="mx-auto navbar-nav menu">
               <li className="nav-item dropdown submenu mega-home active">
                 <Link to="/" className="nav-link dropdown-toggle active">
                   Home
@@ -119,7 +119,7 @@ export default function HeaderPrototype() {
                   aria-hidden="false"
                   data-bs-toggle="dropdown"
                 ></i>
-                <ul className="dropdown-menu container">
+                <ul className="container dropdown-menu">
                   {elementsLinks.container.map((item, index) => (
                     <li key={index} className="nav-item">
                       <Link to="/" className="nav-link">
@@ -200,7 +200,7 @@ export default function HeaderPrototype() {
               </li>
             </ul>
             <div className="right-nav">
-              <a to="#" className="language-bar mr-50">
+              <a href="/" className="language-bar mr-50">
                 <span className="active">En.</span> <span>Ru</span>
               </a>
               <Link to="/sign-in">Sign in</Link>

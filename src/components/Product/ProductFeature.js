@@ -7,7 +7,7 @@ export default function ProductFeature() {
         <div className="row">
           <div className="col-12">
             <div className="product-boxxes-wrapper">
-              <div className="product-box-copy shadow-lg top">
+              <div className="shadow-lg product-box-copy top">
                 <div className="product-hero-box-left">
                   <h2 className="box-title">
                     Everything you need in one package
@@ -75,7 +75,7 @@ export default function ProductFeature() {
                       </li>
                     </ul>
                   </div>
-                  <a href="" className="btn btn-red">
+                  <a href="/" className="btn btn-red">
                     Get Our POS
                   </a>
                 </div>
@@ -83,7 +83,7 @@ export default function ProductFeature() {
                   <img src="/images/home_3/all-in-app.png" alt="" />
                 </div>
               </div>
-              <div className="product-box-copy shadow-lg copy">
+              <div className="shadow-lg product-box-copy copy">
                 <div className="product-hero-box-left">
                   <h2 className="box-title">Alwalys ready</h2>
                   <p>
@@ -110,7 +110,7 @@ export default function ProductFeature() {
                       <p>Will keep your POS software up to date.</p>
                     </div>
                   </div>
-                  <a href="" className="btn btn-red">
+                  <a href="/" className="btn btn-red">
                     Start Selling
                   </a>
                 </div>

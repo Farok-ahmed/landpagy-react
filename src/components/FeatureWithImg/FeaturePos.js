@@ -1,4 +1,5 @@
 import React from "react";
+import { Parallax } from "react-scroll-parallax";
 
 export default function FeaturePos() {
   return (
@@ -53,23 +54,34 @@ export default function FeaturePos() {
                     <div className="shape"></div>
                     <div className="shape"></div>
                     <div className="shape"></div>
-                    <div
-                      data-parallax='{"x":0, "y": 50, "rotatez":500}'
-                      className="shape"
-                    >
-                      <img
-                        src="/images/home_5/shapes/fea-shape1.png"
-                        alt="Shape"
-                      />
+                    <div className="shape">
+                      <Parallax
+                        translateX={["0px", "0px"]}
+                        translateY={["50px", "0px"]}
+                        rotateZ={[0, 500]}
+                        easing="easeInQuad"
+                        speed={10}
+                      >
+                        <img
+                          src="/images/home_5/shapes/fea-shape1.png"
+                          alt="Shape"
+                        />
+                      </Parallax>
                     </div>
-                    <div
-                      data-parallax='{"x":0, "y": -50, "rotateY":0}'
-                      className="shape"
-                    >
-                      <img
-                        src="/images/home_5/shapes/fea-shape2.png"
-                        alt="Shape"
-                      />
+
+                    <div className="shape">
+                      <Parallax
+                        translateX={["0px", "0px"]}
+                        translateY={["-50px", "50px"]}
+                        rotateY={[0, 0]}
+                        easing="easeInQuad"
+                        speed={10}
+                      >
+                        <img
+                          src="/images/home_5/shapes/fea-shape2.png"
+                          alt="Shape"
+                        />
+                      </Parallax>
                     </div>
                     <div className="shape wow fadeInRight">
                       <img
@@ -95,23 +107,33 @@ export default function FeaturePos() {
                     <div className="shape"></div>
                     <div className="shape"></div>
                     <div className="shape"></div>
-                    <div
-                      data-parallax='{"x":0, "y": -50, "rotatez":500}'
-                      className="shape"
-                    >
-                      <img
-                        src="/images/home_5/shapes/fea-shape1.png"
-                        alt="Shape"
-                      />
+                    <div className="shape">
+                      <Parallax
+                        translateX={["0px", "0px"]}
+                        translateY={["-50px", "50px"]}
+                        rotateZ={[0, 50]}
+                        easing="easeInQuad"
+                        speed={10}
+                      >
+                        <img
+                          src="/images/home_5/shapes/fea-shape1.png"
+                          alt="Shape"
+                        />
+                      </Parallax>
                     </div>
-                    <div
-                      data-parallax='{"x":0, "y": -50, "rotateY":0}'
-                      className="shape"
-                    >
-                      <img
-                        src="/images/home_5/shapes/fea-shape4.png"
-                        alt="Shape"
-                      />
+                    <div className="shape">
+                      <Parallax
+                        translateX={["0px", "0px"]}
+                        translateY={["-50px", "50px"]}
+                        rotateY={[0, 0]}
+                        easing="easeInQuad"
+                        speed={10}
+                      >
+                        <img
+                          src="/images/home_5/shapes/fea-shape4.png"
+                          alt="Shape"
+                        />
+                      </Parallax>
                     </div>
                     <div className="shape wow fadeInRight">
                       <img
@@ -191,23 +213,33 @@ export default function FeaturePos() {
                     <div className="shape"></div>
                     <div className="shape"></div>
                     <div className="shape"></div>
-                    <div
-                      data-parallax='{"x":0, "y": -50, "rotateY":500}'
-                      className="shape"
-                    >
-                      <img
-                        src="/images/home_5/shapes/fea-shape1.png"
-                        alt="Shape"
-                      />
+                    <div className="shape">
+                      <Parallax
+                        translateX={["0px", "0px"]}
+                        translateY={["-50px", "50px"]}
+                        rotateY={[500, 0]}
+                        easing="easeInQuad"
+                        speed={10}
+                      >
+                        <img
+                          src="/images/home_5/shapes/fea-shape1.png"
+                          alt="Shape"
+                        />
+                      </Parallax>
                     </div>
-                    <div
-                      data-parallax='{"x":0, "y": -25, "rotateY":0}'
-                      className="shape"
-                    >
-                      <img
-                        src="/images/home_5/shapes/fea-shape6.png"
-                        alt="Shape"
-                      />
+                    <div className="shape">
+                      <Parallax
+                        translateX={["0px", "0px"]}
+                        translateY={["-25px", "25px"]}
+                        rotateY={[0, 0]}
+                        easing="easeInQuad"
+                        speed={10}
+                      >
+                        <img
+                          src="/images/home_5/shapes/fea-shape6.png"
+                          alt="Shape"
+                        />
+                      </Parallax>
                     </div>
                     <div className="shape wow fadeInRight">
                       <img

@@ -7,7 +7,7 @@ export default function PriceThree() {
         <div className="row">
           <div className="col-lg-12">
             <h2
-              className="pricing-title wow fadeInDown text-center mb-70"
+              className="text-center pricing-title wow fadeInDown mb-70"
               data-wow-delay="0.2s"
             >
               Find a plan that’s right for you
@@ -37,7 +37,7 @@ export default function PriceThree() {
                   <i className="far fa-check-circle"></i> Mobile App
                 </li>
               </ul>
-              <a href="" className="btn-bordered">
+              <a href="/" className="btn-bordered">
                 Choose Plan
               </a>
             </div>
@@ -65,7 +65,7 @@ export default function PriceThree() {
                   <i className="far fa-check-circle"></i> Mobile App
                 </li>
               </ul>
-              <a href="" className="btn-bordered">
+              <a href="/" className="btn-bordered">
                 Choose Plan
               </a>
             </div>
@@ -93,7 +93,7 @@ export default function PriceThree() {
                   <i className="far fa-check-circle"></i> Mobile App
                 </li>
               </ul>
-              <a href="" className="btn-bordered">
+              <a href="/" className="btn-bordered">
                 Choose Plan
               </a>
             </div>

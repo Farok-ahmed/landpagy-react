@@ -19,7 +19,7 @@ export default function ContactWidgets() {
               </h4>
             </div>
           </div>
-          <div className="col-sm-6 col-lg-4 mx-auto">
+          <div className="mx-auto col-sm-6 col-lg-4">
             <div className="contact-info">
               <img src="/images/icon/icon-11.svg" alt="" />
               <h4>
@@ -35,7 +35,7 @@ export default function ContactWidgets() {
                 <div className="row">
                   <div className="col-lg-6">
                     <div className="contact-form-select">
-                      <label for="topic">Topic</label>
+                      <label htmlFor="topic">Topic</label>
                       <select
                         id="topic"
                         className="nice-select-common select-topic"
@@ -47,13 +47,13 @@ export default function ContactWidgets() {
                       </select>
                     </div>
                     <div className="contact-form-name">
-                      <label for="name" className="mt-4">
+                      <label htmlFor="name" className="mt-4">
                         Your Name
                       </label>
                       <input type="text" id="name" placeholder="Damo User|" />
                     </div>
                     <div className="contact-form-email">
-                      <label for="email">Email</label>
+                      <label htmlFor="email">Email</label>
                       <input
                         type="text"
                         id="email"
@@ -61,13 +61,13 @@ export default function ContactWidgets() {
                       />
                     </div>
                     <div className="contact-form-name">
-                      <label for="phone">Phone</label>
+                      <label htmlFor="phone">Phone</label>
                       <input type="text" id="phone" placeholder="+01" />
                     </div>
                   </div>
                   <div className="col-lg-6">
                     <div className="contact-form-message">
-                      <label for="textarea">Message</label>
+                      <label htmlFor="textarea">Message</label>
                       <textarea
                         id="textarea"
                         placeholder="Type your message...."

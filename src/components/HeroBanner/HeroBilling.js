@@ -78,7 +78,7 @@ export default function HeroBilling() {
       <div className="container">
         <div className="row">
           <div className="col-lg-12">
-            <div className="banner-content text-center pt-80">
+            <div className="text-center banner-content pt-80">
               <h1
                 className="banner-title wow fadeInDown mb-35"
                 data-wow-delay="0.3s"
@@ -100,7 +100,7 @@ export default function HeroBilling() {
               <img
                 src="/images/home_8/banner.png"
                 alt=""
-                className="banner-img mx-auto wow fadeInDown"
+                className="mx-auto banner-img wow fadeInDown"
                 data-wow-delay="0.5s"
               />
             </div>
