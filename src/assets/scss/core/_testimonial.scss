@@ -15,12 +15,16 @@ Testimonial CSS
 
   #fixedWrapper {
     overflow: hidden;
-    -webkit-perspective: 1000px;
-    perspective: 1000px;
+    // -webkit-perspective: 1000px;
+    // perspective: 1000px;
   }
 
   #scroll-container {
     width: 1900%;
+    .scroll-wrapper {
+      display: flex;
+      width: 100%;
+    }
 
     @include sm {
       width: 1030%;
