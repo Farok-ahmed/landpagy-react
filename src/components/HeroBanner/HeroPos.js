@@ -4,7 +4,7 @@ import { Parallax, useParallax } from "react-scroll-parallax";
 export default function HeroPos() {
   const shape4Parallax = useParallax({
     translateX: [5, -5, "easeInQuad"],
-    translateY: [10, -70, "easeOutQuad"],
+    translateY: [80, -50, "easeOutQuad"],
     rotateY: [0, 0],
   });
 

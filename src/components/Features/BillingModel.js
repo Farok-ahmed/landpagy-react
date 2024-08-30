@@ -29,7 +29,7 @@ export default function BillingModel() {
                   Collect and store payment details including cards, ACH, and
                   other popular payment methods. Easily send invoices to
                   recurring customers, and offer discounts and
-                  <span>free trials</span> to drive adoption.
+                  <span> free trials</span> to drive adoption.
                 </p>
               </div>
             </div>
@@ -47,7 +47,7 @@ export default function BillingModel() {
                 <p className="feature-item-text">
                   Billing logic for everything from per-seat pricing to metered
                   billing is available out of the box. Support for
-                  <span>backdating, quotes,</span> and <span>tax rates</span>{" "}
+                  <span> backdating, quotes,</span> and <span>tax rates</span>{" "}
                   are built right in.
                 </p>
               </div>
@@ -67,7 +67,7 @@ export default function BillingModel() {
                   Give sales teams the ability to negotiate rates and automate
                   the collection process. Sync billing and payments data with
                   your
-                  <span>ERP and accounting systems.</span>
+                  <span> ERP and accounting systems.</span>
                 </p>
               </div>
             </div>

@@ -55,6 +55,7 @@ export default function CloudCtaTwo() {
             <h2 className="cta-title cloud-heading-2 mb-85">
               A Family of Privacy Focused Services. Start for
               <span>
+                {" "}
                 Free
                 <svg
                   width="126"
@@ -69,7 +70,7 @@ export default function CloudCtaTwo() {
                     stroke="#EFBA34"
                   />
                 </svg>
-              </span>
+              </span>{" "}
               with 10GB.
             </h2>
             <a href="/" className="btn btn-red">
