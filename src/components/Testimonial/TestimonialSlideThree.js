@@ -1,6 +1,13 @@
 import React from "react";
 import Slider from "react-slick";
 
+const SlickBtnPrev = ({ currentSlide, slideCount, children, ...props }) => (
+  <button {...props}>{children}</button>
+);
+const SlickBtnNext = ({ currentSlide, slideCount, children, ...props }) => (
+  <button {...props}>{children}</button>
+);
+
 export default function TestimonialSlideThree() {
   const slickOptions = {
     dots: false,
@@ -21,14 +28,14 @@ export default function TestimonialSlideThree() {
       },
     ],
     prevArrow: (
-      <button type="button">
+      <SlickBtnPrev>
         <i className="arrow_left slick-arrow"></i>
-      </button>
+      </SlickBtnPrev>
     ),
     nextArrow: (
-      <button type="button">
+      <SlickBtnNext>
         <i className="arrow_right slick-arrow"></i>
-      </button>
+      </SlickBtnNext>
     ),
   };
   return (

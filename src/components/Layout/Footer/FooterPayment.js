@@ -1,6 +1,20 @@
-import React from "react";
+import React, { useState } from "react";
 
 export default function FooterPayment() {
+  const [selectedOption, setSelectedOption] = useState("english");
+  const [isOpen, setIsOpen] = useState(false);
+
+  const options = [
+    { value: "english", label: "English" },
+    { value: "spanish", label: "Spanish" },
+    { value: "french", label: "French" },
+    { value: "german", label: "German" },
+  ];
+
+  const handleSelect = (value) => {
+    setSelectedOption(value);
+    setIsOpen(false);
+  };
   return (
     <footer className="footer-payment bg-burst">
       <div className="footer-top">
@@ -13,32 +27,37 @@ export default function FooterPayment() {
                   Start working with Landpagy that can provide everything you
                   need to generate awareness, drive traffic, connect.
                 </p>
-                <select className="nice-select-common">
-                  <option
-                    data-font-icon="<i className='icon_globe-2 '></i>"
-                    value="english"
+
+                <div className="custom-select-wrapper">
+                  <button
+                    type="button"
+                    className="custom-select-button"
+                    onClick={() => setIsOpen(!isOpen)}
                   >
-                    English
-                  </option>
-                  <option
-                    data-font-icon="<i className='icon_globe-2 '></i>"
-                    value="english"
-                  >
-                    English
-                  </option>
-                  <option
-                    data-font-icon="<i className='icon_globe-2 '></i>"
-                    value="english"
-                  >
-                    English
-                  </option>
-                  <option
-                    data-font-icon="<i className='icon_globe-2 '></i>"
-                    value="english"
-                  >
-                    English
-                  </option>
-                </select>
+                    <div>
+                      <i className="icon_globe-2"></i>
+                      {
+                        options.find(
+                          (option) => option.value === selectedOption
+                        )?.label
+                      }
+                    </div>
+                    <i className="fas fa-chevron-down"></i>
+                  </button>
+                  {isOpen && (
+                    <div className="custom-select-dropdown">
+                      {options.map((option) => (
+                        <button
+                          key={option.value}
+                          className="custom-select-option"
+                          onClick={() => handleSelect(option.value)}
+                        >
+                          {option.label}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
               </div>
             </div>
             <div className="col-lg-8">
@@ -126,7 +145,7 @@ export default function FooterPayment() {
             <div className="col-lg-3">
               <ul>
                 <li>
-                  <span className="copyright px-0">
+                  <span className="px-0 copyright">
                     Copyright 2021, All Rights Reserved
                   </span>
                 </li>
@@ -147,8 +166,8 @@ export default function FooterPayment() {
                 </ul>
               </div>
             </div>
-            <div className="col-lg-3 text-center text-lg-end mt-2 mt-lg-0">
-              <ul className="social-link-bg-2 justify-content-lg-end justify-content-center flex-row">
+            <div className="mt-2 text-center col-lg-3 text-lg-end mt-lg-0">
+              <ul className="flex-row social-link-bg-2 justify-content-lg-end justify-content-center">
                 <li>
                   <a href="/">
                     <i className="fab fa-facebook-f"></i>

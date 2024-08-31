@@ -2,6 +2,17 @@ import React from "react";
 import { Parallax } from "react-scroll-parallax";
 import Slider from "react-slick";
 
+const SlickBtnPrev = ({ currentSlide, slideCount, children, ...props }) => (
+  <button className="slick-prev" {...props}>
+    {children}
+  </button>
+);
+const SlickBtnNext = ({ currentSlide, slideCount, children, ...props }) => (
+  <button className="slick-next" {...props}>
+    {children}
+  </button>
+);
+
 export default function TestimonialSlideFour() {
   const slickOptions = {
     dots: false,
@@ -14,14 +25,14 @@ export default function TestimonialSlideFour() {
     fade: true,
     slidesToScroll: 1,
     prevArrow: (
-      <button type="button" className="slick-prev">
+      <SlickBtnPrev>
         <i className="arrow_left"></i>
-      </button>
+      </SlickBtnPrev>
     ),
     nextArrow: (
-      <button type="button" className="slick-next">
+      <SlickBtnNext>
         <i className="arrow_right"></i>
-      </button>
+      </SlickBtnNext>
     ),
   };
   return (

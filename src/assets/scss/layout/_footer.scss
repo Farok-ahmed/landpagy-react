@@ -73,6 +73,74 @@
     }
   }
   .footer-content {
+    .custom-select-wrapper {
+      position: relative;
+      width: 220px;
+    }
+
+    .custom-select-button {
+      margin-top: 33px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border: none;
+      width: 220px;
+      margin-bottom: 0;
+      border-radius: 4px;
+      padding: 10px 15px;
+      display: flex;
+      align-items: center;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .custom-select-button i {
+      margin-right: 7px;
+      color: #c6c6c6;
+      font-size: 12px;
+      margin-left: auto;
+    }
+    .custom-select-button .icon_globe-2 {
+      font-size: 16px;
+    }
+
+    .custom-select-button .arrow {
+      margin-left: auto;
+    }
+
+    .custom-select-dropdown {
+      position: absolute;
+      width: 100%;
+      background: white;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      margin-top: 5px;
+      box-shadow: 0 0 0 1px rgba(68, 68, 68, 0.11);
+      z-index: 1000;
+    }
+
+    .custom-select-option {
+      width: 100%;
+      padding: 5px 10px;
+      font-size: 16px;
+      background: white;
+      border: none;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .custom-select-option:hover {
+      background-color: #f6f6f6;
+      font-weight: 600;
+    }
+
+    .custom-select-option .icon_globe-2 {
+      margin-right: 8px;
+    }
+
     .nice-select {
       margin-top: 33px;
       background-color: rgba(255, 255, 255, 0.1);

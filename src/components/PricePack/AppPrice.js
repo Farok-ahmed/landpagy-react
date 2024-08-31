@@ -19,7 +19,7 @@ export default function AppPrice() {
         <div className="row">
           <div className="col-lg-12">
             <h2
-              className="pricing-title cloud-heading-2 text-center wow fadeInUp mb-20"
+              className="mb-20 text-center pricing-title cloud-heading-2 wow fadeInUp"
               data-wow-delay="0.2s"
             >
               <span>
@@ -32,7 +32,7 @@ export default function AppPrice() {
               </span>
               {""} Price
             </h2>
-            <p className="title-text text-center mb-40">
+            <p className="mb-40 text-center title-text">
               <span className="offer">Save over 30%</span> when you select
               annual billing
             </p>
@@ -102,8 +102,8 @@ export default function AppPrice() {
                             xmlns="http://www.w3.org/2000/svg"
                           >
                             <path
-                              fill-rule="evenodd"
-                              clip-rule="evenodd"
+                              fillRule="evenodd"
+                              clipRule="evenodd"
                               d="M40.9227 3.61575C30.3041 -0.930024 14.6626 -0.415833 0.823485 4.01138L1.12818 4.96383C10.3105 2.02637 20.2436 0.849144 28.9038 1.72135C20.0616 1.36716 10.0547 3.17743 0.909575 6.68782L1.24441 7.62199C14.788 2.42321 30.13 1.04242 40.5827 4.8419L40.945 3.89921C40.9036 3.88417 40.8621 3.86921 40.8206 3.85433L40.9227 3.61575Z"
                               fill="#EC595A"
                             />
@@ -146,8 +146,8 @@ export default function AppPrice() {
                             xmlns="http://www.w3.org/2000/svg"
                           >
                             <path
-                              fill-rule="evenodd"
-                              clip-rule="evenodd"
+                              fillRule="evenodd"
+                              clipRule="evenodd"
                               d="M54.0883 2.84397C39.729 -1.31432 18.6682 -0.279641 0.077605 4.60845L0.331895 5.57558C12.7338 2.31469 26.2051 0.790994 37.9942 1.37595C26.0553 1.30988 12.5561 3.45262 0.243512 7.27823L0.540228 8.2332C18.7959 2.56102 39.5958 0.640829 53.8882 4.1042L54.1238 3.13233C54.0867 3.12336 54.0497 3.11442 54.0126 3.10552L54.0883 2.84397Z"
                               fill="#EC595A"
                             />
@@ -167,7 +167,7 @@ export default function AppPrice() {
                       </a>
                     </div>
                   </div>
-                  <div className="col-lg-4 col-md-6 mx-auto">
+                  <div className="mx-auto col-lg-4 col-md-6">
                     <div
                       className="app-pricing-item wow fadeInUp"
                       data-wow-delay="0.5s"
@@ -185,8 +185,8 @@ export default function AppPrice() {
                             xmlns="http://www.w3.org/2000/svg"
                           >
                             <path
-                              fill-rule="evenodd"
-                              clip-rule="evenodd"
+                              fillRule="evenodd"
+                              clipRule="evenodd"
                               d="M54.0883 2.84397C39.729 -1.31432 18.6682 -0.279641 0.077605 4.60845L0.331895 5.57558C12.7338 2.31469 26.2051 0.790994 37.9942 1.37595C26.0553 1.30988 12.5561 3.45262 0.243512 7.27823L0.540228 8.2332C18.7959 2.56102 39.5958 0.640829 53.8882 4.1042L54.1238 3.13233C54.0867 3.12336 54.0497 3.11442 54.0126 3.10552L54.0883 2.84397Z"
                               fill="#EC595A"
                             />
@@ -230,8 +230,8 @@ export default function AppPrice() {
                             xmlns="http://www.w3.org/2000/svg"
                           >
                             <path
-                              fill-rule="evenodd"
-                              clip-rule="evenodd"
+                              fillRule="evenodd"
+                              clipRule="evenodd"
                               d="M54.0883 2.84397C39.729 -1.31432 18.6682 -0.279641 0.077605 4.60845L0.331895 5.57558C12.7338 2.31469 26.2051 0.790994 37.9942 1.37595C26.0553 1.30988 12.5561 3.45262 0.243512 7.27823L0.540228 8.2332C18.7959 2.56102 39.5958 0.640829 53.8882 4.1042L54.1238 3.13233C54.0867 3.12336 54.0497 3.11442 54.0126 3.10552L54.0883 2.84397Z"
                               fill="#EC595A"
                             />
@@ -271,8 +271,8 @@ export default function AppPrice() {
                             xmlns="http://www.w3.org/2000/svg"
                           >
                             <path
-                              fill-rule="evenodd"
-                              clip-rule="evenodd"
+                              fillRule="evenodd"
+                              clipRule="evenodd"
                               d="M54.0883 2.84397C39.729 -1.31432 18.6682 -0.279641 0.077605 4.60845L0.331895 5.57558C12.7338 2.31469 26.2051 0.790994 37.9942 1.37595C26.0553 1.30988 12.5561 3.45262 0.243512 7.27823L0.540228 8.2332C18.7959 2.56102 39.5958 0.640829 53.8882 4.1042L54.1238 3.13233C54.0867 3.12336 54.0497 3.11442 54.0126 3.10552L54.0883 2.84397Z"
                               fill="#EC595A"
                             />
@@ -292,7 +292,7 @@ export default function AppPrice() {
                       </a>
                     </div>
                   </div>
-                  <div className="col-lg-4 col-md-6 mx-auto">
+                  <div className="mx-auto col-lg-4 col-md-6">
                     <div className="app-pricing-item">
                       <h4 className="item-title">Meal Plan Pro</h4>
                       <p className="item-label">Free for 7 days then</p>
@@ -307,8 +307,8 @@ export default function AppPrice() {
                             xmlns="http://www.w3.org/2000/svg"
                           >
                             <path
-                              fill-rule="evenodd"
-                              clip-rule="evenodd"
+                              fillRule="evenodd"
+                              clipRule="evenodd"
                               d="M54.0883 2.84397C39.729 -1.31432 18.6682 -0.279641 0.077605 4.60845L0.331895 5.57558C12.7338 2.31469 26.2051 0.790994 37.9942 1.37595C26.0553 1.30988 12.5561 3.45262 0.243512 7.27823L0.540228 8.2332C18.7959 2.56102 39.5958 0.640829 53.8882 4.1042L54.1238 3.13233C54.0867 3.12336 54.0497 3.11442 54.0126 3.10552L54.0883 2.84397Z"
                               fill="#EC595A"
                             />
@@ -337,10 +337,10 @@ export default function AppPrice() {
         <div className="row">
           <div className="col-lg-6 offset-lg-3">
             <div
-              className="app-pricing-question text-center pt-60 wow fadeInUp"
+              className="text-center app-pricing-question pt-60 wow fadeInUp"
               data-wow-delay="0.3s"
             >
-              <h5 className="question-title mb-10">Have any questions?</h5>
+              <h5 className="mb-10 question-title">Have any questions?</h5>
               <p className="question-text">
                 If you have any question about the pricing, feel free to
                 <a href="/">get in touch</a> with us, we will be happy to assist

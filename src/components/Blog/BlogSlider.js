@@ -1,5 +1,11 @@
 import React from "react";
 import Slider from "react-slick";
+const SlickBtnPrev = ({ currentSlide, slideCount, children, ...props }) => (
+  <button {...props}>{children}</button>
+);
+const SlickBtnNext = ({ currentSlide, slideCount, children, ...props }) => (
+  <button {...props}>{children}</button>
+);
 
 export default function BlogSlider() {
   const slickOptions = {
@@ -11,14 +17,14 @@ export default function BlogSlider() {
     infinite: true,
     slidesToScroll: 3,
     prevArrow: (
-      <button type="button" className="slick-prev">
+      <SlickBtnPrev>
         <i className="arrow_left"></i>
-      </button>
+      </SlickBtnPrev>
     ),
     nextArrow: (
-      <button type="button" className="slick-next">
+      <SlickBtnNext>
         <i className="arrow_right"></i>
-      </button>
+      </SlickBtnNext>
     ),
     responsive: [
       {
@@ -42,7 +48,7 @@ export default function BlogSlider() {
       <div className="container">
         <div className="row">
           <div className="col-lg-7">
-            <h2 className="section-title cloud-heading-2 mb-20">
+            <h2 className="mb-20 section-title cloud-heading-2">
               Read up on the {""}
               <span>
                 Latest.
