@@ -43,7 +43,7 @@ export default function HeaderPos() {
             className="collapse navbar-collapse justify-content-end"
             id="navbarText"
           >
-            <ul className="navbar-nav menu mx-auto">
+            <ul className="mx-auto navbar-nav menu">
               <li className="nav-item dropdown submenu mega-home active">
                 <Link to="/" className="nav-link dropdown-toggle active">
                   Home
@@ -122,10 +122,12 @@ export default function HeaderPos() {
                   aria-hidden="false"
                   data-bs-toggle="dropdown"
                 ></i>
-                <ul className="dropdown-menu container">
+                <ul className="container dropdown-menu">
                   {elementsLinks.container.map((item, index) => (
                     <li key={index} className="nav-item">
-                      <a className="nav-link">{item.name}</a>
+                      <a href="/" className="nav-link">
+                        {item.name}
+                      </a>
                       <i
                         className="arrow_carrot-right mobile_dropdown_icon"
                         aria-hidden="false"

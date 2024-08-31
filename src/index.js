@@ -15,6 +15,7 @@ import "slick-carousel/slick/slick-theme.css";
 
 // Bootstrap Bundle JS
 import "bootstrap/dist/js/bootstrap.bundle.min";
+// All CSS
 import "./assets/css/scale.css";
 import "./assets/css/fontawesome.min.css";
 import "./assets/css/elegant-icons.min.css";

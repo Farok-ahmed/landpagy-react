@@ -1,6 +1,6 @@
 .comming-soon-wrapper {
   background-color: $purple;
-  background-image: url("../../images/comming_soon/bg.svg");
+  background-image: url("../../../../public/images/comming_soon/bg.svg");
   background-repeat: no-repeat;
   background-position: right;
   background-size: contain;
@@ -132,7 +132,7 @@
   background-image: none;
 
   @include lg {
-    background-image: url("../../images/comming_soon/bg2.svg");
+    background-image: url("../../../../public/images/comming_soon/bg2.svg");
   }
 
   .shape {

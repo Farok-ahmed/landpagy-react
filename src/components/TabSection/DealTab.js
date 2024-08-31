@@ -1,33 +1,36 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useCallback, useState, useMemo } from "react";
 export default function DealTab() {
   const [activeTab, setActiveTab] = useState("#payment-track-one");
   const [timer, setTimer] = useState(null);
 
-  const tabs = [
-    {
-      id: "#payment-track-one",
-      imgSrc: [
-        "/images/home_3/fast-deal-4.png",
-        "/images/home_3/fast-deal-5.png",
-      ],
-    },
-    {
-      id: "#payment-track-two",
-      imgSrc: [
-        "/images/home_3/fast-deal-6.png",
-        "/images/home_3/fast-deal-7.png",
-      ],
-    },
-    {
-      id: "#payment-track-three",
-      imgSrc: [
-        "/images/home_3/fast-deal-4.png",
-        "/images/home_3/fast-deal-5.png",
-      ],
-    },
-  ];
+  const tabs = useMemo(
+    () => [
+      {
+        id: "#payment-track-one",
+        imgSrc: [
+          "/images/home_3/fast-deal-4.png",
+          "/images/home_3/fast-deal-5.png",
+        ],
+      },
+      {
+        id: "#payment-track-two",
+        imgSrc: [
+          "/images/home_3/fast-deal-6.png",
+          "/images/home_3/fast-deal-7.png",
+        ],
+      },
+      {
+        id: "#payment-track-three",
+        imgSrc: [
+          "/images/home_3/fast-deal-4.png",
+          "/images/home_3/fast-deal-5.png",
+        ],
+      },
+    ],
+    []
+  );
 
-  const startAutoTabSwitch = () => {
+  const startAutoTabSwitch = useCallback(() => {
     const nextTab = () => {
       setTimer(
         setTimeout(() => {
@@ -41,12 +44,12 @@ export default function DealTab() {
       );
     };
     nextTab();
-  };
+  }, [tabs]);
 
   useEffect(() => {
     startAutoTabSwitch();
     return () => clearTimeout(timer);
-  }, []);
+  }, [startAutoTabSwitch, timer]);
 
   const handleTabClick = (tabId) => {
     clearTimeout(timer);

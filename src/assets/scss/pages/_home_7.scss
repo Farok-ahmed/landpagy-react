@@ -89,7 +89,7 @@
   z-index: 9999999;
 }
 .banner-area-7 {
-  background-image: url("../../images/home_7/shapes/banner-shape1.png");
+  background-image: url("../../../../public/images/home_7/shapes/banner-shape1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -583,7 +583,7 @@
       &:before {
         content: "";
         position: absolute;
-        background: url("../../images/home_7/shapes/mask-shape.png");
+        background: url("../../../../public/images/home_7/shapes/mask-shape.png");
         background-position: center center;
         background-size: cover;
         background-repeat: no-repeat;
@@ -624,18 +624,18 @@
     .col-6 {
       &:nth-child(1) {
         .image {
-          background-image: url("../../images/about_2/statistic1.png");
+          background-image: url("../../../../public/images/about_2/statistic1.png");
         }
       }
       &:nth-child(2) {
         .image {
-          background-image: url("../../images/home_7/poly2.jpg");
+          background-image: url("../../../../public/images/home_7/poly2.jpg");
           margin-left: auto;
         }
       }
       &:nth-child(3) {
         .image {
-          background-image: url("../../images/home_7/poly3.jpg");
+          background-image: url("../../../../public/images/home_7/poly3.jpg");
           margin: -14px auto 0;
         }
       }
@@ -713,7 +713,7 @@
 }
 
 .soft-testimonial-area {
-  background-image: url("../../images/home_7/map.png");
+  background-image: url("../../../../public/images/home_7/map.png");
   background-size: cover;
   background-position: center;
   overflow: hidden;
