@@ -1,6 +1,27 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function MainFeatureThree() {
+  const shape1Parallax = useParallax({
+    translateX: [-50, 50, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
+    rotateY: [0, 0],
+  });
+  const shape2Parallax = useParallax({
+    translateX: [-80, 100, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
+    rotateY: [0, 0],
+  });
+  const shape3Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [-50, 100, "easeOutQuad"],
+    rotateY: [0, 0],
+  });
+  const shape4Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [-180, 100, "easeOutQuad"],
+    rotateY: [0, 0],
+  });
   return (
     <section className="features-area-eight section-padding">
       <div className="container">
@@ -10,10 +31,7 @@ export default function MainFeatureThree() {
               <img src="/images/features/feature-7.png" alt="Features " />
               <img
                 className="features-object10 object-element"
-                data-paroller-factor="0.07"
-                data-paroller-type="foreground"
-                data-paroller-direction="horizontal"
-                data-paroller-transition="transform .2s linear"
+                ref={shape1Parallax.ref}
                 src="/images/features/features-object-10.svg"
                 alt="Features "
               />
@@ -24,26 +42,19 @@ export default function MainFeatureThree() {
               />
               <img
                 className="features-object12 object-element"
-                data-paroller-factor="0.05"
-                data-paroller-type="foreground"
-                data-paroller-direction="horizontal"
-                data-paroller-transition="transform .2s linear"
+                ref={shape2Parallax.ref}
                 src="/images/features/features-object-3.svg"
                 alt="Features "
               />
               <img
                 className="features-object13 object-element"
-                data-paroller-factor="0.05"
-                data-paroller-type="foreground"
-                data-paroller-transition="transform .2s linear"
+                ref={shape3Parallax.ref}
                 src="/images/features/features-object-11.svg"
                 alt="Features "
               />
               <img
                 className="features-object14 object-element"
-                data-paroller-factor="-0.05"
-                data-paroller-type="foreground"
-                data-paroller-transition="transform .2s linear"
+                ref={shape4Parallax.ref}
                 src="/images/features/features-object-12.svg"
                 alt="Features "
               />

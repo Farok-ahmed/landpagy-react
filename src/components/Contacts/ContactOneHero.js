@@ -1,6 +1,12 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function ContactOneHero() {
+  const shape4Parallax = useParallax({
+    translateX: [600, -300, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
+    rotateY: [0, 0],
+  });
   return (
     <section className="banner-area contact-banner-area">
       <div className="container">
@@ -14,19 +20,16 @@ export default function ContactOneHero() {
           </div>
         </div>
       </div>
-      {/* <!-- <img className="banner-shape-2" src="/images/shape/bg-shape-2.png" alt="Pricing Banner Shape"> --> */}
       <img className="shape13" src="/images/shape/shape13.svg" alt="Shape" />
       <img className="shape14" src="/images/shape/shape14.svg" alt="Shape" />
       <img className="shape15" src="/images/shape/shape15.svg" alt="Shape" />
       <img
         className="shape16 object-element"
-        data-paroller-factor="0.05"
-        data-paroller-type="foreground"
-        data-paroller-direction="horizontal"
-        data-paroller-transition="transform .2s linear"
+        ref={shape4Parallax.ref}
         src="/images/shape/pricing-shape7.svg"
         alt="Shape"
       />
+
       <img
         className="pricing-shape-11"
         src="/images/features/features-object-6.svg"

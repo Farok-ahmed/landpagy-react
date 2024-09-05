@@ -1,8 +1,26 @@
 import React from "react";
-import { Link } from "react-router-dom";
-import { demoLinks, elementsLinks, pagesLinks } from "../../../utils/data";
+import { Link, useLocation } from "react-router-dom";
+import {
+  blogLinks,
+  demoLinks,
+  elementsLinks,
+  pagesLinks,
+} from "../../../utils/data";
 
 export default function HeaderOne({ pricingTwoMenu }) {
+  const location = useLocation();
+
+  // Function to check if the current path matches a given path
+  const isActive = (path) => {
+    if (path === "/") {
+      return location.pathname === path; // Exact match for "/"
+    }
+
+    return location.pathname.startsWith(path); // Allow starts-with for other paths
+  };
+
+  // Check if any submenu item is active
+  const isSubmenuActive = demoLinks.some((item) => isActive(item.to));
   return (
     <header className="header-area">
       <nav
@@ -39,9 +57,18 @@ export default function HeaderOne({ pricingTwoMenu }) {
             className="collapse navbar-collapse justify-content-end"
             id="navbarText"
           >
-            <ul className="navbar-nav menu mx-auto">
-              <li className="nav-item dropdown submenu mega-home active">
-                <Link to="/" className="nav-link dropdown-toggle active">
+            <ul className="mx-auto navbar-nav menu">
+              <li
+                className={`nav-item dropdown submenu mega-home ${
+                  isActive("/") || isSubmenuActive ? "active" : ""
+                }`}
+              >
+                <Link
+                  to="/"
+                  className={`nav-link dropdown-toggle ${
+                    isActive("/") || isSubmenuActive ? "active" : ""
+                  }`}
+                >
                   Home
                 </Link>
                 <i
@@ -52,7 +79,9 @@ export default function HeaderOne({ pricingTwoMenu }) {
                 <ul className="dropdown-menu">
                   {demoLinks.map((item, index) => (
                     <li
-                      className={`nav-item ${index === 0 ? "active" : ""}`}
+                      className={`nav-item ${
+                        isActive(item.to) ? "active" : ""
+                      }`}
                       key={index}
                     >
                       <Link to={item.to} className="nav-link">
@@ -77,12 +106,12 @@ export default function HeaderOne({ pricingTwoMenu }) {
                     <li
                       key={index}
                       className={`nav-item ${
-                        item.submenu ? "dropdown submenu" : ""
-                      }`}
+                        isActive(item.link) ? "active" : ""
+                      } ${item.submenu ? "dropdown submenu" : ""}`}
                     >
                       {item.submenu ? (
                         <>
-                          <Link to="/" className="nav-link">
+                          <Link to={item.link} className="nav-link">
                             {item.name}
                           </Link>
                           <i
@@ -92,7 +121,12 @@ export default function HeaderOne({ pricingTwoMenu }) {
                           ></i>
                           <ul className="dropdown-menu">
                             {item.submenu.map((subItem, subIndex) => (
-                              <li key={subIndex} className="nav-item">
+                              <li
+                                key={subIndex}
+                                className={`nav-item ${
+                                  isActive(subItem.link) ? "active" : ""
+                                }`}
+                              >
                                 <Link to={subItem.link} className="nav-link">
                                   {subItem.name}
                                 </Link>
@@ -118,7 +152,7 @@ export default function HeaderOne({ pricingTwoMenu }) {
                   aria-hidden="false"
                   data-bs-toggle="dropdown"
                 ></i>
-                <ul className="dropdown-menu container">
+                <ul className="container dropdown-menu">
                   {elementsLinks.container.map((item, index) => (
                     <li key={index} className="nav-item">
                       <Link to="/" className="nav-link">
@@ -169,8 +203,8 @@ export default function HeaderOne({ pricingTwoMenu }) {
                   </li>
                 </ul>
               </li>
-              <li className="nav-item dropdown submenu active">
-                <Link to="/" className="nav-link dropdown-toggle">
+              <li className={`nav-item dropdown submenu `}>
+                <Link to="/" className={`nav-link dropdown-toggle`}>
                   Blog
                 </Link>
                 <i
@@ -179,21 +213,18 @@ export default function HeaderOne({ pricingTwoMenu }) {
                   data-bs-toggle="dropdown"
                 ></i>
                 <ul className="dropdown-menu">
-                  <li className="nav-item">
-                    <Link to="/blog" className="nav-link">
-                      Blog
-                    </Link>
-                  </li>
-                  <li className="nav-item">
-                    <Link to="/blog-details" className="nav-link">
-                      Blog Single
-                    </Link>
-                  </li>
-                  <li className="nav-item">
-                    <Link to="/blog-grid" className="nav-link">
-                      Extended Grid
-                    </Link>
-                  </li>
+                  {blogLinks.blogs.map((item, index) => (
+                    <li
+                      key={index}
+                      className={`nav-item ${
+                        isActive(item.link) ? "active" : ""
+                      } ${item.submenu ? "dropdown submenu" : ""}`}
+                    >
+                      <Link to={item.link} className="nav-link">
+                        {item.name}
+                      </Link>
+                    </li>
+                  ))}
                 </ul>
               </li>
             </ul>

@@ -147,4 +147,74 @@ const pagesLinks = {
   ],
 };
 
-export { demoLinks, elementsLinks, pagesLinks };
+const blogLinks = {
+  blogs: [
+    { name: "Blog", link: "/blog" },
+    { name: "Blog Single", link: "/blog-details" },
+    { name: "Extended Grid", link: "/blog-grid" },
+  ],
+};
+
+const menuConfig = {
+  items: [
+    {
+      name: "Home",
+      to: "/",
+      isActive: true,
+      submenu: demoLinks, // demoLinks will be an array of objects with {to, imgSrc, alt, text}
+    },
+    {
+      name: "Pages",
+      to: "/pages",
+      isActive: false,
+      submenu: [
+        {
+          name: "About Us",
+          link: "/about",
+          submenu: null,
+        },
+        {
+          name: "Services",
+          link: "/services",
+          submenu: [
+            { name: "Service 1", link: "/services/service1" },
+            { name: "Service 2", link: "/services/service2" },
+          ],
+        },
+        {
+          name: "Contact",
+          link: "/contact",
+          submenu: null,
+        },
+      ],
+    },
+    {
+      name: "Elements",
+      to: "/elements",
+      isActive: false,
+      submenu: elementsLinks.container, // elementsLinks can be an array of objects with {name, submenu: []}
+    },
+    {
+      name: "Jobs",
+      to: "/jobs",
+      isActive: false,
+      submenu: [
+        { name: "Career", link: "/career" },
+        { name: "Jobs", link: "/jobs" },
+        { name: "Job Application", link: "/job-details" },
+      ],
+    },
+    {
+      name: "Blog",
+      to: "/blog",
+      isActive: false,
+      submenu: [
+        { name: "Blog", link: "/blog" },
+        { name: "Blog Single", link: "/blog-details" },
+        { name: "Extended Grid", link: "/blog-grid" },
+      ],
+    },
+  ],
+};
+
+export { demoLinks, elementsLinks, pagesLinks, blogLinks, menuConfig };

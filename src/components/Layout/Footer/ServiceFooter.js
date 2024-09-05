@@ -6,6 +6,7 @@ export default function ServiceFooter() {
     translateX: [0, 100, "easeInQuad"],
     translateY: [0, -40, "easeInQuad"],
     rotateY: [0, 0],
+    speed: [-10],
   });
   const womenParallax = useParallax({
     translateX: [0, 300, "easeInQuad"],

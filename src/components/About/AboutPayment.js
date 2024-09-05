@@ -35,7 +35,7 @@ export default function AboutPayment() {
                   translateX={["0px", "0px"]}
                   translateY={["0px", "0px"]}
                   rotateZ={[0, 90]}
-                  easing="easeInQuad"
+                  easing="easeInOutCubic"
                 >
                   <img src="/images/home_3/user-shape-1.svg" alt="shape" />
                 </Parallax>

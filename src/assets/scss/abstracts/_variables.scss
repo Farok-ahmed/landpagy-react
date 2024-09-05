@@ -20,9 +20,9 @@ $columns: 12 !default;
 $gutter-width: 30px;
 
 // Font Family
-$poppins: 'Poppins', sans-serif;
-$inter: 'Inter', sans-serif;
-$kalam: 'Kalam', cursive;
+$poppins: "Poppins", sans-serif;
+$inter: "Inter", sans-serif;
+$kalam: "Kalam", cursive;
 
 $font: $poppins;
 $global-font: $inter;
@@ -62,7 +62,7 @@ $black-550: #5d5d66 !default;
 $black-500: #2c2c2c !default;
 $black-350: #848d95 !default;
 $black-300: #bbc0c4 !default;
-$black-301: #9199A1 !default;
+$black-301: #9199a1 !default;
 $black-200: #a0a1a3 !default;
 $black-100: #c8ccd0 !default;
 
@@ -79,7 +79,7 @@ $yellow: yellow !default;
 $yellow-brand: var(--brand-5) !default;
 $yellow-150: #fffae1 !default;
 $yellow-200: #fff7dd !default;
-$purple : #515DC3 !default;
+$purple: #515dc3 !default;
 
 $gray: #a0a1a3 !default;
 $gray-100: #c6c6c6 !default;
@@ -110,7 +110,7 @@ $pin: #bd081c;
 $youtube: #ff0000;
 $insta: #bb00f2;
 $snapchat: #fdac33;
-$dianne: #1D3A46;
+$dianne: #1d3a46;
 
 // Browser Prefixes - Which CSS prefixes should be used?
 $webkit: true !default;
@@ -121,14 +121,14 @@ $o: false !default;
 $nameSpace: true;
 
 // Responsive Variables
-$desktop: '(min-width: 1367px)';
-$xl: '(min-width: 1200px)';
-$lg: '(min-width: 992px)';
-$md: '(min-width: 768px)';
-$sm: '(min-width: 576px)';
-$xsm: '(min-width: 425px)';
-$mobile: '(max-width: 576)';
-$xs: '(max-width: 767px)';
+$desktop: "(min-width: 1367px)";
+$xl: "(min-width: 1200px)";
+$lg: "(min-width: 992px)";
+$md: "(min-width: 768px)";
+$sm: "(min-width: 576px)";
+$xsm: "(min-width: 425px)";
+$mobile: "(max-width: 576)";
+$xs: "(max-width: 767px)";
 // $laptop: 'only screen and (min-width: 1200px) and (max-width: 1500px)';
 // $lg : 'only screen and (min-width: 992px) and (max-width: 1200px)';
 // $md:'only screen and (min-width: 768px) and (max-width: 991px)';

@@ -1,6 +1,12 @@
-import React from "react";
+import React, { useState } from "react";
 
 export default function PricingTwoHero() {
+  const [activeTab, setActiveTab] = useState("monthly");
+
+  const handleTabClick = (tab) => {
+    setActiveTab(tab);
+  };
+
   return (
     <section className="pricing-banner-2">
       <div className="container">
@@ -16,36 +22,45 @@ export default function PricingTwoHero() {
 
         <div className="row">
           <div className="col-lg-4">
-            <ul
-              className="nav nav-tabs pricing-switcher-2"
-              id="myTab"
-              role="tablist"
-            >
-              <span className="switcher-bg"></span>
+            <ul className="nav nav-tabs pricing-switcher-2" role="tablist">
+              {/* Add or remove "right" class based on active tab */}
+              <span
+                className={`switcher-bg ${
+                  activeTab === "annual" ? "right" : ""
+                }`}
+              ></span>
+
               <li className="nav-item" role="presentation">
                 <button
-                  className="nav-link month active"
+                  className={`nav-link month ${
+                    activeTab === "monthly" ? "active" : ""
+                  }`}
                   id="monthly-tab"
                   data-bs-toggle="tab"
                   data-bs-target="#monthly"
                   type="button"
                   role="tab"
                   aria-controls="monthly"
-                  aria-selected="true"
+                  aria-selected={activeTab === "monthly"}
+                  onClick={() => handleTabClick("monthly")}
                 >
                   Monthly
                 </button>
               </li>
+
               <li className="nav-item" role="presentation">
                 <button
-                  className="nav-link annual"
+                  className={`nav-link annual ${
+                    activeTab === "annual" ? "active" : ""
+                  }`}
                   id="annual-tab"
                   data-bs-toggle="tab"
                   data-bs-target="#annual"
                   type="button"
                   role="tab"
                   aria-controls="annual"
-                  aria-selected="false"
+                  aria-selected={activeTab === "annual"}
+                  onClick={() => handleTabClick("annual")}
                 >
                   Annual
                 </button>
