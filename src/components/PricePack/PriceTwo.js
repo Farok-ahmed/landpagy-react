@@ -20,12 +20,12 @@ export default function PriceTwo() {
             <li className="nav-item" role="presentation">
               <button
                 className="nav-link active"
-                id="home-tab"
+                id="homee-tab"
                 data-bs-toggle="tab"
-                data-bs-target="#home"
+                data-bs-target="#homee"
                 type="button"
                 role="tab"
-                aria-controls="home"
+                aria-controls="homee"
                 aria-selected="true"
               >
                 Monthly
@@ -34,12 +34,12 @@ export default function PriceTwo() {
             <li className="nav-item" role="presentation">
               <button
                 className="nav-link"
-                id="profile-tab"
+                id="profilee-tab"
                 data-bs-toggle="tab"
-                data-bs-target="#profile"
+                data-bs-target="#profilee"
                 type="button"
                 role="tab"
-                aria-controls="profile"
+                aria-controls="profilee"
                 aria-selected="false"
               >
                 Quaterly
@@ -51,9 +51,9 @@ export default function PriceTwo() {
         <div className="tab-content">
           <div
             className="tab-pane fade show active"
-            id="home"
+            id="homee"
             role="tabpanel"
-            aria-labelledby="home-tab"
+            aria-labelledby="homee-tab"
           >
             <div className="row align-items-end gy-4 gy-lg-0">
               <div className="col-lg-4 col-md-6 order-lg-1 pe-28">
@@ -171,9 +171,9 @@ export default function PriceTwo() {
           </div>
           <div
             className="tab-pane fade"
-            id="profile"
+            id="profilee"
             role="tabpanel"
-            aria-labelledby="profile-tab"
+            aria-labelledby="profilee-tab"
           >
             <div className="row align-items-end gy-4 gy-lg-0">
               <div className="col-lg-4 col-md-6 order-lg-1 pe-28">

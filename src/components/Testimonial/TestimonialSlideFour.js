@@ -45,7 +45,11 @@ export default function TestimonialSlideFour() {
             rotateZ={[0, 90]}
             easing="easeInQuad"
           >
-            <img src="/images/home_3/testimonial-shape.svg" alt="" />
+            <img
+              src="/images/home_3/testimonial-shape.svg"
+              className="layer"
+              alt=""
+            />
           </Parallax>
         </div>
         <div className="section-title-center wow fadeInUp">

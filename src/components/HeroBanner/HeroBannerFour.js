@@ -1,7 +1,31 @@
 import React from "react";
-import { Parallax } from "react-scroll-parallax";
+import { useParallax } from "react-scroll-parallax";
 
 export default function HeroBannerFour() {
+  const bird = useParallax({
+    translateX: [-150, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: [0, 0],
+    speed: [-10],
+  });
+  const cloud1 = useParallax({
+    translateX: [-50, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: [0, 0],
+    speed: [20],
+  });
+  const cloud2 = useParallax({
+    translateX: [-70, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: [0, 0],
+    speed: [20],
+  });
+  const cloud3 = useParallax({
+    translateX: [-50, 0, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: [0, 0],
+    speed: [20],
+  });
   return (
     <section className="banner-area-3" id="banner_animation">
       <div className="banner-shape">
@@ -14,12 +38,7 @@ export default function HeroBannerFour() {
           />
         </div>
         <div className="shape object-element">
-          <Parallax
-            translateX={["-90px", "90px"]}
-            translateY={["0px", "0px"]}
-            rotateY={[0, 0]}
-            easing="easeInQuad"
-          >
+          <div id="element1" ref={cloud1.ref}>
             <img
               data-depth="0.9"
               className="wow slideInRight layer"
@@ -27,15 +46,10 @@ export default function HeroBannerFour() {
               src="/images/home_3/cloud-1.png"
               alt=""
             />
-          </Parallax>
+          </div>
         </div>
         <div className="shape object-element">
-          <Parallax
-            translateX={["-20px", "20px"]}
-            translateY={["0px", "0px"]}
-            rotateY={[0, 0]}
-            easing="easeInQuad"
-          >
+          <div id="element2" ref={cloud2.ref}>
             <img
               data-depth="0.5"
               className="wow slideInRight layer"
@@ -43,15 +57,10 @@ export default function HeroBannerFour() {
               src="/images/home_3/cloud-2.png"
               alt=""
             />
-          </Parallax>
+          </div>
         </div>
         <div className="shape object-element">
-          <Parallax
-            translateX={["-70px", "70px"]}
-            translateY={["0px", "0px"]}
-            rotateY={[0, 0]}
-            easing="easeInQuad"
-          >
+          <div id="element3" ref={cloud3.ref}>
             <img
               data-depth="0.7"
               className="wow slideInRight layer"
@@ -59,17 +68,10 @@ export default function HeroBannerFour() {
               src="/images/home_3/cloud-3.png"
               alt=""
             />
-          </Parallax>
+          </div>
         </div>
-        <div className="shape">
-          <Parallax
-            translateX={["200px", "0px"]}
-            translateY={["-100px", "0px"]}
-            rotateY={[0, 0]}
-            easing="easeInQuad"
-          >
-            <img src="/images/home_3/bird.png" alt="" />
-          </Parallax>
+        <div className="shape" ref={bird.ref}>
+          <img src="/images/home_3/bird.png" className="layer" alt="" />
         </div>
         <div className="shape">
           <img src="/images/home_3/banner-bg-shape-1.png" alt="" />

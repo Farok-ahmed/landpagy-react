@@ -257,6 +257,7 @@
   margin-top: 1.5em;
   position: relative;
   width: 100%;
+  overflow: hidden;
   &::before {
     background: #c6c1bd;
     content: "";

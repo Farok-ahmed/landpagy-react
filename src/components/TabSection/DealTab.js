@@ -1,7 +1,14 @@
-import React, { useEffect, useCallback, useState, useMemo } from "react";
+import React, {
+  useEffect,
+  useCallback,
+  useState,
+  useMemo,
+  useRef,
+} from "react";
+
 export default function DealTab() {
   const [activeTab, setActiveTab] = useState("#payment-track-one");
-  const [timer, setTimer] = useState(null);
+  const timerRef = useRef(null); // Use a ref for the timer
 
   const tabs = useMemo(
     () => [
@@ -32,30 +39,31 @@ export default function DealTab() {
 
   const startAutoTabSwitch = useCallback(() => {
     const nextTab = () => {
-      setTimer(
-        setTimeout(() => {
-          setActiveTab((prevTab) => {
-            const currentIndex = tabs.findIndex((tab) => tab.id === prevTab);
-            const nextIndex = (currentIndex + 1) % tabs.length;
-            return tabs[nextIndex].id;
-          });
-          nextTab();
-        }, 5000)
-      );
+      timerRef.current = setTimeout(() => {
+        setActiveTab((prevTab) => {
+          const currentIndex = tabs.findIndex((tab) => tab.id === prevTab);
+          const nextIndex = (currentIndex + 1) % tabs.length;
+          return tabs[nextIndex].id;
+        });
+        nextTab(); // Recursively set the next tab after the timeout
+      }, 5000);
     };
     nextTab();
   }, [tabs]);
 
   useEffect(() => {
     startAutoTabSwitch();
-    return () => clearTimeout(timer);
-  }, [startAutoTabSwitch, timer]);
+    return () => {
+      clearTimeout(timerRef.current); // Cleanup the timeout when the component unmounts or dependencies change
+    };
+  }, [startAutoTabSwitch]); // Only depend on the function, not on state
 
   const handleTabClick = (tabId) => {
-    clearTimeout(timer);
+    clearTimeout(timerRef.current); // Clear the current timer when a tab is clicked
     setActiveTab(tabId);
-    startAutoTabSwitch();
+    startAutoTabSwitch(); // Restart the auto-switching after a manual click
   };
+
   return (
     <section className="deal-fast-area pt-140 pb-140">
       <div className="container">

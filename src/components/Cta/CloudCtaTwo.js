@@ -28,10 +28,14 @@ export default function CloudCtaTwo() {
             translateX={["-80px", "80px"]}
             translateY={["0px", "0px"]}
             rotateY={[0, 0]}
-            easing="easeInQuad"
-            speed={10}
+            easing="easeInCubic"
+            speed={-10}
           >
-            <img src="/images/home_9/shapes/shape12.svg" alt="" />
+            <img
+              src="/images/home_9/shapes/shape12.svg"
+              className="layer"
+              alt=""
+            />
           </Parallax>
         </div>
         <div className="shape">
@@ -39,10 +43,14 @@ export default function CloudCtaTwo() {
             translateX={["-80px", "80px"]}
             translateY={["0px", "0px"]}
             rotateY={[0, 0]}
-            easing="easeInQuad"
-            speed={10}
+            easing="easeInCubic"
+            speed={-10}
           >
-            <img src="/images/home_9/shapes/shape13.svg" alt="" />
+            <img
+              src="/images/home_9/shapes/shape13.svg"
+              className="layer"
+              alt=""
+            />
           </Parallax>
         </div>
         <div className="shape">

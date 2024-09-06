@@ -485,6 +485,11 @@
       }
     }
 
+    i {
+      @include lg {
+        display: none;
+      }
+    }
     &.active {
       > i {
         @include lg {

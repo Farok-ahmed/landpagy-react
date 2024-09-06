@@ -1,26 +1,14 @@
 import React from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link } from "react-router-dom";
 import {
-  blogLinks,
   demoLinks,
   elementsLinks,
   pagesLinks,
+  blogLinks,
+  jobLinks,
 } from "../../../utils/data";
 
 export default function HeaderOne({ pricingTwoMenu }) {
-  const location = useLocation();
-
-  // Function to check if the current path matches a given path
-  const isActive = (path) => {
-    if (path === "/") {
-      return location.pathname === path; // Exact match for "/"
-    }
-
-    return location.pathname.startsWith(path); // Allow starts-with for other paths
-  };
-
-  // Check if any submenu item is active
-  const isSubmenuActive = demoLinks.some((item) => isActive(item.to));
   return (
     <header className="header-area">
       <nav
@@ -58,17 +46,8 @@ export default function HeaderOne({ pricingTwoMenu }) {
             id="navbarText"
           >
             <ul className="mx-auto navbar-nav menu">
-              <li
-                className={`nav-item dropdown submenu mega-home ${
-                  isActive("/") || isSubmenuActive ? "active" : ""
-                }`}
-              >
-                <Link
-                  to="/"
-                  className={`nav-link dropdown-toggle ${
-                    isActive("/") || isSubmenuActive ? "active" : ""
-                  }`}
-                >
+              <li className="nav-item dropdown submenu mega-home ">
+                <Link to="/" className="nav-link dropdown-toggle ">
                   Home
                 </Link>
                 <i
@@ -78,12 +57,7 @@ export default function HeaderOne({ pricingTwoMenu }) {
                 ></i>
                 <ul className="dropdown-menu">
                   {demoLinks.map((item, index) => (
-                    <li
-                      className={`nav-item ${
-                        isActive(item.to) ? "active" : ""
-                      }`}
-                      key={index}
-                    >
+                    <li className={`nav-item`} key={index}>
                       <Link to={item.to} className="nav-link">
                         <img src={item.imgSrc} alt={item.alt} />
                         <span>{item.text}</span>
@@ -92,7 +66,7 @@ export default function HeaderOne({ pricingTwoMenu }) {
                   ))}
                 </ul>
               </li>
-              <li className="nav-item dropdown submenu active">
+              <li className="nav-item dropdown submenu ">
                 <Link to="/" className="nav-link dropdown-toggle">
                   Pages
                 </Link>
@@ -106,12 +80,12 @@ export default function HeaderOne({ pricingTwoMenu }) {
                     <li
                       key={index}
                       className={`nav-item ${
-                        isActive(item.link) ? "active" : ""
-                      } ${item.submenu ? "dropdown submenu" : ""}`}
+                        item.submenu ? "dropdown submenu" : ""
+                      }`}
                     >
                       {item.submenu ? (
                         <>
-                          <Link to={item.link} className="nav-link">
+                          <Link to="/" className="nav-link">
                             {item.name}
                           </Link>
                           <i
@@ -121,12 +95,7 @@ export default function HeaderOne({ pricingTwoMenu }) {
                           ></i>
                           <ul className="dropdown-menu">
                             {item.submenu.map((subItem, subIndex) => (
-                              <li
-                                key={subIndex}
-                                className={`nav-item ${
-                                  isActive(subItem.link) ? "active" : ""
-                                }`}
-                              >
+                              <li key={subIndex} className="nav-item">
                                 <Link to={subItem.link} className="nav-link">
                                   {subItem.name}
                                 </Link>
@@ -143,7 +112,7 @@ export default function HeaderOne({ pricingTwoMenu }) {
                   ))}
                 </ul>
               </li>
-              <li className="nav-item dropdown submenu mega-menu active">
+              <li className="nav-item dropdown submenu mega-menu ">
                 <Link to="/" className="nav-link dropdown-toggle">
                   Elements
                 </Link>
@@ -176,7 +145,7 @@ export default function HeaderOne({ pricingTwoMenu }) {
                   ))}
                 </ul>
               </li>
-              <li className="nav-item dropdown submenu active">
+              <li className="nav-item dropdown submenu ">
                 <Link to="/" className="nav-link dropdown-toggle">
                   Jobs
                 </Link>
@@ -186,25 +155,17 @@ export default function HeaderOne({ pricingTwoMenu }) {
                   data-bs-toggle="dropdown"
                 ></i>
                 <ul className="dropdown-menu">
-                  <li className="nav-item">
-                    <Link to="/career" className="nav-link">
-                      Career
-                    </Link>
-                  </li>
-                  <li className="nav-item">
-                    <Link to="/jobs" className="nav-link">
-                      Jobs
-                    </Link>
-                  </li>
-                  <li className="nav-item">
-                    <Link to="/job-details" className="nav-link">
-                      Job Application
-                    </Link>
-                  </li>
+                  {jobLinks.jobs.map((item, index) => (
+                    <li className="nav-item" key={index + 1}>
+                      <Link to={item.link} className="nav-link">
+                        {item.name}
+                      </Link>
+                    </li>
+                  ))}
                 </ul>
               </li>
-              <li className={`nav-item dropdown submenu `}>
-                <Link to="/" className={`nav-link dropdown-toggle`}>
+              <li className="nav-item dropdown submenu ">
+                <Link to="/" className="nav-link dropdown-toggle">
                   Blog
                 </Link>
                 <i
@@ -214,12 +175,7 @@ export default function HeaderOne({ pricingTwoMenu }) {
                 ></i>
                 <ul className="dropdown-menu">
                   {blogLinks.blogs.map((item, index) => (
-                    <li
-                      key={index}
-                      className={`nav-item ${
-                        isActive(item.link) ? "active" : ""
-                      } ${item.submenu ? "dropdown submenu" : ""}`}
-                    >
+                    <li className="nav-item" key={index + 1}>
                       <Link to={item.link} className="nav-link">
                         {item.name}
                       </Link>

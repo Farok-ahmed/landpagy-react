@@ -1,4 +1,5 @@
 import React from "react";
+import CountUp from "react-countup";
 
 export default function FeatureTwo() {
   return (
@@ -13,7 +14,10 @@ export default function FeatureTwo() {
                 <span>Trusted By </span>
                 <br />
                 <strong>
-                  <span className="counter">3000</span>+
+                  <span className="counter">
+                    <CountUp start={0} end={3000} delay={1} duration={2.5} />
+                  </span>
+                  +
                 </strong>
                 <br />
                 <p>Company</p>

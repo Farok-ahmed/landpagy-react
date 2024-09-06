@@ -32,7 +32,7 @@ export default function BlogCommentForm() {
             name="flexCheckDefault"
             value=""
           />
-          <label for="flexCheckDefault" className="form-check-label">
+          <label htmlFor="flexCheckDefault" className="form-check-label">
             Save my name, email, and website in this browser for the next time I
             comment.
           </label>

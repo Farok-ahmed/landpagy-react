@@ -37,7 +37,11 @@ export default function AboutPayment() {
                   rotateZ={[0, 90]}
                   easing="easeInOutCubic"
                 >
-                  <img src="/images/home_3/user-shape-1.svg" alt="shape" />
+                  <img
+                    src="/images/home_3/user-shape-1.svg"
+                    className="layer"
+                    alt="shape"
+                  />
                 </Parallax>
               </div>
             </div>

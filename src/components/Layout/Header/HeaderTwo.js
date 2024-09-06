@@ -60,7 +60,7 @@ export default function HeaderTwo() {
                   ))}
                 </ul>
               </li>
-              <li className="nav-item dropdown submenu active">
+              <li className="nav-item dropdown submenu ">
                 <Link to="/" className="nav-link dropdown-toggle">
                   Pages
                 </Link>
@@ -140,7 +140,7 @@ export default function HeaderTwo() {
                 </ul>
               </li>
 
-              <li className="nav-item dropdown submenu active">
+              <li className="nav-item dropdown submenu ">
                 <Link to="/career" className="nav-link dropdown-toggle">
                   Jobs
                 </Link>
@@ -167,7 +167,7 @@ export default function HeaderTwo() {
                   </li>
                 </ul>
               </li>
-              <li className="nav-item dropdown submenu active">
+              <li className="nav-item dropdown submenu ">
                 <Link to="/" className="nav-link dropdown-toggle">
                   Blog
                 </Link>

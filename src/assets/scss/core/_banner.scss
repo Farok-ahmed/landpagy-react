@@ -31,7 +31,7 @@ Banner CSS
 
   &.feature-banner {
     padding: 80px 0 70px;
-    
+
     @include sm {
       padding: 130px 0 120px;
     }
@@ -438,7 +438,7 @@ Banner CSS
 }
 
 .banner-area-3 {
-  background-color: #E6F5FA;
+  background-color: #e6f5fa;
   position: relative;
   z-index: 1;
   overflow: hidden;
@@ -920,4 +920,8 @@ Banner CSS
       left: 22%;
     }
   }
+}
+
+.layer {
+  transition: transform 0.2s linear;
 }

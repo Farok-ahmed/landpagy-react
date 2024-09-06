@@ -20,36 +20,39 @@ export default function PriceOneWithBg() {
             >
               <button
                 className="nav-link active"
-                id="nav-monthly-tab"
+                id="navv-monthly-tab"
                 data-bs-toggle="tab"
-                data-bs-target="#nav-monthly"
+                data-bs-target="#navv-monthly"
                 type="button"
                 role="tab"
-                aria-controls="nav-monthly"
+                aria-controls="navv-monthly"
                 aria-selected="true"
               >
                 Monthly
               </button>
               <button
                 className="nav-link"
-                id="nav-annually-tab"
+                id="navv-annually-tab"
                 data-bs-toggle="tab"
-                data-bs-target="#nav-annually"
+                data-bs-target="#navv-annually"
                 type="button"
                 role="tab"
-                aria-controls="nav-annually"
+                aria-controls="navv-annually"
                 aria-selected="false"
               >
                 Annually
               </button>
             </div>
           </nav>
-          <div className="tab-content features-tab-content" id="nav-tabContent">
+          <div
+            className="tab-content features-tab-content"
+            id="navv-tabContent"
+          >
             <div
               className="tab-pane fade show active"
-              id="nav-monthly"
+              id="navv-monthly"
               role="tabpanel"
-              aria-labelledby="nav-monthly-tab"
+              aria-labelledby="navv-monthly-tab"
             >
               <div className="row gy-xl-0 gy-4 pricing-item-two-cotnainer">
                 <div className="col-xl-4 col-md-6">
@@ -110,9 +113,9 @@ export default function PriceOneWithBg() {
             </div>
             <div
               className="tab-pane fade"
-              id="nav-annually"
+              id="navv-annually"
               role="tabpanel"
-              aria-labelledby="nav-annually-tab"
+              aria-labelledby="navv-annually-tab"
             >
               <div className="row gy-xl-0 gy-4 pricing-item-two-cotnainer">
                 <div className="col-xl-4 col-md-6">

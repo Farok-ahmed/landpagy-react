@@ -29,41 +29,44 @@ export default function PriceOne({ hasShapes }) {
           <nav>
             <div
               className="nav justify-content-center pricing-switcher"
-              id="nav-tab"
+              id="navs-tab"
               role="tablist"
             >
               <button
                 className="nav-link active"
-                id="nav-monthly-tab"
+                id="navs-monthly-tab"
                 data-bs-toggle="tab"
-                data-bs-target="#nav-monthly"
+                data-bs-target="#navs-monthly"
                 type="button"
                 role="tab"
-                aria-controls="nav-monthly"
+                aria-controls="navs-monthly"
                 aria-selected="true"
               >
                 Monthly
               </button>
               <button
                 className="nav-link"
-                id="nav-annually-tab"
+                id="navs-annually-tab"
                 data-bs-toggle="tab"
-                data-bs-target="#nav-annually"
+                data-bs-target="#navs-annually"
                 type="button"
                 role="tab"
-                aria-controls="nav-annually"
+                aria-controls="navs-annually"
                 aria-selected="false"
               >
                 Annually
               </button>
             </div>
           </nav>
-          <div className="tab-content features-tab-content" id="nav-tabContent">
+          <div
+            className="tab-content features-tab-content"
+            id="navs-tabContent"
+          >
             <div
               className="tab-pane fade show active"
-              id="nav-monthly"
+              id="navs-monthly"
               role="tabpanel"
-              aria-labelledby="nav-monthly-tab"
+              aria-labelledby="navs-monthly-tab"
             >
               <div className="row gy-xl-0 gy-4 pricing-item-two-cotnainer">
                 <div className="col-xl-4 col-md-6">
@@ -124,9 +127,9 @@ export default function PriceOne({ hasShapes }) {
             </div>
             <div
               className="tab-pane fade"
-              id="nav-annually"
+              id="navs-annually"
               role="tabpanel"
-              aria-labelledby="nav-annually-tab"
+              aria-labelledby="navs-annually-tab"
             >
               <div className="row gy-xl-0 gy-4 pricing-item-two-cotnainer">
                 <div className="col-xl-4 col-md-6">

@@ -34,9 +34,9 @@ export default function HeaderThree() {
             className="collapse navbar-collapse justify-content-end"
             id="navbarText"
           >
-            <ul className="navbar-nav menu mx-auto">
-              <li className="nav-item dropdown submenu mega-home active">
-                <Link to="/" className="nav-link dropdown-toggle active">
+            <ul className="mx-auto navbar-nav menu">
+              <li className="nav-item dropdown submenu mega-home">
+                <Link to="/" className="nav-link dropdown-toggle">
                   Home
                 </Link>
                 <i
@@ -46,10 +46,7 @@ export default function HeaderThree() {
                 ></i>
                 <ul className="dropdown-menu">
                   {demoLinks.map((item, index) => (
-                    <li
-                      className={`nav-item ${index === 0 ? "active" : ""}`}
-                      key={index}
-                    >
+                    <li className={`nav-item`} key={index}>
                       <Link to={item.to} className="nav-link">
                         <img src={item.imgSrc} alt={item.alt} />
                         <span>{item.text}</span>
@@ -58,7 +55,7 @@ export default function HeaderThree() {
                   ))}
                 </ul>
               </li>
-              <li className="nav-item dropdown submenu active">
+              <li className="nav-item dropdown submenu ">
                 <Link to="/" className="nav-link dropdown-toggle">
                   Pages
                 </Link>
@@ -114,7 +111,7 @@ export default function HeaderThree() {
                   aria-hidden="false"
                   data-bs-toggle="dropdown"
                 ></i>
-                <ul className="dropdown-menu container">
+                <ul className="container dropdown-menu">
                   {elementsLinks.container.map((item, index) => (
                     <li key={index} className="nav-item">
                       <Link to="/" className="nav-link">
@@ -139,7 +136,7 @@ export default function HeaderThree() {
                 </ul>
               </li>
 
-              <li className="nav-item dropdown submenu active">
+              <li className="nav-item dropdown submenu ">
                 <Link to="/career" className="nav-link dropdown-toggle">
                   Jobs
                 </Link>
@@ -166,7 +163,7 @@ export default function HeaderThree() {
                   </li>
                 </ul>
               </li>
-              <li className="nav-item dropdown submenu active">
+              <li className="nav-item dropdown submenu ">
                 <Link to="/blog" className="nav-link dropdown-toggle">
                   Blog
                 </Link>

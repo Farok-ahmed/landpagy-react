@@ -10,11 +10,10 @@ export default function AboutHistory() {
       const sliderWidth = sliderRef.current.innerSlider.list.clientWidth;
       const slidesToShow = sliderRef.current.innerSlider.props.slidesToShow;
       const slideWidth = sliderWidth / slidesToShow;
-      const newLeft = ((slideWidth * slideIndex) / sliderWidth) * 100;
-
+      const newLeft = ((slideWidth * slideIndex) / sliderWidth) * 450;
       return {
         animation: `slideInfinite 5s linear infinite`,
-        transform: `translateX(${newLeft}%)`,
+        transform: `translateX(${newLeft}px)`,
       };
     }
     return {};
@@ -128,7 +127,7 @@ export default function AboutHistory() {
                   </p>
                   <span className="date"> 2020 </span>
                 </div>
-              </div>{" "}
+              </div>
               <div className="history-item">
                 <div className="item-img">
                   <img src="/images/about_2/history2.png" alt="" />
