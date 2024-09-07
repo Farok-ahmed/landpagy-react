@@ -71,9 +71,10 @@ export default function HeroHRM() {
                 translateY={["70px", "0px"]}
                 rotateY={[0, 0]}
                 easing="easeInQuad"
+                speed={-10}
               >
                 <img
-                  className="banner-img-4"
+                  className="banner-img-4 layer"
                   src="/images/home_4/banner-frame.png"
                   alt="Icon "
                 />
@@ -83,9 +84,10 @@ export default function HeroHRM() {
                 translateY={["50px", "0px"]}
                 rotateY={[0, 0]}
                 easing="easeInQuad"
+                speed={-10}
               >
                 <img
-                  className="banner-img-5"
+                  className="banner-img-5 layer"
                   src="/images/home_4/banner-frame2.png"
                   alt="Icon "
                 />
@@ -95,9 +97,10 @@ export default function HeroHRM() {
                 translateY={["70px", "0px"]}
                 rotateY={[0, 0]}
                 easing="easeInQuad"
+                speed={-10}
               >
                 <img
-                  className="banner-img-6"
+                  className="banner-img-6 layer"
                   src="/images/home_4/banner-frame3.png"
                   alt="Icon "
                 />
@@ -107,9 +110,10 @@ export default function HeroHRM() {
                 translateY={["-70px", "70px"]}
                 rotateZ={[0, 0]}
                 easing="easeInQuad"
+                speed={-10}
               >
                 <img
-                  className="banner-img-7"
+                  className="banner-img-7 layer"
                   src="/images/home_4/banner-window.png"
                   alt="Icon "
                 />
@@ -119,9 +123,10 @@ export default function HeroHRM() {
                 translateY={["-100px", "100px"]}
                 rotateZ={[0, 0]}
                 easing="easeInQuad"
+                speed={-10}
               >
                 <img
-                  className="banner-img-8"
+                  className="banner-img-8 layer"
                   src="/images/home_4/banner-window2.png"
                   alt="Icon "
                 />

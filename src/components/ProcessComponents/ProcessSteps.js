@@ -3,7 +3,7 @@ import CountUp from "react-countup";
 
 export default function ProcessSteps() {
   return (
-    <section className="process-area-1 overflow-hidden pt-140 pb-140">
+    <section className="overflow-hidden process-area-1 pt-140 pb-140">
       <div className="container">
         <div className="process-item-1 wow fadeInUp" data-wow-delay="0.1s">
           <div className="row">
@@ -35,9 +35,9 @@ export default function ProcessSteps() {
                 <div className="meta">
                   <p className="percent">
                     <span className="counter">
-                      <CountUp start={0} end={26} delay={1} duration={2.5} />
+                      <CountUp end={26} delay={1} duration={2.5} />.
+                      <CountUp end={4} delay={1} duration={2.5} />%
                     </span>
-                    %
                   </p>
                   <p className="label">of applicants pass</p>
                 </div>
@@ -76,9 +76,9 @@ export default function ProcessSteps() {
                 <div className="meta">
                   <p className="percent">
                     <span className="counter">
-                      <CountUp start={0} end={7} delay={1} duration={2.5} />
+                      <CountUp end={7} delay={1} duration={2.5} />.
+                      <CountUp end={4} delay={1} duration={2.5} />%
                     </span>
-                    %
                   </p>
                   <p className="label">of applicants pass</p>
                 </div>
@@ -155,9 +155,9 @@ export default function ProcessSteps() {
                 <div className="meta">
                   <p className="percent">
                     <span className="counter">
-                      <CountUp start={0} end={3} delay={1} duration={2.5} />
+                      <CountUp end={0} delay={1} duration={2.5} />.
+                      <CountUp end={6} delay={1} duration={2.5} />%
                     </span>
-                    %
                   </p>
                   <p className="label">of applicants pass</p>
                 </div>
@@ -196,9 +196,9 @@ export default function ProcessSteps() {
                 <div className="meta">
                   <p className="percent">
                     <span className="counter">
-                      <CountUp start={0} end={3} delay={1} duration={2.5} />
+                      <CountUp end={3} delay={1} duration={2.5} />.
+                      <CountUp end={0} delay={1} duration={2.5} />%
                     </span>
-                    %
                   </p>
                   <p className="label">of applicants pass</p>
                 </div>

@@ -21,6 +21,7 @@
           border-radius: 50%;
           background-color: $app-color;
           display: inline-block;
+          transition: transform 0.2s linear;
         }
       }
       &:nth-child(2) {

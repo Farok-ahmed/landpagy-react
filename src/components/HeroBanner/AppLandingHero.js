@@ -51,6 +51,7 @@ export default function AppLandingHero() {
               translateY={["20px", "0px"]}
               rotateY={[0, 0]}
               easing="easeInQuad"
+              speed={-10}
             >
               <span></span>
             </Parallax>
@@ -61,6 +62,7 @@ export default function AppLandingHero() {
               translateY={["-30px", "30px"]}
               rotateY={[0, 0]}
               easing="easeInQuad"
+              speed={-10}
             >
               <span></span>
             </Parallax>
@@ -71,6 +73,7 @@ export default function AppLandingHero() {
               translateY={["40px", "0px"]}
               rotateY={[0, 0]}
               easing="easeInQuad"
+              speed={-10}
             >
               <span></span>
             </Parallax>
@@ -81,6 +84,7 @@ export default function AppLandingHero() {
               translateY={["-40px", "50px"]}
               rotateY={[0, 0]}
               easing="easeInQuad"
+              speed={-10}
             >
               <span></span>
             </Parallax>
@@ -91,16 +95,18 @@ export default function AppLandingHero() {
               translateY={["-25px", "25px"]}
               rotateY={[0, 0]}
               easing="easeInQuad"
+              speed={-10}
             >
               <span></span>
             </Parallax>
-          </li>{" "}
+          </li>
           <li className="shape">
             <Parallax
               translateX={["35px", "0px"]}
               translateY={["-35px", "35px"]}
               rotateY={[0, 0]}
               easing="easeInQuad"
+              speed={-10}
             >
               <span></span>
             </Parallax>
@@ -111,6 +117,7 @@ export default function AppLandingHero() {
               translateY={["45px", "0px"]}
               rotateY={[0, 0]}
               easing="easeInQuad"
+              speed={-10}
             >
               <span></span>
             </Parallax>
@@ -121,6 +128,7 @@ export default function AppLandingHero() {
               translateY={["-55px", "55px"]}
               rotateY={[0, 0]}
               easing="easeInQuad"
+              speed={-10}
             >
               <span></span>
             </Parallax>

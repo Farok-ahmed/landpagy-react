@@ -4,19 +4,19 @@ import { useParallax } from "react-scroll-parallax";
 
 export default function FooterPos() {
   const kiteParallax = useParallax({
-    translateX: [-10, 140, "easeInQuad"],
-    translateY: [0, -120, "easeInQuad"],
+    translateX: [0, 100, "easeInQuad"],
+    translateY: [0, -40, "easeInQuad"],
     rotateY: [0, 0],
+    speed: [-10],
   });
   const womenParallax = useParallax({
-    translateX: [0, 500, "easeInQuad"],
-    translateY: [0, 0, "easeInQuad"],
-    speed: [10],
+    translateX: [0, 300, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
     rotateY: [0, 0],
   });
   const leafParallax = useParallax({
     translateX: [0, 300, "easeInQuad"],
-    translateY: [0, 0, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
     rotateY: [0, 0],
   });
 
@@ -24,13 +24,25 @@ export default function FooterPos() {
     <footer className="footer-pos footer-software footer-hrm bg-aqua pt-120">
       <div className="bg-shapes">
         <div className="shape" ref={kiteParallax.ref}>
-          <img src="/images/home_5/icons/kite.svg" alt="Kite" />
+          <img
+            src="/images/home_5/icons/kite.svg"
+            className="layer"
+            alt="Kite"
+          />
         </div>
         <div className="shape" ref={womenParallax.ref}>
-          <img src="/images/home_5/icons/women.svg" alt="Women" />
+          <img
+            src="/images/home_5/icons/women.svg"
+            className="layer"
+            alt="Women"
+          />
         </div>
         <div className="shape" ref={leafParallax.ref}>
-          <img src="/images/home_5/icons/leaf.svg" alt="Leaf" />
+          <img
+            src="/images/home_5/icons/leaf.svg"
+            className="layer"
+            alt="Leaf"
+          />
         </div>
       </div>
       <div className="footer-top">

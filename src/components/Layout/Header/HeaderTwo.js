@@ -37,8 +37,8 @@ export default function HeaderTwo() {
             id="navbarText"
           >
             <ul className="mx-auto navbar-nav menu">
-              <li className="nav-item dropdown submenu mega-home active">
-                <Link to="/" className="nav-link dropdown-toggle active">
+              <li className="nav-item dropdown submenu mega-home ">
+                <Link to="/" className="nav-link dropdown-toggle ">
                   Home
                 </Link>
                 <i
@@ -48,10 +48,7 @@ export default function HeaderTwo() {
                 ></i>
                 <ul className="dropdown-menu">
                   {demoLinks.map((item, index) => (
-                    <li
-                      className={`nav-item ${index === 0 ? "active" : ""}`}
-                      key={index}
-                    >
+                    <li className={`nav-item`} key={index}>
                       <Link to={item.to} className="nav-link">
                         <img src={item.imgSrc} alt={item.alt} />
                         <span>{item.text}</span>

@@ -1,13 +1,14 @@
 import React from "react";
+import CountUp from "react-countup";
 
 export default function DeveloperSteps() {
   return (
-    <section className="process-area-5 overflow-hidden pb-175">
+    <section className="overflow-hidden process-area-5 pb-175">
       <div className="container">
         <div className="row">
           <div className="col-lg-8 offset-lg-2">
             <h2
-              className="heading-3 text-center mb-130 wow fadeInUp"
+              className="text-center heading-3 mb-130 wow fadeInUp"
               data-wow-delay="0.1s"
             >
               Landpagy Developer Process
@@ -25,7 +26,10 @@ export default function DeveloperSteps() {
                 data-wow-delay="0.2s"
               >
                 <p className="percent">
-                  <span className="counter">26.4</span>%
+                  <span className="counter">
+                    <CountUp end={26} duration={2.5} />.
+                    <CountUp end={4} duration={2.5} />%
+                  </span>
                 </p>
                 <p>pass rate</p>
               </div>
@@ -56,7 +60,10 @@ export default function DeveloperSteps() {
                 data-wow-delay="0.2s"
               >
                 <p className="percent">
-                  <span className="counter">7.4</span>%
+                  <span className="counter">
+                    <CountUp end={7} duration={2.5} />.
+                    <CountUp end={4} duration={2.5} />%
+                  </span>
                 </p>
                 <p>pass rate</p>
               </div>
@@ -84,7 +91,10 @@ export default function DeveloperSteps() {
                 data-wow-delay="0.2s"
               >
                 <p className="percent">
-                  <span className="counter">3.6</span>%
+                  <span className="counter">
+                    <CountUp end={3} duration={2.5} />.
+                    <CountUp end={6} duration={2.5} />%
+                  </span>
                 </p>
                 <p>pass rate</p>
               </div>
@@ -113,7 +123,10 @@ export default function DeveloperSteps() {
                 data-wow-delay="0.2s"
               >
                 <p className="percent">
-                  <span className="counter">3.2</span>%
+                  <span className="counter">
+                    <CountUp end={3} duration={2.5} />.
+                    <CountUp end={2} duration={2.5} />%
+                  </span>
                 </p>
                 <p>pass rate</p>
               </div>
@@ -141,7 +154,9 @@ export default function DeveloperSteps() {
                 data-wow-delay="0.2s"
               >
                 <p className="percent">
-                  <span className="counter">3</span>%
+                  <span className="counter">
+                    <CountUp end={3} duration={2.5} />%
+                  </span>
                 </p>
                 <p>pass rate</p>
               </div>

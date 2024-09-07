@@ -15,7 +15,7 @@ export default function InnovateCounter() {
       <div className="container container-soft2">
         <div className="row flex-column-reverse flex-lg-row">
           <div className="col-lg-6">
-            <div className="section-title-left mt-5 mt-lg-0">
+            <div className="mt-5 section-title-left mt-lg-0">
               <h2>Improve and Innovate with the Tech Trends</h2>
               <p>
                 We hire and build your own remote dedicated development teams
@@ -98,7 +98,7 @@ export default function InnovateCounter() {
                     <h4>Our Strategy</h4>
                   </div>
                 </div>
-                <div className="col-6 mx-auto">
+                <div className="mx-auto col-6">
                   <div className="image">
                     <h4>Our Philosophy</h4>
                   </div>

@@ -57,10 +57,10 @@ export default function FeaturePos() {
                     <div className="shape">
                       <Parallax
                         translateX={["0px", "0px"]}
-                        translateY={["50px", "0px"]}
+                        translateY={["-50px", "50px"]}
                         rotateZ={[0, 500]}
                         easing="easeInQuad"
-                        speed={10}
+                        speed={-10}
                       >
                         <img
                           src="/images/home_5/shapes/fea-shape1.png"
@@ -68,7 +68,6 @@ export default function FeaturePos() {
                         />
                       </Parallax>
                     </div>
-
                     <div className="shape">
                       <Parallax
                         translateX={["0px", "0px"]}
@@ -110,7 +109,7 @@ export default function FeaturePos() {
                     <div className="shape">
                       <Parallax
                         translateX={["0px", "0px"]}
-                        translateY={["-50px", "50px"]}
+                        translateY={["-0px", "-40px"]}
                         rotateZ={[0, 50]}
                         easing="easeInQuad"
                         speed={10}
