@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { Parallax } from "react-scroll-parallax";
 
 export default function AboutPayment() {
@@ -22,9 +23,9 @@ export default function AboutPayment() {
                 <span className="name">Ariful Haque</span>
                 <span className="pos">UI Designer, Spider Themes</span>
               </div>
-              <a href="/">
+              <Link to="/testimonials">
                 See all customer stories <i className="arrow_right"></i>
-              </a>
+              </Link>
             </div>
           </div>
           <div className="mt-4 col-md-6 text-end mt-md-0">
@@ -36,6 +37,7 @@ export default function AboutPayment() {
                   translateY={["0px", "0px"]}
                   rotateZ={[0, 90]}
                   easing="easeInOutCubic"
+                  speed={-10}
                 >
                   <img
                     src="/images/home_3/user-shape-1.svg"

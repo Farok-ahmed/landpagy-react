@@ -1,6 +1,23 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function FeatureThree() {
+  const shape2Parallax = useParallax({
+    translateX: [50, -150, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
+    rotateY: [0, 0],
+    speed: [-10],
+  });
+  const shape3Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [150, -30, "easeOutQuad"],
+    rotateY: [0, 0],
+  });
+  const shape4Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [100, -20, "easeOutQuad"],
+    rotateY: [0, 0],
+  });
   return (
     <section className="features features-area-four section-padding wow fadeInUp animate__fast">
       <div className="container">
@@ -29,27 +46,20 @@ export default function FeatureThree() {
               <img
                 src="/images/features/features-object-7.svg"
                 alt="Features Object"
-                className="features-object7 object-element"
-                data-paroller-factor="0.05"
-                data-paroller-type="foreground"
-                data-paroller-direction="horizontal"
-                data-paroller-transition="transform .2s linear"
+                className="features-object7 object-element layer"
+                ref={shape2Parallax.ref}
               />
               <img
                 src="/images/features/features-object-8.svg"
                 alt="Features Object"
-                className="features-object8 object-element"
-                data-paroller-factor="0.05"
-                data-paroller-type="foreground"
-                data-paroller-transition="transform .2s linear"
+                className="features-object8 object-element layer"
+                ref={shape3Parallax.ref}
               />
               <img
                 src="/images/features/features-object-9.svg"
                 alt="Features Object"
-                className="features-object9 object-element"
-                data-paroller-factor="-0.05"
-                data-paroller-type="foreground"
-                data-paroller-transition="transform .2s linear"
+                className="features-object9 object-element layer"
+                ref={shape4Parallax.ref}
               />
             </div>
           </div>

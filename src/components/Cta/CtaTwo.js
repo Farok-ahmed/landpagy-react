@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function CtaTwo() {
   return (
@@ -15,12 +16,12 @@ export default function CtaTwo() {
         <div className="row">
           <div className="col-12">
             <div
-              className="section-title text-center wow fadeInDown"
+              className="text-center section-title wow fadeInDown"
               data-wow-delay="0.2s"
             >
               <h2>Looking for a Custom Design Landing Page?</h2>
               <p>We can create it as per your requirements.</p>
-              <a href="/">GET A QUOTE NOW</a>
+              <Link to="/contact-two">GET A QUOTE NOW</Link>
             </div>
           </div>
         </div>

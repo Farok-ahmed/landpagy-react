@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function ClientTwo() {
   return (
@@ -66,10 +67,10 @@ export default function ClientTwo() {
           </div>
         </div>
 
-        <div className="row text-center">
-          <a className="customer-more" href="/">
+        <div className="text-center row">
+          <Link className="customer-more" to="/testimonials">
             More customer stories <i className="arrow_right"></i>
-          </a>
+          </Link>
         </div>
       </div>
     </section>

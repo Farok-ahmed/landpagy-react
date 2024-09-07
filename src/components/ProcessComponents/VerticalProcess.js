@@ -1,6 +1,31 @@
 import React from "react";
+import { useParallax } from "react-scroll-parallax";
 
 export default function VerticalProcess() {
+  const shape1Parallax = useParallax({
+    translateX: [100, -100, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
+    rotateY: [0, 0],
+    speed: -10,
+  });
+  const shape2Parallax = useParallax({
+    translateX: [50, -150, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
+    rotateY: [0, 0],
+    speed: -10,
+  });
+  const shape3Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [150, -30, "easeOutQuad"],
+    rotateY: [0, 0],
+    speed: -10,
+  });
+  const shape4Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [100, -20, "easeOutQuad"],
+    rotateY: [0, 0],
+    speed: -10,
+  });
   return (
     <section className="overflow-hidden process-area-3 pt-140 pb-140">
       <div className="container">
@@ -127,27 +152,20 @@ export default function VerticalProcess() {
                 <img
                   src="/images/features/features-object-7.svg"
                   alt="Features Object"
-                  className="shape object-element"
-                  data-paroller-factor="0.05"
-                  data-paroller-type="foreground"
-                  data-paroller-direction="horizontal"
-                  data-paroller-transition="transform .2s linear"
+                  className="shape object-element layer"
+                  ref={shape2Parallax.ref}
                 />
                 <img
                   src="/images/features/features-object-8.svg"
                   alt="Features Object"
-                  className="shape object-element"
-                  data-paroller-factor="0.05"
-                  data-paroller-type="foreground"
-                  data-paroller-transition="transform .2s linear"
+                  className="shape object-element layer"
+                  ref={shape3Parallax.ref}
                 />
                 <img
                   src="/images/features/features-object-9.svg"
                   alt="Features Object"
-                  className="shape object-element"
-                  data-paroller-factor="-0.05"
-                  data-paroller-type="foreground"
-                  data-paroller-transition="transform .2s linear"
+                  className="shape object-element layer"
+                  ref={shape4Parallax.ref}
                 />
               </div>
             </div>
@@ -183,13 +201,10 @@ export default function VerticalProcess() {
                   className="shape"
                 />
                 <img
-                  className="shape object-element"
-                  data-paroller-factor="0.07"
-                  data-paroller-type="foreground"
-                  data-paroller-direction="horizontal"
-                  data-paroller-transition="transform .2s linear"
-                  src="/images/features/features-object-10.svg"
+                  className="shape object-element layer"
+                  src="/images/features/features-object-10.svg "
                   alt="Features "
+                  ref={shape1Parallax.ref}
                 />
                 <img
                   className="shape"
@@ -197,27 +212,20 @@ export default function VerticalProcess() {
                   alt="Features "
                 />
                 <img
-                  className="shape object-element"
-                  data-paroller-factor="0.05"
-                  data-paroller-type="foreground"
-                  data-paroller-direction="horizontal"
-                  data-paroller-transition="transform .2s linear"
+                  className="shape object-element layer"
+                  ref={shape2Parallax.ref}
                   src="/images/features/features-object-3.svg"
                   alt="Features "
                 />
                 <img
-                  className="shape object-element"
-                  data-paroller-factor="0.05"
-                  data-paroller-type="foreground"
-                  data-paroller-transition="transform .2s linear"
+                  className="shape object-element layer"
+                  ref={shape3Parallax.ref}
                   src="/images/features/features-object-11.svg"
                   alt="Features "
                 />
                 <img
-                  className="shape object-element"
-                  data-paroller-factor="-0.05"
-                  data-paroller-type="foreground"
-                  data-paroller-transition="transform .2s linear"
+                  className="shape object-element layer"
+                  ref={shape4Parallax.ref}
                   src="/images/features/features-object-12.svg"
                   alt="Features "
                 />
@@ -255,11 +263,8 @@ export default function VerticalProcess() {
                 <img
                   src="/images/features/features-object-1.svg"
                   alt="Features Object"
-                  className="shape object-element"
-                  data-paroller-factor="0.1"
-                  data-paroller-type="foreground"
-                  data-paroller-direction="horizontal"
-                  data-paroller-transition="transform .2s linear"
+                  className="shape object-element layer"
+                  ref={shape1Parallax.ref}
                 />
                 <img
                   src="/images/features/features-object-2.svg"
@@ -267,29 +272,22 @@ export default function VerticalProcess() {
                   className="shape"
                 />
                 <img
-                  className="shape object-element"
-                  data-paroller-factor="0.05"
-                  data-paroller-type="foreground"
-                  data-paroller-direction="horizontal"
-                  data-paroller-transition="transform .2s linear"
+                  className="shape object-element layer"
+                  ref={shape2Parallax.ref}
                   src="/images/features/features-object-3.svg"
                   alt="Features Object"
                 />
                 <img
                   src="/images/features/features-object-4.svg"
                   alt="Features Object"
-                  className="shape object-element"
-                  data-paroller-factor="0.05"
-                  data-paroller-type="foreground"
-                  data-paroller-transition="transform .2s linear"
+                  className="shape object-element layer"
+                  ref={shape3Parallax.ref}
                 />
                 <img
                   src="/images/features/features-object-5.svg"
                   alt="Features Object"
-                  className="shape object-element"
-                  data-paroller-type="foreground"
-                  data-paroller-factor="0.1"
-                  data-paroller-transition="transform .2s linear"
+                  className="shape object-element layer"
+                  ref={shape4Parallax.ref}
                 />
               </div>
             </div>

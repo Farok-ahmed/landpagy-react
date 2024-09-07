@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function FaqPos() {
   return (
@@ -55,7 +56,7 @@ export default function FaqPos() {
                       automatically receive a 30-day free trial of Plus. To get
                       started with Premium,
                       <span>
-                        <a href="/">contact our sales team.</a>
+                        <Link to="/contact-one">contact our sales team.</Link>
                       </span>
                     </p>
                   </div>
@@ -89,7 +90,7 @@ export default function FaqPos() {
                       automatically receive a 30-day free trial of Plus. To get
                       started with Premium,
                       <span>
-                        <a href="/">contact our sales team.</a>
+                        <Link to="/contact-one">contact our sales team.</Link>
                       </span>
                     </p>
                   </div>
@@ -123,7 +124,7 @@ export default function FaqPos() {
                       automatically receive a 30-day free trial of Plus. To get
                       started with Premium,
                       <span>
-                        <a href="/">contact our sales team.</a>
+                        <Link to="/contact-one">contact our sales team.</Link>
                       </span>
                     </p>
                   </div>
@@ -157,7 +158,7 @@ export default function FaqPos() {
                       automatically receive a 30-day free trial of Plus. To get
                       started with Premium,
                       <span>
-                        <a href="/">contact our sales team.</a>
+                        <Link to="/contact-one">contact our sales team.</Link>
                       </span>
                     </p>
                   </div>
@@ -191,7 +192,7 @@ export default function FaqPos() {
                       automatically receive a 30-day free trial of Plus. To get
                       started with Premium,
                       <span>
-                        <a href="/">contact our sales team.</a>
+                        <Link to="/contact-one">contact our sales team.</Link>
                       </span>
                     </p>
                   </div>
@@ -225,7 +226,7 @@ export default function FaqPos() {
                       automatically receive a 30-day free trial of Plus. To get
                       started with Premium,
                       <span>
-                        <a href="/">contact our sales team.</a>
+                        <Link to="/contact-one"> contact our sales team.</Link>
                       </span>
                     </p>
                   </div>

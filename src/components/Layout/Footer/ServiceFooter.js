@@ -6,28 +6,30 @@ export default function ServiceFooter() {
     translateX: [0, 100, "easeInQuad"],
     translateY: [0, -40, "easeInQuad"],
     rotateY: [0, 0],
-    speed: [-10],
+    speed: -10,
   });
   const womenParallax = useParallax({
     translateX: [0, 300, "easeInQuad"],
     translateY: [0, 0, "easeOutQuad"],
     rotateY: [0, 0],
+    speed: -10,
   });
   const leafParallax = useParallax({
     translateX: [0, 300, "easeInQuad"],
     translateY: [0, 0, "easeOutQuad"],
     rotateY: [0, 0],
+    speed: -10,
   });
   return (
     <footer className="bg-black footer-hrm footer-common">
       <div className="bg-shapes">
-        <div className="shape" ref={kiteParallax.ref}>
+        <div className="shape layer" ref={kiteParallax.ref}>
           <img src="/images/footer/kite.svg" alt="Shape" />
         </div>
-        <div className="shape" ref={womenParallax.ref}>
+        <div className="shape layer" ref={womenParallax.ref}>
           <img src="/images/footer/women.svg" alt="Shape" />
         </div>
-        <div className="shape" ref={leafParallax.ref}>
+        <div className="shape layer" ref={leafParallax.ref}>
           <img src="/images/footer/leaf.svg" alt="Shape" />
         </div>
       </div>

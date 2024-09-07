@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function ContactTwoHero() {
   return (
@@ -15,7 +16,7 @@ export default function ContactTwoHero() {
 
         <div className="row">
           <div className="col-lg-5 col-md-6">
-            <div className="contact-card text-center">
+            <div className="text-center contact-card">
               <div className="item-icon">
                 <img
                   className="mx-auto"
@@ -31,15 +32,15 @@ export default function ContactTwoHero() {
                   We’ll help you find the right products and pricing for your
                   business.
                 </p>
-                <a href="/" className="item-btn btn btn-red">
+                <Link to="/contact-one" className="item-btn btn btn-red">
                   {" "}
                   Contact Sales{" "}
-                </a>
+                </Link>
               </div>
             </div>
           </div>
           <div className="col-lg-5 col-md-6">
-            <div className="contact-card text-center">
+            <div className="text-center contact-card">
               <div className="item-icon">
                 <img
                   className="mx-auto"
@@ -53,10 +54,10 @@ export default function ContactTwoHero() {
                   Our help center is fresh and always open for business. If you
                   can’t find the answer.
                 </p>
-                <a href="/" className="item-btn btn btn-red">
+                <Link to="/home-help-center" className="item-btn btn btn-red">
                   {" "}
                   Go to the help center{" "}
-                </a>
+                </Link>
               </div>
             </div>
           </div>

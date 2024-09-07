@@ -3,7 +3,7 @@ import { useParallax } from "react-scroll-parallax";
 
 export default function PricingOneHero() {
   const shape2Parallax = useParallax({
-    translateX: [300, -250, "easeInQuad"],
+    translateX: [300, -150, "easeInQuad"],
     translateY: [0, 0, "easeOutQuad"],
     rotateY: [0, 0],
     speed: [-10],

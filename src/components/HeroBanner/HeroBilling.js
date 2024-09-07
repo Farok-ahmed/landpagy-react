@@ -7,24 +7,28 @@ export default function HeroBilling() {
     translateX: [-20, 0, "easeInQuad"],
     translateY: [0, 0, "easeInQuad"],
     rotateY: 0,
+    speed: -10,
   });
 
   const shape2Parallax = useParallax({
     translateX: [-30, 0, "easeInQuad"],
     translateY: [0, 0],
     rotateY: 0,
+    speed: -10,
   });
 
   const shape3Parallax = useParallax({
     translateX: [30, 0, "easeInQuad"],
     translateY: [0, 0],
     rotateY: 0,
+    speed: -10,
   });
 
   const shape4Parallax = useParallax({
     translateX: [20, 0, "easeInQuad"],
     translateY: [0, 0],
     rotateY: 0,
+    speed: -10,
   });
   return (
     <section className="billing-banner-area bg-feta pt-140 pb-140">
@@ -45,6 +49,7 @@ export default function HeroBilling() {
             src="/images/home_8/icons/shape1.svg"
             alt="Shape 1"
             ref={shape1Parallax.ref}
+            className="layer"
           />
         </div>
         <div className="shape wow fadeInLeft" data-wow-delay="0.2s">
@@ -53,6 +58,7 @@ export default function HeroBilling() {
             src="/images/home_8/icons/shape2.svg"
             alt="Shape 2"
             ref={shape2Parallax.ref}
+            className="layer"
           />
         </div>
         <div className="shape wow fadeInRight" data-wow-delay="0.2s">
@@ -61,6 +67,7 @@ export default function HeroBilling() {
             src="/images/home_8/icons/shape3.svg"
             alt="Shape 3"
             ref={shape3Parallax.ref}
+            className="layer"
           />
         </div>
         <div className="shape wow fadeInRight" data-wow-delay="0.2s">
@@ -69,6 +76,7 @@ export default function HeroBilling() {
             src="/images/home_8/icons/shape4.svg"
             alt="Shape 4"
             ref={shape4Parallax.ref}
+            className="layer"
           />
         </div>
         <div className="shape">

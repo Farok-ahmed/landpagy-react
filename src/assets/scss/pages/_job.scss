@@ -20,8 +20,8 @@
       }
     }
     &::before {
-      content: '\33';
-      font-family: 'ElegantIcons';
+      content: "\33";
+      font-family: "ElegantIcons";
       font-style: normal;
       font-weight: normal;
       font-variant: normal;
@@ -71,12 +71,13 @@
   border-radius: 6px;
   background-color: #fff;
 
-  .form-check .form-check-input:checked[type='radio'] ~ .form-check-label {
+  .form-check .form-check-input:checked[type="radio"] ~ .form-check-label {
     color: $red-700;
   }
 
   &.widget-shadow {
-    box-shadow: 0 0.5px 1px 0 rgba(51, 77, 114, 0.1), 0px 1.6px 3.6px 0 rgba(51, 77, 114, 0.15);
+    box-shadow: 0 0.5px 1px 0 rgba(51, 77, 114, 0.1),
+      0px 1.6px 3.6px 0 rgba(51, 77, 114, 0.15);
   }
 
   &.widget-border {
@@ -186,8 +187,8 @@
         line-height: 22px;
         position: relative;
         &::before {
-          content: '\4e';
-          font-family: 'ElegantIcons';
+          content: "\4e";
+          font-family: "ElegantIcons";
           font-style: normal;
           font-weight: normal;
           font-variant: normal;
@@ -294,12 +295,12 @@
         line-height: 26px;
 
         &::before {
-          content: '\5e';
+          content: "\5e";
           position: absolute;
           top: 4px;
           left: 0;
           font-size: 16px;
-          font-family: 'ElegantIcons';
+          font-family: "ElegantIcons";
           font-style: normal;
           font-weight: normal;
           font-variant: normal;
@@ -487,7 +488,8 @@
 
 .single-feature-job {
   border-radius: 5px;
-  box-shadow: 0 0.3px 0.9px 0 rgba(#1455a6, 10%), 0 1.6px 3px 0 rgba(#1455a6, 13%);
+  box-shadow: 0 0.3px 0.9px 0 rgba(#1455a6, 10%),
+    0 1.6px 3px 0 rgba(#1455a6, 13%);
   background-color: #fff;
   padding: 25px 30px;
   transition: all 0.3s ease-out;
@@ -694,7 +696,7 @@
   background-repeat: no-repeat;
   position: relative;
   &:after {
-    content: '';
+    content: "";
     position: absolute;
     top: 0;
     left: 0;
@@ -728,7 +730,7 @@
       li {
         font-size: 16px;
         color: #c8ccd0;
-        font-family: 'Roboto', sans-serif;
+        font-family: "Roboto", sans-serif;
         font-weight: 400;
         position: relative;
         text-transform: capitalize;
@@ -737,11 +739,11 @@
         a {
           display: inline-block;
           &::after {
-            content: '\35';
+            content: "\35";
             position: absolute;
             right: -20px;
             top: 0;
-            font-family: 'ElegantIcons';
+            font-family: "ElegantIcons";
           }
         }
       }
@@ -753,7 +755,8 @@
 .feature-card-widget-7 {
   text-align: center;
   background-color: #fff;
-  box-shadow: 0 0.5px 1px 0 rgba(51, 77, 114, 0.1), 0px 1.6px 3.6px 0 rgba(51, 77, 114, 0.15);
+  box-shadow: 0 0.5px 1px 0 rgba(51, 77, 114, 0.1),
+    0px 1.6px 3.6px 0 rgba(51, 77, 114, 0.15);
   transition: all 0.3s ease-out;
   h4 {
     font-size: 18px;
@@ -853,7 +856,8 @@
 .our-offer {
   .single-offer-box {
     padding: 50px;
-    box-shadow: 0 0.5px 1px 0 rgba(51, 77, 114, 0.1), 0px 1.6px 3.6px 0 rgba(51, 77, 114, 0.15);
+    box-shadow: 0 0.5px 1px 0 rgba(51, 77, 114, 0.1),
+      0px 1.6px 3.6px 0 rgba(51, 77, 114, 0.15);
     background-color: #fff;
     border-radius: 10px;
     transition: all 0.3s ease-out;
@@ -873,7 +877,7 @@
       span {
         position: relative;
         &:after {
-          content: '';
+          content: "";
           position: absolute;
           width: 0px;
           height: 1.5px;
@@ -905,7 +909,7 @@
 }
 
 .job-post-wrapper {
-  .form-check-input[type='radio'] {
+  .form-check-input[type="radio"] {
     padding: 0;
     margin-top: 7px;
 
@@ -923,7 +927,8 @@
   background-color: #fff;
   padding: 53px 69px;
   border-radius: 10px;
-  box-shadow: 0 0.5px 1px 0 rgba(51, 77, 114, 0.1), 0px 1.6px 3.6px 0 rgba(51, 77, 114, 0.15);
+  box-shadow: 0 0.5px 1px 0 rgba(51, 77, 114, 0.1),
+    0px 1.6px 3.6px 0 rgba(51, 77, 114, 0.15);
   text-align: center;
   transition: all 0.3s ease-out;
   h4 {
@@ -977,7 +982,7 @@
     border-radius: 3px;
     padding: 15px 40px 15px 20px;
     width: 100%;
-    font: 700 20px/26px 'Roboto', Arial, sans-serif;
+    font: 700 20px/26px "Roboto", Arial, sans-serif;
     -moz-appearance: none;
     -webkit-appearance: none;
     appearance: none;
@@ -993,7 +998,7 @@
     border-bottom: 1px solid #ddd;
     margin: 60px auto 0;
     padding: 20px 0;
-    font: 500 20px/28px 'Roboto', Arial, sans-serif;
+    font: 500 20px/28px "Roboto", Arial, sans-serif;
     color: #363636;
     text-transform: uppercase;
   }
@@ -1099,7 +1104,7 @@
         transition: opacity 0.3s;
 
         &:after {
-          content: '';
+          content: "";
           @include absolute(top 110% left 50%);
           margin-left: -5px;
           border-width: 5px;
@@ -1189,7 +1194,7 @@
 
       li {
         &::before {
-          content: '\2022';
+          content: "\2022";
           color: $red-700;
           font-weight: bold;
           font-size: 1.2em;
@@ -1216,4 +1221,23 @@
 }
 .always-visible {
   display: block;
+}
+
+.nice-select-common {
+  background-color: #fff;
+  border-radius: 5px;
+  border: solid 1px #e8e8e8;
+  box-sizing: border-box;
+  clear: both;
+  cursor: pointer;
+  display: block;
+  float: left;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: normal;
+  height: 42px;
+  line-height: 40px;
+  outline: none;
+  padding-left: 18px;
+  position: relative;
 }

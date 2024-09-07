@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function FaqHRM() {
   return (
@@ -181,11 +182,11 @@ export default function FaqHRM() {
           </div>
         </div>
 
-        <div className="faq-btn-area text-center pt-60">
-          <h4 className="faq-btn-text pb-20">Still have a question?</h4>
-          <a href="/" className="btn btn-red">
+        <div className="text-center faq-btn-area pt-60">
+          <h4 className="pb-20 faq-btn-text">Still have a question?</h4>
+          <Link to="/contact-two" className="btn btn-red">
             Contact Us
-          </a>
+          </Link>
         </div>
       </div>
     </section>

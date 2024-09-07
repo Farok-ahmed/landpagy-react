@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function FeatureWithImgOne() {
   return (
@@ -12,9 +13,9 @@ export default function FeatureWithImgOne() {
                 The best place to ask for support. Solve any issue with the help
                 of our experts.
               </p>
-              <a className="soft-btn" href="/">
+              <Link className="soft-btn" to="/contact-one">
                 Explore Now
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-lg-6">
@@ -61,7 +62,7 @@ export default function FeatureWithImgOne() {
           </div>
           <div className="col-lg-6">
             <div
-              className="fea-content wow fadeInRight ml-40"
+              className="ml-40 fea-content wow fadeInRight"
               data-wow-delay="0.2s"
             >
               <h2>Created with Drag & Drop Page Builder</h2>
@@ -69,9 +70,9 @@ export default function FeatureWithImgOne() {
                 Custumize pre-build content quick and easy with new element
                 editor – Yelow pencil.
               </p>
-              <a className="soft-btn" href="/">
+              <Link className="soft-btn" to="/contact-one">
                 Explore Now
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -83,9 +84,9 @@ export default function FeatureWithImgOne() {
                 The best place to ask for support. Solve any issue with the help
                 of our experts.
               </p>
-              <a className="soft-btn" href="/">
+              <Link className="soft-btn" to="/contact-one">
                 Explore Now
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-lg-6">

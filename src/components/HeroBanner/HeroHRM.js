@@ -1,7 +1,38 @@
 import React from "react";
-import { Parallax } from "react-scroll-parallax";
+import { Link } from "react-router-dom";
+import { useParallax } from "react-scroll-parallax";
 
 export default function HeroHRM() {
+  const shape1Parallax = useParallax({
+    translateX: [25, -25, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: [0, 0],
+    speed: -10,
+  });
+  const shape2Parallax = useParallax({
+    translateX: [25, -25, "easeInQuad"],
+    translateY: [0, 0, "easeInQuad"],
+    rotateY: [0, 0],
+    speed: -10,
+  });
+  const shape3Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [-20, 20, "easeInQuad"],
+    rotateY: [0, 0],
+    speed: -10,
+  });
+  const shape4Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [20, -40, "easeInQuad"],
+    rotateY: [0, 0],
+    speed: -10,
+  });
+  const shape5Parallax = useParallax({
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [20, -40, "easeInQuad"],
+    rotateY: [0, 0],
+    speed: -10,
+  });
   return (
     <section className="banner-area-4 pb-140">
       <div className="banner-shapes">
@@ -66,71 +97,40 @@ export default function HeroHRM() {
                 src="/images/home_4/banner-bubble-icon3.svg"
                 alt="Icon "
               />
-              <Parallax
-                translateX={["-50px", "50px"]}
-                translateY={["70px", "0px"]}
-                rotateY={[0, 0]}
-                easing="easeInQuad"
-                speed={-10}
-              >
-                <img
-                  className="banner-img-4 layer"
-                  src="/images/home_4/banner-frame.png"
-                  alt="Icon "
-                />
-              </Parallax>
-              <Parallax
-                translateX={["-50px", "50px"]}
-                translateY={["50px", "0px"]}
-                rotateY={[0, 0]}
-                easing="easeInQuad"
-                speed={-10}
-              >
-                <img
-                  className="banner-img-5 layer"
-                  src="/images/home_4/banner-frame2.png"
-                  alt="Icon "
-                />
-              </Parallax>
-              <Parallax
-                translateX={["0px", "0px"]}
-                translateY={["70px", "0px"]}
-                rotateY={[0, 0]}
-                easing="easeInQuad"
-                speed={-10}
-              >
-                <img
-                  className="banner-img-6 layer"
-                  src="/images/home_4/banner-frame3.png"
-                  alt="Icon "
-                />
-              </Parallax>
-              <Parallax
-                translateX={["0px", "0px"]}
-                translateY={["-70px", "70px"]}
-                rotateZ={[0, 0]}
-                easing="easeInQuad"
-                speed={-10}
-              >
-                <img
-                  className="banner-img-7 layer"
-                  src="/images/home_4/banner-window.png"
-                  alt="Icon "
-                />
-              </Parallax>
-              <Parallax
-                translateX={["0px", "0px"]}
-                translateY={["-100px", "100px"]}
-                rotateZ={[0, 0]}
-                easing="easeInQuad"
-                speed={-10}
-              >
-                <img
-                  className="banner-img-8 layer"
-                  src="/images/home_4/banner-window2.png"
-                  alt="Icon "
-                />
-              </Parallax>
+
+              <img
+                className="banner-img-4 layer"
+                src="/images/home_4/banner-frame.png"
+                alt="Icon "
+                ref={shape1Parallax.ref}
+              />
+
+              <img
+                className="banner-img-5 layer"
+                src="/images/home_4/banner-frame2.png"
+                alt="Icon "
+                ref={shape2Parallax.ref}
+              />
+              <img
+                className="banner-img-6 layer"
+                src="/images/home_4/banner-frame3.png"
+                alt="Icon "
+                ref={shape3Parallax.ref}
+              />
+
+              <img
+                className="banner-img-7 layer"
+                src="/images/home_4/banner-window.png"
+                alt="Icon "
+                ref={shape4Parallax.ref}
+              />
+
+              <img
+                className="banner-img-8 layer"
+                src="/images/home_4/banner-window2.png"
+                alt="Icon "
+                ref={shape5Parallax.ref}
+              />
 
               <img
                 className="banner-img-9 wow fadeInRight"
@@ -214,9 +214,9 @@ export default function HeroHRM() {
         </div>
 
         <div className="text-center row">
-          <a className="customer-more" href="/">
+          <Link className="customer-more" to="/testimonials">
             More customer stories <i className="arrow_right"></i>
-          </a>
+          </Link>
         </div>
       </div>
     </section>

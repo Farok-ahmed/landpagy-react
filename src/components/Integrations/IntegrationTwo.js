@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 
 export default function IntegrationTwo() {
   const [timeCount, setTimeCount] = useState(0);
@@ -56,9 +57,9 @@ export default function IntegrationTwo() {
                 <i className="icon_check"></i> Orci lacus velit augue
               </li>
             </ul>
-            <a href="/" className="btn">
+            <Link to="/contact-one" className="btn">
               Start your free trial
-            </a>
+            </Link>
           </div>
           <div className="order-1 col-lg-5 offset-xl-1 order-lg-2">
             <div className="mx-auto integreted-app">

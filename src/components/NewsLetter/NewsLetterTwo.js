@@ -41,18 +41,19 @@ export default function NewsLetterTwo() {
     translateX: [0, 0, "easeInQuad"],
     translateY: [0, 0, "easeInQuad"],
     rotateY: [0, 9],
+    speed: -10,
   });
   return (
     <section className="cta-area-four pt-105 pb-105 wow fadeInUp animate__fast">
       <div className="bg-shape">
-        <div className="shape" ref={shape1Parallax.ref}></div>
-        <div className="shape" ref={shape2Parallax.ref}></div>
-        <div className="shape" ref={shape3Parallax.ref}></div>
-        <div className="shape" ref={shape4Parallax.ref}></div>
-        <div className="shape" ref={shape5Parallax.ref}></div>
-        <div className="shape" ref={shape6Parallax.ref}></div>
-        <div className="shape" ref={shape7Parallax.ref}></div>
-        <div className="shape" ref={shape8Parallax.ref}></div>
+        <div className="shape layer" ref={shape1Parallax.ref}></div>
+        <div className="shape layer" ref={shape2Parallax.ref}></div>
+        <div className="shape layer" ref={shape3Parallax.ref}></div>
+        <div className="shape layer" ref={shape4Parallax.ref}></div>
+        <div className="shape layer" ref={shape5Parallax.ref}></div>
+        <div className="shape layer" ref={shape6Parallax.ref}></div>
+        <div className="shape layer" ref={shape7Parallax.ref}></div>
+        <div className="shape layer" ref={shape8Parallax.ref}></div>
       </div>
       <div className="container">
         <div className="row">

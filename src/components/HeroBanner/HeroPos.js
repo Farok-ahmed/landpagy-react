@@ -3,9 +3,22 @@ import { Parallax, useParallax } from "react-scroll-parallax";
 
 export default function HeroPos() {
   const shape4Parallax = useParallax({
-    translateX: [5, -5, "easeInQuad"],
-    translateY: [80, -50, "easeOutQuad"],
+    translateX: [0, 0, "easeInQuad"],
+    translateY: [15, -15, "easeOutQuad"],
     rotateY: [0, 0],
+    speed: -10,
+  });
+  const shape5Parallax = useParallax({
+    translateX: [0, 5, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
+    rotateY: [0, 0],
+    speed: -10,
+  });
+  const shape6Parallax = useParallax({
+    translateX: [5, -5, "easeInQuad"],
+    translateY: [0, 0, "easeOutQuad"],
+    rotateY: [0, 0],
+    speed: -10,
   });
 
   return (
@@ -20,6 +33,7 @@ export default function HeroPos() {
             translateY={["70px", "0px"]}
             rotateY={[50, 0]}
             easing="easeInQuad"
+            speed={-10}
           >
             <span></span>
           </Parallax>
@@ -30,8 +44,13 @@ export default function HeroPos() {
             translateY={["70px", "0px"]}
             rotateY={[50, 0]}
             easing="easeInQuad"
+            speed={-10}
           >
-            <img src="/images/home_5/shapes/banner-shape1.png" alt="shapes" />
+            <img
+              src="/images/home_5/shapes/banner-shape1.png"
+              className="layer"
+              alt="shapes"
+            />
           </Parallax>
         </div>
         <div className="shape">
@@ -46,6 +65,7 @@ export default function HeroPos() {
             translateY={["70px", "0px"]}
             rotateY={[50, 0]}
             easing="easeInQuad"
+            speed={-10}
           >
             <img src="/images/home_5/shapes/banner-shape1.png" alt="shapes" />
           </Parallax>
@@ -56,6 +76,7 @@ export default function HeroPos() {
             translateY={["50px", "0px"]}
             rotateY={[70, 0]}
             easing="easeInQuad"
+            speed={-10}
           >
             <span></span>
           </Parallax>
@@ -66,6 +87,7 @@ export default function HeroPos() {
             translateY={["70px", "0px"]}
             rotateY={[50, 0]}
             easing="easeInQuad"
+            speed={-10}
           >
             <span></span>
           </Parallax>
@@ -80,6 +102,7 @@ export default function HeroPos() {
           <img src="/images/home_5/shapes/banner-shape4.png" alt="shapes" />
         </div>
       </div>
+
       <div className="container">
         <div className="row align-items-center flex-column-reverse flex-md-row">
           <div className="col-md-7">
@@ -119,35 +142,23 @@ export default function HeroPos() {
           <div className="col-md-5">
             <div className="banner-right wow fadeInRight" data-wow-delay="0.3s">
               <img
-                src="/images/home_5/banner1.png"
-                className="banner-img-1"
                 ref={shape4Parallax.ref}
+                className="banner-img-1 layer"
+                src="/images/home_5/banner1.png"
                 alt="Banner "
               />
-              <Parallax
-                translateX={["30px", "0px"]}
-                translateY={["0px", "0px"]}
-                rotateY={[0, 0]}
-                easing="easeInQuad"
-              >
-                <img
-                  src="/images/home_5/banner2.png"
-                  className="banner-img-2"
-                  alt="Banner "
-                />
-              </Parallax>
-              <Parallax
-                translateX={["-30px", "30px"]}
-                translateY={["0px", "0px"]}
-                rotateY={[0, 0]}
-                easing="easeInQuad"
-              >
-                <img
-                  src="/images/home_5/banner3.png"
-                  className="banner-img-3"
-                  alt="Banner "
-                />
-              </Parallax>
+              <img
+                ref={shape5Parallax.ref}
+                className="banner-img-2 layer"
+                src="/images/home_5/banner2.png"
+                alt="Banner "
+              />
+              <img
+                ref={shape6Parallax.ref}
+                className="banner-img-3 layer"
+                src="/images/home_5/banner3.png"
+                alt="Banner "
+              />
             </div>
           </div>
         </div>
