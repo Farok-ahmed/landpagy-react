@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function ProductFeature() {
   return (
@@ -75,9 +76,9 @@ export default function ProductFeature() {
                       </li>
                     </ul>
                   </div>
-                  <a href="/" className="btn btn-red">
+                  <Link to="/" className="btn btn-red">
                     Get Our POS
-                  </a>
+                  </Link>
                 </div>
                 <div className="produ">
                   <img src="/images/home_3/all-in-app.png" alt="" />
@@ -110,9 +111,9 @@ export default function ProductFeature() {
                       <p>Will keep your POS software up to date.</p>
                     </div>
                   </div>
-                  <a href="/" className="btn btn-red">
+                  <Link to="/" className="btn btn-red">
                     Start Selling
-                  </a>
+                  </Link>
                 </div>
                 <div className="product-hero-box-2">
                   <img src=".//images/home_6/fea-images2.svg" alt="" />

@@ -138,7 +138,7 @@ export default function AboutHistory() {
                     Lorem ipsum, or lipsum as it is sometimes is dummy text used
                     in laying out printed graphic or web designs.
                   </p>
-                  <span className="date"> 2021 </span>
+                  <span className="date"> 2026 </span>
                 </div>
               </div>
               <div className="history-item">

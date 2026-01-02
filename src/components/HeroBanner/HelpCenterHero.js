@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function HelpCenterHero() {
@@ -20,13 +21,13 @@ export default function HelpCenterHero() {
               <ul className="popular-article">
                 <li className="mr-1">Popular help articles:</li>
                 <li>
-                  <a href="/">Create Lands,</a>
+                  <Link to="/">Create Lands,</Link>
                 </li>
                 <li>
-                  <a href="/">Understand tasks,</a>
+                  <Link to="/">Understand tasks,</Link>
                 </li>
                 <li>
-                  <a href="/">Troubleshoot error codes</a>
+                  <Link to="/">Troubleshoot error codes</Link>
                 </li>
               </ul>
             </div>

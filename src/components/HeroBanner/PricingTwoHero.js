@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React, { useState } from "react";
 
 export default function PricingTwoHero() {
@@ -94,9 +95,9 @@ export default function PricingTwoHero() {
                 <p className="price-format">for the first year</p>
               </div>
 
-              <a href="/" className="subscribe-btn">
+              <Link to="/" className="subscribe-btn">
                 Subscribe Now
-              </a>
+              </Link>
               <p className="price-note">
                 Plus applicable sales tax. See subscription details below.*
               </p>

@@ -12,24 +12,24 @@ export default function SocialLinks() {
           <div className="col-12">
             <ul className="text-center social-links mb-120">
               <li>
-                <a href="/">
+                <Link to="/">
                   <i className="fab fa-facebook-f"></i>Facebook
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/">
+                <Link to="/">
                   <i className="fab fa-twitter"></i>Twitter
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/">
+                <Link to="/">
                   <i className="fab fa-linkedin-in"></i>Linkedin
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/">
+                <Link to="/">
                   <i className="fab fa-instagram"></i>Instagram
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

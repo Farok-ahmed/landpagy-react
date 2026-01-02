@@ -1,19 +1,24 @@
 import React from "react";
 
 export default function ContactWidgets() {
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    // Handle form submission logic here
+  };
+
   return (
     <section className="contact-area section-padding-xl">
       <div className="container">
         <div className="row">
           <div className="col-sm-6 col-lg-4">
             <div className="contact-info">
-              <img src="/images/icon/icon-9.svg" alt="" />
+              <img src="/images/icon/icon-9.svg" alt="Location pin icon" />
               <h4>102 street 1234 Don</h4>
             </div>
           </div>
           <div className="col-sm-6 col-lg-4">
             <div className="contact-info">
-              <img src="/images/icon/icon-10.svg" alt="" />
+              <img src="/images/icon/icon-10.svg" alt="Phone icon" />
               <h4>
                 <a href="tel:+0123-4567 89">+0123-4567 89</a>
               </h4>
@@ -21,7 +26,7 @@ export default function ContactWidgets() {
           </div>
           <div className="mx-auto col-sm-6 col-lg-4">
             <div className="contact-info">
-              <img src="/images/icon/icon-11.svg" alt="" />
+              <img src="/images/icon/icon-11.svg" alt="Email icon" />
               <h4>
                 <a href="mailto:landpagy@email.com">landpagy@email.com</a>
               </h4>
@@ -31,7 +36,7 @@ export default function ContactWidgets() {
         <div className="row">
           <div className="col-12">
             <div className="contact-form">
-              <form>
+              <form onSubmit={handleSubmit}>
                 <div className="row">
                   <div className="col-lg-6">
                     <div className="contact-form-select">
@@ -39,30 +44,34 @@ export default function ContactWidgets() {
                       <select
                         id="topic"
                         className="nice-select-common select-topic"
+                        aria-label="Select a topic"
                       >
                         <option data-display="Please select a topic">
                           Please select a topic
                         </option>
-                        <option value="1">select a topic</option>
+                        <option value="1">General Inquiry</option>
+                        <option value="2">Support</option>
+                        <option value="3">Sales</option>
                       </select>
                     </div>
                     <div className="contact-form-name">
                       <label htmlFor="name" className="mt-4">
                         Your Name
                       </label>
-                      <input type="text" id="name" placeholder="Damo User|" />
+                      <input type="text" id="name" placeholder="John Doe" aria-required="true" />
                     </div>
                     <div className="contact-form-email">
                       <label htmlFor="email">Email</label>
                       <input
-                        type="text"
+                        type="email"
                         id="email"
-                        placeholder="Enter your email to book demo"
+                        placeholder="Enter your email address"
+                        aria-required="true"
                       />
                     </div>
                     <div className="contact-form-name">
                       <label htmlFor="phone">Phone</label>
-                      <input type="text" id="phone" placeholder="+01" />
+                      <input type="tel" id="phone" placeholder="+01 234 567 890" />
                     </div>
                   </div>
                   <div className="col-lg-6">
@@ -71,14 +80,15 @@ export default function ContactWidgets() {
                       <textarea
                         id="textarea"
                         placeholder="Type your message...."
+                        aria-required="true"
                       ></textarea>
                     </div>
                   </div>
                   <div className="col-12">
                     <div className="contact-form-button">
-                      <a href="/" className="btn btn-red">
+                      <button type="submit" className="btn btn-red">
                         Book A Demo
-                      </a>
+                      </button>
                     </div>
                   </div>
                 </div>

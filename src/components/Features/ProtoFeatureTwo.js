@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function ProtoFeatureTwo() {
@@ -19,9 +20,9 @@ export default function ProtoFeatureTwo() {
                 high-fidelity mockup. Test different styles instantly with the
                 power
               </p>
-              <a href="/" className="btn btn-yellow">
+              <Link to="/" className="btn btn-yellow">
                 Explore Wireframe
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-xl-5 col-lg-6">
@@ -81,9 +82,9 @@ export default function ProtoFeatureTwo() {
                 and paper, Uizard can automatically transform them into
                 customizable screens for your project.
               </p>
-              <a href="/" className="btn btn-yellow">
+              <Link to="/" className="btn btn-yellow">
                 Create Prototype
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -98,9 +99,9 @@ export default function ProtoFeatureTwo() {
                 share a link to your project and start designing interactive
                 prototypes collaboratively straight from your web browser.
               </p>
-              <a href="/" className="btn btn-yellow">
+              <Link to="/" className="btn btn-yellow">
                 Collaborate Now
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-lg-6">

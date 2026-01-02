@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 import Slider from "react-slick";
 const SlickBtnPrev = ({ currentSlide, slideCount, children, ...props }) => (
@@ -66,97 +67,97 @@ export default function BlogSlider() {
           <div>
             <div className="single-blog">
               <h3 className="item-title">
-                <a href="/">Designed for your safety.</a>
+                <Link to="/">Designed for your safety.</Link>
               </h3>
               <p className="item-text">
                 Your security and privacy are at the heart of what we do. Learn
                 how Android protects you at every turn.
               </p>
-              <a href="/" className="item-btn">
+              <Link to="/" className="item-btn">
                 Read the full article
                 <img
                   className="icon"
                   src="/images/home_10/shapes/up-right.svg"
                   alt="Icon"
                 />
-              </a>
+              </Link>
             </div>
           </div>
           <div>
             <div className="single-blog">
               <h3 className="item-title">
-                <a href="/">Designed for your safety.</a>
+                <Link to="/">Designed for your safety.</Link>
               </h3>
               <p className="item-text">
                 Your security and privacy are at the heart of what we do. Learn
                 how Android protects you at every turn.
               </p>
-              <a href="/" className="item-btn">
+              <Link to="/" className="item-btn">
                 Read the full article
                 <img
                   className="icon"
                   src="/images/home_10/shapes/up-right.svg"
                   alt="Icon"
                 />
-              </a>
+              </Link>
             </div>
           </div>
           <div>
             <div className="single-blog">
               <h3 className="item-title">
-                <a href="/">Designed for your safety.</a>
+                <Link to="/">Designed for your safety.</Link>
               </h3>
               <p className="item-text">
                 Your security and privacy are at the heart of what we do. Learn
                 how Android protects you at every turn.
               </p>
-              <a href="/" className="item-btn">
+              <Link to="/" className="item-btn">
                 Read the full article
                 <img
                   className="icon"
                   src="/images/home_10/shapes/up-right.svg"
                   alt="Icon"
                 />
-              </a>
+              </Link>
             </div>
           </div>
           <div>
             <div className="single-blog">
               <h3 className="item-title">
-                <a href="/">Designed for your safety.</a>
+                <Link to="/">Designed for your safety.</Link>
               </h3>
               <p className="item-text">
                 Your security and privacy are at the heart of what we do. Learn
                 how Android protects you at every turn.
               </p>
-              <a href="/" className="item-btn">
+              <Link to="/" className="item-btn">
                 Read the full article
                 <img
                   className="icon"
                   src="/images/home_10/shapes/up-right.svg"
                   alt="Icon"
                 />
-              </a>
+              </Link>
             </div>
           </div>
 
           <div>
             <div className="single-blog">
               <h3 className="item-title">
-                <a href="/">Designed for your safety.</a>
+                <Link to="/">Designed for your safety.</Link>
               </h3>
               <p className="item-text">
                 Your security and privacy are at the heart of what we do. Learn
                 how Android protects you at every turn.
               </p>
-              <a href="/" className="item-btn">
+              <Link to="/" className="item-btn">
                 Read the full article
                 <img
                   className="icon"
                   src="/images/home_10/shapes/up-right.svg"
                   alt="Icon"
                 />
-              </a>
+              </Link>
             </div>
           </div>
         </Slider>

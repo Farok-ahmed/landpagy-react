@@ -1,4 +1,5 @@
 import React, { useEffect } from "react";
+import { Link } from "react-router-dom";
 import { SwiperSlide, Swiper } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import GLightbox from "glightbox";
@@ -93,9 +94,9 @@ export default function TestimonialHRM() {
                         className="author-logo"
                       />
                     </div>
-                    <a className="check-more" href="/">
+                    <Link className="check-more" to="/">
                       Check more collaboration in 2021
-                    </a>
+                    </Link>
                   </div>
                 </SwiperSlide>
 
@@ -118,9 +119,9 @@ export default function TestimonialHRM() {
                         className="author-logo"
                       />
                     </div>
-                    <a className="check-more" href="/">
+                    <Link className="check-more" to="/">
                       Check more collaboration in 2021
-                    </a>
+                    </Link>
                   </div>
                 </SwiperSlide>
 
@@ -143,9 +144,9 @@ export default function TestimonialHRM() {
                         className="author-logo"
                       />
                     </div>
-                    <a className="check-more" href="/">
+                    <Link className="check-more" to="/">
                       Check more collaboration in 2021
-                    </a>
+                    </Link>
                   </div>
                 </SwiperSlide>
               </Swiper>

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function PriceOneWithBg() {
@@ -67,9 +68,9 @@ export default function PriceOneWithBg() {
                     <div className="pack-feature">
                       Up to 10 user+ $3 per user
                     </div>
-                    <a href="/" className="btn">
+                    <Link to="/" className="btn">
                       Buy Plan
-                    </a>
+                    </Link>
                   </div>
                 </div>
                 <div className="col-xl-4 col-md-6">
@@ -84,9 +85,9 @@ export default function PriceOneWithBg() {
                     <div className="pack-feature">
                       Up to 10 user+ $3 per user
                     </div>
-                    <a href="/" className="btn">
+                    <Link to="/" className="btn">
                       Buy Plan
-                    </a>
+                    </Link>
                   </div>
                 </div>
                 <div className="mx-auto col-xl-4 col-md-6">
@@ -104,9 +105,9 @@ export default function PriceOneWithBg() {
                     <div className="pack-feature">
                       Up to 10 user+ $3 per user
                     </div>
-                    <a href="/" className="btn">
+                    <Link to="/" className="btn">
                       Buy Plan
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -127,9 +128,9 @@ export default function PriceOneWithBg() {
                     <div className="pack-feature">
                       Up to 10 user+ $3 per user
                     </div>
-                    <a href="/" className="btn">
+                    <Link to="/" className="btn">
                       Buy Plan
-                    </a>
+                    </Link>
                   </div>
                 </div>
                 <div className="col-xl-4 col-md-6">
@@ -141,9 +142,9 @@ export default function PriceOneWithBg() {
                     <div className="pack-feature">
                       Up to 10 user+ $3 per user
                     </div>
-                    <a href="/" className="btn">
+                    <Link to="/" className="btn">
                       Buy Plan
-                    </a>
+                    </Link>
                   </div>
                 </div>
                 <div className="mx-auto col-xl-4 col-md-6">
@@ -158,9 +159,9 @@ export default function PriceOneWithBg() {
                     <div className="pack-feature">
                       Up to 10 user+ $3 per user
                     </div>
-                    <a href="/" className="btn">
+                    <Link to="/" className="btn">
                       Buy Plan
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>

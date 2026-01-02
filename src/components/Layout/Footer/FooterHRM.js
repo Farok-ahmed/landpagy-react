@@ -1,14 +1,15 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function FooterHRM() {
   return (
     <footer className="footer-hrm footer-software bg-merino">
       <div className="bg-shapes">
         <div className="shapes">
-          <img src="/images/home_4/footer-shape.svg" alt="Shape" />
+          <img src="/images/home_4/footer-shape.svg" alt="Decorative footer background" />
         </div>
         <div className="shapes">
-          <img src="/images/home_4/banner-shape-4.svg" alt="Shape" />
+          <img src="/images/home_4/banner-shape-4.svg" alt="Decorative background element" />
         </div>
       </div>
       <div className="footer-top">
@@ -24,19 +25,19 @@ export default function FooterHRM() {
                     <h4>Company</h4>
                     <ul>
                       <li>
-                        <a href="/">About</a>
+                        <Link to="/about-one">About</Link>
                       </li>
                       <li>
-                        <a href="/">Careers</a>
+                        <Link to="/career">Careers</Link>
                       </li>
                       <li>
-                        <a href="/">Contact</a>
+                        <Link to="/contact-one">Contact</Link>
                       </li>
                       <li>
-                        <a href="/">Blog</a>
+                        <Link to="/blog">Blog</Link>
                       </li>
                       <li>
-                        <a href="/">Support</a>
+                        <Link to="/home-help-center">Support</Link>
                       </li>
                     </ul>
                   </div>
@@ -46,22 +47,22 @@ export default function FooterHRM() {
                   data-wow-delay="0.2s"
                 >
                   <div className="footer-menu">
-                    <h4>Useful inks</h4>
+                    <h4>Useful Links</h4>
                     <ul>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/features">Design</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/integrations">Social media</Link>
                       </li>
                       <li>
-                        <a href="/">Develop</a>
+                        <Link to="/services">Develop</Link>
                       </li>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/product">Product</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/pricing-table-one">Pricing</Link>
                       </li>
                     </ul>
                   </div>
@@ -74,16 +75,16 @@ export default function FooterHRM() {
                     <h4>Products</h4>
                     <ul>
                       <li>
-                        <a href="/">Scheduling</a>
+                        <Link to="/product">Scheduling</Link>
                       </li>
                       <li>
-                        <a href="/">Employee</a>
+                        <Link to="/product">Employee</Link>
                       </li>
                       <li>
-                        <a href="/">Team Messaging</a>
+                        <Link to="/product">Team Messaging</Link>
                       </li>
                       <li>
-                        <a href="/">Digital Timesheets</a>
+                        <Link to="/product">Digital Timesheets</Link>
                       </li>
                     </ul>
                   </div>
@@ -98,14 +99,15 @@ export default function FooterHRM() {
                       Sign up and receive the latest tips via email.
                     </p>
                     <div className="newsletter-box mt-25">
-                      <p className="hrm-email">Write you email*</p>
-                      <form action="#">
+                      <p className="hrm-email">Write your email*</p>
+                      <form onSubmit={(e) => e.preventDefault()}>
                         <div className="form-group mb-10">
                           <i className="icon_mail_alt"></i>
                           <input
-                            type="text"
+                            type="email"
                             className="form-control hrm-input"
                             placeholder="Your email:"
+                            aria-label="Email for newsletter"
                           />
                         </div>
                         <button type="submit" className="btn btn-red">
@@ -126,27 +128,27 @@ export default function FooterHRM() {
             <div className="col-lg-3 text-sm-center text-md-start">
               <ul>
                 <li>
-                  <a href="/">
+                  <Link to="/">
                     <img
                       className="d-md-block d-sm-inline-block"
-                      src=".//images/logo.svg"
-                      alt="Footer Logo"
+                      src="/images/logo.svg"
+                      alt="Landpagy Footer Logo"
                     />
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>
             <div className="col-lg-6">
               <div className="footer-bottom-menu">
-                <ul className="">
+                <ul>
                   <li>
-                    <a href="/">Terms & Conditions</a>
+                    <Link to="/terms">Terms & Conditions</Link>
                   </li>
                   <li>
-                    <a href="/">Privacy Policy</a>
+                    <Link to="/privacy">Privacy Policy</Link>
                   </li>
                   <li>
-                    <a href="/">Legal Notice</a>
+                    <Link to="/legal">Legal Notice</Link>
                   </li>
                 </ul>
               </div>
@@ -154,22 +156,22 @@ export default function FooterHRM() {
             <div className="col-lg-3">
               <ul className="social-link-bg-2">
                 <li>
-                  <a href="/">
+                  <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                     <i className="fab fa-facebook-f"></i>
                   </a>
                 </li>
                 <li>
-                  <a href="/">
+                  <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
                     <i className="fab fa-twitter"></i>
                   </a>
                 </li>
                 <li>
-                  <a href="/">
+                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                     <i className="fab fa-linkedin-in"></i>
                   </a>
                 </li>
                 <li>
-                  <a href="/">
+                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                     <i className="fab fa-instagram"></i>
                   </a>
                 </li>

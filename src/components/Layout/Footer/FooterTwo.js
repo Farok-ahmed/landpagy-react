@@ -1,6 +1,9 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function FooterTwo() {
+  const currentYear = new Date().getFullYear();
+  
   return (
     <footer className="footer-software bg-linen pt-120">
       <div className="footer-top">
@@ -11,27 +14,27 @@ export default function FooterTwo() {
                 <img
                   className="footer-logo mb-20"
                   src="/images/logo.svg"
-                  alt="Footer Logo"
+                  alt="Landpagy Footer Logo"
                 />
                 <p>The Most Trusted Online Course Platform for WordPress.</p>
                 <ul className="social-link-bg-2 mt-30">
                   <li>
-                    <a href="/">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                       <i className="fab fa-facebook-f"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="/">
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
                       <i className="fab fa-twitter"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="/">
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                       <i className="fab fa-linkedin-in"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="/">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                       <i className="fab fa-instagram"></i>
                     </a>
                   </li>
@@ -48,16 +51,16 @@ export default function FooterTwo() {
                     <h4>Features</h4>
                     <ul>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/features">Design</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/features">Social media</Link>
                       </li>
                       <li>
-                        <a href="/">Develop</a>
+                        <Link to="/features">Develop</Link>
                       </li>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/integrations">Integrations</Link>
                       </li>
                     </ul>
                   </div>
@@ -70,19 +73,19 @@ export default function FooterTwo() {
                     <h4>Support</h4>
                     <ul>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/home-help-center">Help Center</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/faqs">FAQs</Link>
                       </li>
                       <li>
-                        <a href="/">Develop</a>
+                        <Link to="/contact-one">Contact</Link>
                       </li>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/home-help-center">Documentation</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/home-help-center">Community</Link>
                       </li>
                     </ul>
                   </div>
@@ -92,8 +95,8 @@ export default function FooterTwo() {
                     className="footer-menu wow fadeInUp"
                     data-wow-delay="0.5s"
                   >
-                    <h4>location</h4>
-                    <img src="/images/footer/map.png" alt="map" />
+                    <h4>Location</h4>
+                    <img src="/images/footer/map.png" alt="Office Location Map" />
                   </div>
                 </div>
               </div>
@@ -108,7 +111,7 @@ export default function FooterTwo() {
               <ul>
                 <li>
                   <span className="copyright px-0">
-                    Copyright 2021, All Rights Reserved
+                    Copyright {currentYear}, All Rights Reserved
                   </span>
                 </li>
               </ul>
@@ -117,13 +120,13 @@ export default function FooterTwo() {
               <div className="footer-bottom-menu">
                 <ul className="justify-content-lg-end">
                   <li>
-                    <a href="/">Terms & Conditions</a>
+                    <Link to="/terms">Terms & Conditions</Link>
                   </li>
                   <li>
-                    <a href="/">Privacy Policy</a>
+                    <Link to="/privacy">Privacy Policy</Link>
                   </li>
                   <li>
-                    <a href="/">Legal Notice</a>
+                    <Link to="/legal">Legal Notice</Link>
                   </li>
                 </ul>
               </div>

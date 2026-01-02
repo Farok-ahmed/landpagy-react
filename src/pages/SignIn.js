@@ -42,13 +42,13 @@ export default function SignIn() {
           <div className="sign-up-box">
             <div className="bg-shapes">
               <div className="shape">
-                <img src="/images/signup/shape2.svg" alt="Shape" />
+                <img src="/images/signup/shape2.svg" alt="Decorative background element" />
               </div>
               <div className="shape layer" ref={parallaxOne.ref}>
-                <img src="/images/signup/shape3.svg" alt="Shape" />
+                <img src="/images/signup/shape3.svg" alt="Decorative background element" />
               </div>
               <div className="shape">
-                <img src="/images/signup/shape4.svg" alt="Shape" />
+                <img src="/images/signup/shape4.svg" alt="Decorative background element" />
               </div>
             </div>
             <div className="row">
@@ -72,7 +72,7 @@ export default function SignIn() {
                     ref={shape4Parallax.ref}
                   ></div>
                   <div className="shapes">
-                    <img src="/images/signup/shape1.svg" alt="Shape" />
+                    <img src="/images/signup/shape1.svg" alt="User interface illustration" />
                   </div>
                 </div>
               </div>
@@ -84,23 +84,23 @@ export default function SignIn() {
 
                     <ul className="create-with-list mt-45 mb-35">
                       <li>
-                        <a href="/">
-                          <img src="/images/signup/icon1.svg" alt="Icon" />
+                        <a href="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Sign in with Google">
+                          <img src="/images/signup/icon1.svg" alt="Google sign in" />
                         </a>
                       </li>
                       <li>
-                        <a href="/">
-                          <img src="/images/signup/icon2.svg" alt="Icon" />
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Sign in with Facebook">
+                          <img src="/images/signup/icon2.svg" alt="Facebook sign in" />
                         </a>
                       </li>
                       <li>
-                        <a href="/">
-                          <img src="/images/signup/icon3.svg" alt="Icon" />
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Sign in with Twitter">
+                          <img src="/images/signup/icon3.svg" alt="Twitter sign in" />
                         </a>
                       </li>
                       <li>
-                        <a href="/">
-                          <img src="/images/signup/icon4.svg" alt="Icon" />
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Sign in with LinkedIn">
+                          <img src="/images/signup/icon4.svg" alt="LinkedIn sign in" />
                         </a>
                       </li>
                     </ul>
@@ -127,9 +127,9 @@ export default function SignIn() {
                         </label>
                       </div>
                       <div className="col-6">
-                        <a className="forgot-link float-end" href="/">
+                        <Link className="forgot-link float-end" to="/">
                           Forgot Password?
-                        </a>
+                        </Link>
                       </div>
                       <div className="col-md-12 mt-30">
                         <input

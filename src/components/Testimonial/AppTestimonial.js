@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import Slider from "react-slick";
 
 const clients = [
@@ -119,21 +120,21 @@ export default function AppTestimonial() {
                     <span className="role">{client.role}</span>
                   </div>
                   <div className="rating">
-                    <a href="/">
+                    <Link to="/">
                       <i className="icon_star"></i>
-                    </a>
-                    <a href="/">
+                    </Link>
+                    <Link to="/">
                       <i className="icon_star"></i>
-                    </a>
-                    <a href="/">
+                    </Link>
+                    <Link to="/">
                       <i className="icon_star"></i>
-                    </a>
-                    <a href="/">
+                    </Link>
+                    <Link to="/">
                       <i className="icon_star"></i>
-                    </a>
-                    <a href="/">
+                    </Link>
+                    <Link to="/">
                       <i className="icon_star"></i>
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { useParallax } from "react-scroll-parallax";
 
 export default function FooterPrototype() {
@@ -44,19 +45,19 @@ export default function FooterPrototype() {
                     <h4>Company</h4>
                     <ul>
                       <li>
-                        <a href="/">About</a>
+                        <Link to="/">About</Link>
                       </li>
                       <li>
-                        <a href="/">Careers</a>
+                        <Link to="/">Careers</Link>
                       </li>
                       <li>
-                        <a href="/">Contact</a>
+                        <Link to="/">Contact</Link>
                       </li>
                       <li>
-                        <a href="/">Blog</a>
+                        <Link to="/">Blog</Link>
                       </li>
                       <li>
-                        <a href="/">Support</a>
+                        <Link to="/">Support</Link>
                       </li>
                     </ul>
                   </div>
@@ -69,19 +70,19 @@ export default function FooterPrototype() {
                     <h4>Useful inks</h4>
                     <ul>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/">Design</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/">Social media</Link>
                       </li>
                       <li>
-                        <a href="/">Develop</a>
+                        <Link to="/">Develop</Link>
                       </li>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/">Design</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/">Social media</Link>
                       </li>
                     </ul>
                   </div>
@@ -94,16 +95,16 @@ export default function FooterPrototype() {
                     <h4>Products</h4>
                     <ul>
                       <li>
-                        <a href="/">Scheduling</a>
+                        <Link to="/">Scheduling</Link>
                       </li>
                       <li>
-                        <a href="/">Employee</a>
+                        <Link to="/">Employee</Link>
                       </li>
                       <li>
-                        <a href="/">Team Messaging</a>
+                        <Link to="/">Team Messaging</Link>
                       </li>
                       <li>
-                        <a href="/">Digital Timesheets</a>
+                        <Link to="/">Digital Timesheets</Link>
                       </li>
                     </ul>
                   </div>
@@ -146,13 +147,13 @@ export default function FooterPrototype() {
             <div className="col-lg-3 text-sm-center text-md-start">
               <ul>
                 <li>
-                  <a href="/">
+                  <Link to="/">
                     <img
                       className="d-md-block d-sm-inline-block"
                       src=".//images/logo-5.svg"
                       alt="Footer Logo"
                     />
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>
@@ -160,13 +161,13 @@ export default function FooterPrototype() {
               <div className="footer-bottom-menu">
                 <ul className="">
                   <li>
-                    <a href="/">Terms & Conditions</a>
+                    <Link to="/">Terms & Conditions</Link>
                   </li>
                   <li>
-                    <a href="/">Privacy Policy</a>
+                    <Link to="/">Privacy Policy</Link>
                   </li>
                   <li>
-                    <a href="/">Legal Notice</a>
+                    <Link to="/">Legal Notice</Link>
                   </li>
                 </ul>
               </div>
@@ -174,24 +175,24 @@ export default function FooterPrototype() {
             <div className="col-lg-3">
               <ul className="social-link-bg-2">
                 <li>
-                  <a href="/">
+                  <Link to="/">
                     <i className="fab fa-facebook-f"></i>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="/">
+                  <Link to="/">
                     <i className="fab fa-twitter"></i>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="/">
+                  <Link to="/">
                     <i className="fab fa-linkedin-in"></i>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="/">
+                  <Link to="/">
                     <i className="fab fa-instagram"></i>
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>

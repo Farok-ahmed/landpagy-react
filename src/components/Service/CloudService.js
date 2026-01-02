@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import CloudClient from "../Clients/CloudClient";
 
 export default function CloudService() {
@@ -78,19 +79,19 @@ export default function CloudService() {
                       Easy automated synchronization between your computer and
                       your Landpagy cloud. Available for Windows, Mac and Linux.
                     </p>
-                    <a className="btn-more" href="/">
+                    <Link className="btn-more" to="/">
                       {" "}
                       Learn more <i className="fas fa-arrow-right"></i>{" "}
-                    </a>
-                    <a className="btn-apple" href="/">
+                    </Link>
+                    <Link className="btn-apple" to="/">
                       <i className="fab fa-apple"></i>
-                    </a>
-                    <a className="btn-windows" href="/">
+                    </Link>
+                    <Link className="btn-windows" to="/">
                       <i className="fab fa-windows"></i>
-                    </a>
-                    <a className="btn-linux" href="/">
+                    </Link>
+                    <Link className="btn-linux" to="/">
                       <i className="fab fa-linux"></i>
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -117,19 +118,19 @@ export default function CloudService() {
                       Easy automated synchronization between your computer and
                       your Landpagy cloud. Available for Windows, Mac and Linux.
                     </p>
-                    <a className="btn-more" href="/">
+                    <Link className="btn-more" to="/">
                       {" "}
                       Learn more <i className="fas fa-arrow-right"></i>{" "}
-                    </a>
-                    <a className="btn-apple" href="/">
+                    </Link>
+                    <Link className="btn-apple" to="/">
                       <i className="fab fa-apple"></i>
-                    </a>
-                    <a className="btn-windows" href="/">
+                    </Link>
+                    <Link className="btn-windows" to="/">
                       <i className="fab fa-windows"></i>
-                    </a>
-                    <a className="btn-linux" href="/">
+                    </Link>
+                    <Link className="btn-linux" to="/">
                       <i className="fab fa-linux"></i>
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -156,19 +157,19 @@ export default function CloudService() {
                       Easy automated synchronization between your computer and
                       your Landpagy cloud. Available for Windows, Mac and Linux.
                     </p>
-                    <a className="btn-more" href="/">
+                    <Link className="btn-more" to="/">
                       {" "}
                       Learn more <i className="fas fa-arrow-right"></i>{" "}
-                    </a>
-                    <a className="btn-apple" href="/">
+                    </Link>
+                    <Link className="btn-apple" to="/">
                       <i className="fab fa-apple"></i>
-                    </a>
-                    <a className="btn-windows" href="/">
+                    </Link>
+                    <Link className="btn-windows" to="/">
                       <i className="fab fa-windows"></i>
-                    </a>
-                    <a className="btn-linux" href="/">
+                    </Link>
+                    <Link className="btn-linux" to="/">
                       <i className="fab fa-linux"></i>
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -195,19 +196,19 @@ export default function CloudService() {
                       Easy automated synchronization between your computer and
                       your Landpagy cloud. Available for Windows, Mac and Linux.
                     </p>
-                    <a className="btn-more" href="/">
+                    <Link className="btn-more" to="/">
                       {" "}
                       Learn more <i className="fas fa-arrow-right"></i>{" "}
-                    </a>
-                    <a className="btn-apple" href="/">
+                    </Link>
+                    <Link className="btn-apple" to="/">
                       <i className="fab fa-apple"></i>
-                    </a>
-                    <a className="btn-windows" href="/">
+                    </Link>
+                    <Link className="btn-windows" to="/">
                       <i className="fab fa-windows"></i>
-                    </a>
-                    <a className="btn-linux" href="/">
+                    </Link>
+                    <Link className="btn-linux" to="/">
                       <i className="fab fa-linux"></i>
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -234,19 +235,19 @@ export default function CloudService() {
                       Easy automated synchronization between your computer and
                       your Landpagy cloud. Available for Windows, Mac and Linux.
                     </p>
-                    <a className="btn-more" href="/">
+                    <Link className="btn-more" to="/">
                       {" "}
                       Learn more <i className="fas fa-arrow-right"></i>{" "}
-                    </a>
-                    <a className="btn-apple" href="/">
+                    </Link>
+                    <Link className="btn-apple" to="/">
                       <i className="fab fa-apple"></i>
-                    </a>
-                    <a className="btn-windows" href="/">
+                    </Link>
+                    <Link className="btn-windows" to="/">
                       <i className="fab fa-windows"></i>
-                    </a>
-                    <a className="btn-linux" href="/">
+                    </Link>
+                    <Link className="btn-linux" to="/">
                       <i className="fab fa-linux"></i>
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>

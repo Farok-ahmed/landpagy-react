@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function DownloadHRM() {
@@ -30,8 +31,7 @@ export default function DownloadHRM() {
           </div>
           <div className="col-md-4 col-lg-6">
             <div className="store-wrap text-md-end">
-              <a
-                href="/"
+              <Link to="/"
                 className="app-store-link wow fadeInLeft"
                 data-wow-delay="0.4s"
               >
@@ -39,9 +39,8 @@ export default function DownloadHRM() {
                 <p>
                   <span>GET IT ON</span>Google Play
                 </p>
-              </a>
-              <a
-                href="/"
+              </Link>
+              <Link to="/"
                 className="app-store-link ms-lg-4 ms-0 mt-lg-0 mt-3 wow fadeInRight"
                 data-wow-delay="0.4s"
               >
@@ -49,7 +48,7 @@ export default function DownloadHRM() {
                 <p>
                   <span>Available on the</span>Apple Store
                 </p>
-              </a>
+              </Link>
             </div>
           </div>
         </div>

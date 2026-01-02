@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback, useMemo } from "react";
+import { Link } from "react-router-dom";
 
 export default function CloudTestimonial() {
   const [activeTab, setActiveTab] = useState("user1");
@@ -113,14 +114,14 @@ export default function CloudTestimonial() {
               </span>{" "}
               Teams use Landpagy Business
             </h2>
-            <a href="/" className="testimonial-btn mb-70">
+            <Link to="/" className="testimonial-btn mb-70">
               Learn more about our customers{" "}
               <img
                 className="icon"
                 src="/images/home_9/shapes/right.svg"
                 alt="Icon"
               />
-            </a>
+            </Link>
           </div>
         </div>
 
@@ -132,9 +133,8 @@ export default function CloudTestimonial() {
               {users.slice(0, 4).map((user) => (
                 <button
                   key={user.id}
-                  className={`nav-link ${
-                    activeTab === user.id ? "active" : ""
-                  }`}
+                  className={`nav-link ${activeTab === user.id ? "active" : ""
+                    }`}
                   onClick={() => handleTabClick(user.id)}
                 >
                   <img
@@ -152,15 +152,14 @@ export default function CloudTestimonial() {
               {users.map((user) => (
                 <div
                   key={user.id}
-                  className={`tab-pane fade ${
-                    activeTab === user.id ? "show active" : ""
-                  }`}
+                  className={`tab-pane fade ${activeTab === user.id ? "show active" : ""
+                    }`}
                 >
                   <div className="user-content">
                     <div className="progress-bar-container">
                       <div
                         className="progress-bar"
-                        // Key changes on activeTab to restart animation
+                      // Key changes on activeTab to restart animation
                       ></div>
                     </div>
                     <div className="user-img">
@@ -186,9 +185,8 @@ export default function CloudTestimonial() {
               {users.slice(4).map((user) => (
                 <button
                   key={user.id}
-                  className={`nav-link ${
-                    activeTab === user.id ? "active" : ""
-                  }`}
+                  className={`nav-link ${activeTab === user.id ? "active" : ""
+                    }`}
                   onClick={() => handleTabClick(user.id)}
                 >
                   <img

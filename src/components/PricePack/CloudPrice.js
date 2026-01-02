@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 import { Parallax } from "react-scroll-parallax";
 
@@ -197,9 +198,9 @@ export default function CloudPrice() {
                     </div>
                     <div className="price">
                       <p className="type">$1.99/month</p>
-                      <a href="/" className="btn-purchase">
+                      <Link to="/" className="btn-purchase">
                         Purchase
-                      </a>
+                      </Link>
                     </div>
                   </div>
                   <div className="cloud-pricing-item">
@@ -215,9 +216,9 @@ export default function CloudPrice() {
                     </div>
                     <div className="price">
                       <p className="type">$4.99/month</p>
-                      <a href="/" className="btn-purchase">
+                      <Link to="/" className="btn-purchase">
                         Purchase
-                      </a>
+                      </Link>
                     </div>
                   </div>
                   <div className="cloud-pricing-item">
@@ -234,9 +235,9 @@ export default function CloudPrice() {
                     </div>
                     <div className="price">
                       <p className="type">$9.99/month</p>
-                      <a href="/" className="btn-purchase">
+                      <Link to="/" className="btn-purchase">
                         Purchase
-                      </a>
+                      </Link>
                     </div>
                   </div>
                 </div>
@@ -280,9 +281,9 @@ export default function CloudPrice() {
                     </div>
                     <div className="price">
                       <p className="type">$19.99/annual</p>
-                      <a href="/" className="btn-purchase">
+                      <Link to="/" className="btn-purchase">
                         Purchase
-                      </a>
+                      </Link>
                     </div>
                   </div>
                   <div className="cloud-pricing-item">
@@ -298,9 +299,9 @@ export default function CloudPrice() {
                     </div>
                     <div className="price">
                       <p className="type">$49.99/annual</p>
-                      <a href="/" className="btn-purchase">
+                      <Link to="/" className="btn-purchase">
                         Purchase
-                      </a>
+                      </Link>
                     </div>
                   </div>
                   <div className="cloud-pricing-item">
@@ -317,9 +318,9 @@ export default function CloudPrice() {
                     </div>
                     <div className="price">
                       <p className="type">$99.99/annual</p>
-                      <a href="/" className="btn-purchase">
+                      <Link to="/" className="btn-purchase">
                         Purchase
-                      </a>
+                      </Link>
                     </div>
                   </div>
                 </div>

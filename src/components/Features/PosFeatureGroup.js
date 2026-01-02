@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function PosFeatureGroup() {
@@ -23,9 +24,9 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="/" className="features-name">
+              <Link to="/" className="features-name">
                 Clothing store
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-md-6 col-lg-3">
@@ -35,9 +36,9 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="/" className="features-name">
+              <Link to="/" className="features-name">
                 Coffee shop
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-md-6 col-lg-3">
@@ -47,9 +48,9 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="/" className="features-name">
+              <Link to="/" className="features-name">
                 Furniture store
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-md-6 col-lg-3">
@@ -59,9 +60,9 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="/" className="features-name">
+              <Link to="/" className="features-name">
                 Jewelry store
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-md-6 col-lg-3">
@@ -71,9 +72,9 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="/" className="features-name">
+              <Link to="/" className="features-name">
                 Food truck
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-md-6 col-lg-3">
@@ -83,9 +84,9 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="/" className="features-name">
+              <Link to="/" className="features-name">
                 Gift store
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-md-6 col-lg-3">
@@ -95,9 +96,9 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="/" className="features-name">
+              <Link to="/" className="features-name">
                 Pet store
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-md-6 col-lg-3">
@@ -107,9 +108,9 @@ export default function PosFeatureGroup() {
                 alt=""
                 className="features-icon mx-auto mb-10"
               />
-              <a href="/" className="features-name">
+              <Link to="/" className="features-name">
                 Retail examples
-              </a>
+              </Link>
             </div>
           </div>
         </div>

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const ProtoFeatureTab = () => {
   return (
@@ -22,8 +23,8 @@ const ProtoFeatureTab = () => {
               className="features-list nav-tabs nav automated-tab2"
               role="tablist"
             >
-              <a
-                href="/"
+              <Link
+                to="/"
                 className="nav-link active"
                 aria-selected="true"
                 role="tab"
@@ -32,9 +33,9 @@ const ProtoFeatureTab = () => {
                 data-wow-delay="0.1s"
               >
                 <span className="circle"></span> Ideations
-              </a>
-              <a
-                href="/"
+              </Link>
+              <Link
+                to="/"
                 className="nav-link"
                 aria-selected="false"
                 role="tab"
@@ -43,9 +44,9 @@ const ProtoFeatureTab = () => {
                 data-wow-delay="0.3s"
               >
                 <span className="circle"></span> Import & Export
-              </a>
-              <a
-                href="/"
+              </Link>
+              <Link
+                to="/"
                 className="nav-link"
                 aria-selected="false"
                 role="tab"
@@ -54,9 +55,9 @@ const ProtoFeatureTab = () => {
                 data-wow-delay="0.5s"
               >
                 <span className="circle"></span> Visualize fast
-              </a>
-              <a
-                href="/"
+              </Link>
+              <Link
+                to="/"
                 className="nav-link"
                 aria-selected="false"
                 role="tab"
@@ -65,7 +66,7 @@ const ProtoFeatureTab = () => {
                 data-wow-delay="0.5s"
               >
                 <span className="circle"></span> User Testing
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-lg-7 ps-lg-0">

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function AppDownload() {
@@ -15,8 +16,7 @@ export default function AppDownload() {
               -tivity and boost your client relationship by managing your
               Customers, Finances, and Support right from your pocket.
             </p>
-            <a
-              href="/"
+            <Link to="/"
               className="app-store-link wow fadeInRight"
               data-wow-delay="0.4s"
             >
@@ -24,9 +24,8 @@ export default function AppDownload() {
               <p>
                 <span>Available on the</span>Apple Store
               </p>
-            </a>
-            <a
-              href="/"
+            </Link>
+            <Link to="/"
               className="app-store-link ml-25 wow fadeInLeft"
               data-wow-delay="0.4s"
             >
@@ -34,7 +33,7 @@ export default function AppDownload() {
               <p>
                 <span>Android App On</span>Google Play
               </p>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function PostTags() {
@@ -8,13 +9,13 @@ export default function PostTags() {
           <p>Tags :</p>
         </li>
         <li>
-          <a href="/">WordPress</a>
+          <Link to="/">WordPress</Link>
         </li>
         <li>
-          <a href="/">web design</a>
+          <Link to="/">web design</Link>
         </li>
         <li>
-          <a href="/">software</a>
+          <Link to="/">software</Link>
         </li>
       </ul>
     </div>

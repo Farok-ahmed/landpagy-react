@@ -1,6 +1,11 @@
 import React from "react";
 
 export default function HeroBannerOne() {
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    // Handle form submission logic here
+  };
+
   return (
     <section className="banner-area">
       <div className="container">
@@ -17,6 +22,7 @@ export default function HeroBannerOne() {
                     viewBox="0 0 225 16"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
                   >
                     <path
                       d="M224.931 15.1987C151.063 1.40293 47.4825 6.23252 4.92601 10.3718L0.241161 6.21004C91.4615 -6.66766 188.043 6.83677 224.931 15.1987Z"
@@ -29,10 +35,11 @@ export default function HeroBannerOne() {
                 Diam et dolor interdum interdum faucibus et auctor. A lectus
                 tincidunt non molestie rhoncus at. Sed aliquam a neque.
               </p>
-              <form className="form-group">
+              <form className="form-group" onSubmit={handleSubmit}>
                 <input
                   type="email"
                   placeholder="Enter your email to book demo"
+                  aria-label="Email address for demo booking"
                 />
                 <button type="submit" className="btn btn-red">
                   Book A Demo
@@ -49,33 +56,33 @@ export default function HeroBannerOne() {
               <img
                 className="banner-shapes2 wow fadeInDown"
                 src="/images/shape/banner-shape2.svg"
-                alt="Shape "
+                alt="Decorative banner element"
               />
               <img
                 className="banner-shapes3 wow fadeInDownBig"
                 data-wow-duration="1.2s"
                 src="/images/shape/banner-shape3.svg"
-                alt="Shape "
+                alt="Decorative banner element"
               />
               <img
                 className="banner-shapes4 wow fadeInLeft"
                 src="/images/shape/banner-shape4.svg"
-                alt="Shape "
+                alt="Decorative banner element"
               />
               <img
                 className="banner-shapes5 wow fadeInRightBig"
                 src="/images/shape/banner-shape5.svg"
-                alt="Shape "
+                alt="Decorative banner element"
               />
               <img
                 className="banner-shapes6 wow fadeInDown"
                 src="/images/shape/banner-shape2.svg"
-                alt="Shape "
+                alt="Decorative banner element"
               />
               <img
                 className="banner-shapes7 wow fadeInRightBig"
                 src="/images/shape/banner-shape6.svg"
-                alt="Shape "
+                alt="Decorative banner element"
               />
             </div>
           </div>

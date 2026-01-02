@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function ContactTwoFormTab() {
@@ -126,9 +127,9 @@ export default function ContactTwoFormTab() {
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
-                        <a href="/" className="btn btn-red">
+                        <Link to="/" className="btn btn-red">
                           Send Message
-                        </a>
+                        </Link>
                       </div>
                     </form>
                   </div>
@@ -169,9 +170,9 @@ export default function ContactTwoFormTab() {
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
-                        <a href="/" className="btn btn-red">
+                        <Link to="/" className="btn btn-red">
                           Send Message
-                        </a>
+                        </Link>
                       </div>
                     </form>
                   </div>
@@ -212,9 +213,9 @@ export default function ContactTwoFormTab() {
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
-                        <a href="/" className="btn btn-red">
+                        <Link to="/" className="btn btn-red">
                           Send Message
-                        </a>
+                        </Link>
                       </div>
                     </form>
                   </div>
@@ -255,9 +256,9 @@ export default function ContactTwoFormTab() {
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
-                        <a href="/" className="btn btn-red">
+                        <Link to="/" className="btn btn-red">
                           Send Message
-                        </a>
+                        </Link>
                       </div>
                     </form>
                   </div>
@@ -298,9 +299,9 @@ export default function ContactTwoFormTab() {
                         <textarea id="textarea" placeholder=""></textarea>
                       </div>
                       <div className="contact-form-button">
-                        <a href="/" className="btn btn-red">
+                        <Link to="/" className="btn btn-red">
                           Send Message
-                        </a>
+                        </Link>
                       </div>
                     </form>
                   </div>

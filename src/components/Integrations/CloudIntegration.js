@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function CloudIntegration() {
@@ -26,14 +27,14 @@ export default function CloudIntegration() {
               </span>{" "}
               with These Softwares
             </h2>
-            <a href="/" className="apps-btn mb-100">
+            <Link to="/" className="apps-btn mb-100">
               Learn more about Integration{" "}
               <img
                 className="icon"
                 src="/images/home_9/shapes/right.svg"
                 alt="Icon"
               />
-            </a>
+            </Link>
           </div>
         </div>
 

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function ProductIntegration() {
   return (
@@ -14,9 +15,9 @@ export default function ProductIntegration() {
               Expand your customer base by enabling new and emerging payment
               methods.
             </p>
-            <a href="/" className="btn btn-red">
+            <Link to="/" className="btn btn-red">
               Get a Quote
-            </a>
+            </Link>
           </div>
 
           <div className="product-integrations-cards">

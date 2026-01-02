@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function BillingCta() {
@@ -24,9 +25,9 @@ export default function BillingCta() {
             </p>
           </div>
           <div className="col-lg-6 wow fadeInRight" data-wow-delay="0.2s">
-            <a href="/" className="btn-black float-start float-lg-end">
+            <Link to="/" className="btn-black float-start float-lg-end">
               Get Start Free
-            </a>
+            </Link>
           </div>
         </div>
       </div>

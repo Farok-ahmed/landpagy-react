@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React, { useEffect } from "react";
 import GLightbox from "glightbox";
 
@@ -49,7 +50,7 @@ export default function HelpDoc() {
                 </div>
                 <div className="block-text">
                   <h4>
-                    <a href="/">How to getting started with Landpagy</a>
+                    <Link to="/">How to getting started with Landpagy</Link>
                   </h4>
                   <div className="meta-teg">
                     <span>product guide</span>
@@ -62,12 +63,12 @@ export default function HelpDoc() {
                 </div>
                 <div className="block-text">
                   <h4>
-                    <a href="/">How to use code and webhooks?</a>
+                    <Link to="/">How to use code and webhooks?</Link>
                   </h4>
                   <div className="meta-teg">
                     <span>Help doc</span>
                     <span>
-                      <a href="/">Create Lands</a>
+                      <Link to="/">Create Lands</Link>
                     </span>
                   </div>
                 </div>
@@ -78,14 +79,14 @@ export default function HelpDoc() {
                 </div>
                 <div className="block-text">
                   <h4>
-                    <a href="/">
+                    <Link to="/">
                       How do you Understand tasks at the same time?
-                    </a>
+                    </Link>
                   </h4>
                   <div className="meta-teg">
                     <span>Help doc</span>
                     <span>
-                      <a href="/">Manage Lands</a>
+                      <Link to="/">Manage Lands</Link>
                     </span>
                   </div>
                 </div>
@@ -96,14 +97,14 @@ export default function HelpDoc() {
                 </div>
                 <div className="block-text">
                   <h4>
-                    <a href="/">
+                    <Link to="/">
                       How do you identify key concepts in research?
-                    </a>
+                    </Link>
                   </h4>
                   <div className="meta-teg">
                     <span>Help doc</span>
                     <span>
-                      <a href="/">Create Lands</a>
+                      <Link to="/">Create Lands</Link>
                     </span>
                   </div>
                 </div>
@@ -114,12 +115,12 @@ export default function HelpDoc() {
                 </div>
                 <div className="block-text">
                   <h4>
-                    <a href="/">What is a lands management system?</a>
+                    <Link to="/">What is a lands management system?</Link>
                   </h4>
                   <div className="meta-teg">
                     <span>Help doc</span>
                     <span>
-                      <a href="/">Manage Lands</a>
+                      <Link to="/">Manage Lands</Link>
                     </span>
                   </div>
                 </div>
@@ -130,12 +131,12 @@ export default function HelpDoc() {
                 </div>
                 <div className="block-text">
                   <h4>
-                    <a href="/">How to getting started with Landpagy</a>
+                    <Link to="/">How to getting started with Landpagy</Link>
                   </h4>
                   <div className="meta-teg">
                     <span>Help doc</span>
                     <span>
-                      <a href="/">Account & Billing</a>
+                      <Link to="/">Account & Billing</Link>
                     </span>
                   </div>
                 </div>

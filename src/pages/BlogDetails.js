@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import HeaderOne from "../components/Layout/Header/HeaderOne";
 import BlogDetailsBreadcrumb from "../components/Blog/BlogDetailsBreadcrumb";
 import FooterOne from "../components/Layout/Footer/FooterOne";
@@ -40,8 +41,8 @@ export default function BlogDetails() {
                   <p className="widget-para">
                     Get the latest posts in your email
                   </p>
-                  <form className="form-group">
-                    <input type="email" placeholder="Enter your email" />
+                  <form className="form-group" onSubmit={(e) => e.preventDefault()}>
+                    <input type="email" placeholder="Enter your email" aria-label="Email address" />
                     <button type="submit" className="btn btn-red">
                       Subscribe
                     </button>
@@ -50,10 +51,10 @@ export default function BlogDetails() {
 
                 <div className="social-link-widget mb-55">
                   <div className="social-item">
-                    <a href="/">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
                       <img
                         src="/images/blog/facebook-icon.svg"
-                        alt="Facebook Icon"
+                        alt="Facebook social icon"
                         className="social-icon"
                       />
                       <h6 className="item-number">815.5K</h6>
@@ -61,10 +62,10 @@ export default function BlogDetails() {
                     </a>
                   </div>
                   <div className="social-item">
-                    <a href="/">
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Twitter">
                       <img
                         src="/images/blog/twitter-icon.svg"
-                        alt="Twitter Icon"
+                        alt="Twitter social icon"
                         className="social-icon"
                       />
                       <h6 className="item-number">107.2K</h6>
@@ -72,10 +73,10 @@ export default function BlogDetails() {
                     </a>
                   </div>
                   <div className="social-item">
-                    <a href="/">
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Subscribe on YouTube">
                       <img
                         src="/images/blog/youtube-icon.svg"
-                        alt="Youtube Icon"
+                        alt="YouTube social icon"
                         className="social-icon"
                       />
                       <h6 className="item-number">90.6K</h6>
@@ -88,39 +89,39 @@ export default function BlogDetails() {
                   <h4 className="widget-title">Categories</h4>
                   <ul className="list-unstyled categorie-list">
                     <li>
-                      <a href="/">
+                      <Link to="/blog-grid">
                         Development Tips <span>(10)</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="/">
+                      <Link to="/blog-grid">
                         Product Update <span>(9)</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="/">
+                      <Link to="/blog-grid">
                         Case Study <span>(12)</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="/">
+                      <Link to="/blog-grid">
                         Creative <span>(07)</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="/">
+                      <Link to="/blog-grid">
                         Inspiration <span>(06)</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="/">
+                      <Link to="/blog-grid">
                         Landpagy <span>(11)</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="/">
+                      <Link to="/blog-grid">
                         Lifestyle <span>(05)</span>
-                      </a>
+                      </Link>
                     </li>
                   </ul>
                 </div>
@@ -131,61 +132,61 @@ export default function BlogDetails() {
                   <h4 className="widget-title">Tags</h4>
                   <ul className="list-unstyled tag-list">
                     <li>
-                      <a href="/">WordPress</a>
+                      <Link to="/blog-grid">WordPress</Link>
                     </li>
                     <li>
-                      <a href="/">web design</a>
+                      <Link to="/blog-grid">web design</Link>
                     </li>
                     <li>
-                      <a href="/">ui/ux</a>
+                      <Link to="/blog-grid">ui/ux</Link>
                     </li>
                     <li>
-                      <a href="/">saas</a>
+                      <Link to="/blog-grid">saas</Link>
                     </li>
                     <li>
-                      <a href="/">software</a>
+                      <Link to="/blog-grid">software</Link>
                     </li>
                     <li>
-                      <a href="/">creative</a>
+                      <Link to="/blog-grid">creative</Link>
                     </li>
                     <li>
-                      <a href="/">product</a>
+                      <Link to="/blog-grid">product</Link>
                     </li>
                     <li>
-                      <a href="/">development</a>
+                      <Link to="/blog-grid">development</Link>
                     </li>
                     <li>
-                      <a href="/">design</a>
+                      <Link to="/blog-grid">design</Link>
                     </li>
                     <li>
-                      <a href="/">sequrity</a>
+                      <Link to="/blog-grid">security</Link>
                     </li>
                     <li>
-                      <a href="/">agency</a>
+                      <Link to="/blog-grid">agency</Link>
                     </li>
                   </ul>
                 </div>
 
                 <div className="instagram-widget">
-                  <h4 className="widget-title">Instragram</h4>
+                  <h4 className="widget-title">Instagram</h4>
                   <div className="instagram-items">
-                    <a href="/" className="instagram-item">
-                      <img src="/images/blog/insta1.png" alt="" />
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 1">
+                      <img src="/images/blog/insta1.png" alt="Instagram feed post 1" />
                     </a>
-                    <a href="/" className="instagram-item">
-                      <img src="/images/blog/insta2.png" alt="" />
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 2">
+                      <img src="/images/blog/insta2.png" alt="Instagram feed post 2" />
                     </a>
-                    <a href="/" className="instagram-item">
-                      <img src="/images/blog/insta3.png" alt="" />
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 3">
+                      <img src="/images/blog/insta3.png" alt="Instagram feed post 3" />
                     </a>
-                    <a href="/" className="instagram-item">
-                      <img src="/images/blog/insta4.png" alt="" />
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 4">
+                      <img src="/images/blog/insta4.png" alt="Instagram feed post 4" />
                     </a>
-                    <a href="/" className="instagram-item">
-                      <img src="/images/blog/insta5.png" alt="" />
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 5">
+                      <img src="/images/blog/insta5.png" alt="Instagram feed post 5" />
                     </a>
-                    <a href="/" className="instagram-item">
-                      <img src="/images/blog/insta6.png" alt="" />
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 6">
+                      <img src="/images/blog/insta6.png" alt="Instagram feed post 6" />
                     </a>
                   </div>
                 </div>

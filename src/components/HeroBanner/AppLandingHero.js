@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 import { Parallax } from "react-scroll-parallax";
 
@@ -159,14 +160,14 @@ export default function AppLandingHero() {
                 with me, gormless pukka are you taking the piss bum bag zonked
                 cup of char
               </p>
-              <a href="/" className="btn btn-red">
+              <Link to="/" className="btn btn-red">
                 Try for free
                 <img
                   className="icon"
                   src="/images/home_10/shapes/right.svg"
                   alt="Arrow"
                 />
-              </a>
+              </Link>
             </div>
           </div>
 

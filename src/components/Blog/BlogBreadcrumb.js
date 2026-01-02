@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 import { Parallax } from "react-scroll-parallax";
 
@@ -48,13 +49,13 @@ export default function BlogBreadcrumb() {
                 <span className="tags-label">Popular Categories:</span>
                 <ul className="list-unstyled">
                   <li>
-                    <a href="/">Development Tips</a>
+                    <Link to="/">Development Tips</Link>
                   </li>
                   <li>
-                    <a href="/">Product Update</a>
+                    <Link to="/">Product Update</Link>
                   </li>
                   <li>
-                    <a href="/">Case Study</a>
+                    <Link to="/">Case Study</Link>
                   </li>
                 </ul>
               </div>

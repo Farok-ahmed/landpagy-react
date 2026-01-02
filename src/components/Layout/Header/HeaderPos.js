@@ -77,15 +77,14 @@ export default function HeaderPos() {
                   {pagesLinks.pages.map((item, index) => (
                     <li
                       key={index}
-                      className={`nav-item ${
-                        item.submenu ? "dropdown submenu" : ""
-                      }`}
+                      className={`nav-item ${item.submenu ? "dropdown submenu" : ""
+                        }`}
                     >
                       {item.submenu ? (
                         <>
-                          <a href="/" className="nav-link">
+                          <Link to="/" className="nav-link">
                             {item.name}
-                          </a>
+                          </Link>
                           <i
                             className="arrow_carrot-right mobile_dropdown_icon"
                             aria-hidden="false"
@@ -122,9 +121,9 @@ export default function HeaderPos() {
                 <ul className="container dropdown-menu">
                   {elementsLinks.container.map((item, index) => (
                     <li key={index} className="nav-item">
-                      <a href="/" className="nav-link">
+                      <Link to="/" className="nav-link">
                         {item.name}
-                      </a>
+                      </Link>
                       <i
                         className="arrow_carrot-right mobile_dropdown_icon"
                         aria-hidden="false"
@@ -182,7 +181,7 @@ export default function HeaderPos() {
                 ></i>
                 <ul className="dropdown-menu">
                   <li className="nav-item">
-                    <Link href="/blog" className="nav-link">
+                    <Link to="/blog" className="nav-link">
                       Blog
                     </Link>
                   </li>

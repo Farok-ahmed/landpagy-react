@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 import { Parallax } from "react-scroll-parallax";
 
@@ -96,13 +97,12 @@ export default function HeroCloud() {
               <p className="offer-text wow fadeInDown" data-wow-delay="0.1s">
                 Sign up and get 10 GB for free, forever!
               </p>
-              <a
-                href="/"
+              <Link to="/"
                 className="btn btn-red wow fadeInDown"
                 data-wow-delay="0.1s"
               >
                 Start for free
-              </a>
+              </Link>
               <p className="meta-text wow fadeInDown" data-wow-delay="0.5s">
                 No billing information required
               </p>

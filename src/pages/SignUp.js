@@ -41,13 +41,13 @@ export default function SignUp() {
           <div className="sign-up-box">
             <div className="bg-shapes">
               <div className="shape">
-                <img src="/images/signup/shape2.svg" alt="Shape" />
+                <img src="/images/signup/shape2.svg" alt="Decorative background element" />
               </div>
               <div className="shape layer" ref={parallaxOne.ref}>
-                <img src="/images/signup/shape3.svg" alt="Shape" />
+                <img src="/images/signup/shape3.svg" alt="Decorative background element" />
               </div>
               <div className="shape">
-                <img src="/images/signup/shape4.svg" alt="Shape" />
+                <img src="/images/signup/shape4.svg" alt="Decorative background element" />
               </div>
             </div>
             <div className="row">
@@ -71,7 +71,7 @@ export default function SignUp() {
                     ref={shape4Parallax.ref}
                   ></div>
                   <div className="shapes">
-                    <img src="/images/signup/shape1.svg" alt="Shape" />
+                    <img src="/images/signup/shape1.svg" alt="User interface illustration" />
                   </div>
                 </div>
               </div>
@@ -86,23 +86,23 @@ export default function SignUp() {
 
                     <ul className="create-with-list mt-45 mb-35">
                       <li>
-                        <a href="/">
-                          <img src="/images/signup/icon1.svg" alt="Icon" />
+                        <a href="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Sign up with Google">
+                          <img src="/images/signup/icon1.svg" alt="Google sign up" />
                         </a>
                       </li>
                       <li>
-                        <a href="/">
-                          <img src="/images/signup/icon2.svg" alt="Icon" />
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Sign up with Facebook">
+                          <img src="/images/signup/icon2.svg" alt="Facebook sign up" />
                         </a>
                       </li>
                       <li>
-                        <a href="/">
-                          <img src="/images/signup/icon3.svg" alt="Icon" />
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Sign up with Twitter">
+                          <img src="/images/signup/icon3.svg" alt="Twitter sign up" />
                         </a>
                       </li>
                       <li>
-                        <a href="/">
-                          <img src="/images/signup/icon4.svg" alt="Icon" />
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Sign up with LinkedIn">
+                          <img src="/images/signup/icon4.svg" alt="LinkedIn sign up" />
                         </a>
                       </li>
                     </ul>
@@ -157,7 +157,7 @@ export default function SignUp() {
                         </p>
                         <p className="form-text mt-15">
                           By clicking “Sign up” you agree to our
-                          <a href="/">Terms of Service.</a>
+                          <Link to="/">Terms of Service.</Link>
                         </p>
                       </div>
                     </div>

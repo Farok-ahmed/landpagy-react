@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 import { useParallax } from "react-scroll-parallax";
 
@@ -39,13 +40,12 @@ export default function ProtoCta() {
             >
               Empower your entire team today
             </p>
-            <a
-              href="/"
+            <Link to="/"
               className="cta-btn btn-yellow wow fadeInRight"
               data-wow-delay="0.2s"
             >
               Try for free
-            </a>
+            </Link>
           </div>
         </div>
       </div>

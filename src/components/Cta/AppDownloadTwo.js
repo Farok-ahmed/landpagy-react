@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function AppDownloadTwo({ hasSpace }) {
@@ -15,8 +16,7 @@ export default function AppDownloadTwo({ hasSpace }) {
                 <h2 className="cta-title cloud-heading-2 mb-60">
                   Join the revolution. Download the app today!
                 </h2>
-                <a
-                  href="/"
+                <Link to="/"
                   className="app-store-link wow fadeInLeft"
                   data-wow-delay="0.4s"
                   style={{
@@ -29,9 +29,8 @@ export default function AppDownloadTwo({ hasSpace }) {
                   <p>
                     <span>GET IT ON</span>Google Play
                   </p>
-                </a>
-                <a
-                  href="/"
+                </Link>
+                <Link to="/"
                   className="app-store-link ml-25 wow fadeInRight"
                   style={{
                     visibility: "visible",
@@ -43,7 +42,7 @@ export default function AppDownloadTwo({ hasSpace }) {
                   <p>
                     <span>Available on the</span>Apple Store
                   </p>
-                </a>
+                </Link>
               </div>
             </div>
             <div className="col-lg-5">

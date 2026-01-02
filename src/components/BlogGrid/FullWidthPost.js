@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function FullWidthPost() {
@@ -15,22 +16,22 @@ export default function FullWidthPost() {
           <div className="col-lg-5 p-0">
             <div className="b_top_post_content">
               <div className="post_tag">
-                <a href="/">9 Min Read</a>
-                <a className="c_blue" href="/">
+                <Link to="/">9 Min Read</Link>
+                <Link className="c_blue" to="/">
                   WordPress
-                </a>
+                </Link>
               </div>
-              <a href="/">
+              <Link to="/">
                 <h3>10 WordPress Security Issues And How to Fix Them</h3>
-              </a>
+              </Link>
               <p>
                 Tinkety tonk old fruit bodge on your bike mate car boot my good
                 sir jolly good such a fibber up the kyver golly gosh David, naff
                 chap.!
               </p>
-              <a href="/" className="learn_btn">
+              <Link to="/" className="learn_btn">
                 Continue Reading<i className="arrow_right"></i>
-              </a>
+              </Link>
               <div className="media post_author">
                 <div className="round_img">
                   <img src="/images/blog_grid/ansley.jpg" alt="" />

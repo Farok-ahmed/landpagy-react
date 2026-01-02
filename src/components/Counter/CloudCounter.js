@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 import CountUp from "react-countup";
 
@@ -34,10 +35,10 @@ export default function CloudCounter() {
                 your data using one of the Internet’s most secure cloud and
                 communication providers.
               </p>
-              <a href="/" className="btn btn-red">
+              <Link to="/" className="btn btn-red">
                 {" "}
                 Create Account{" "}
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col-lg-6">

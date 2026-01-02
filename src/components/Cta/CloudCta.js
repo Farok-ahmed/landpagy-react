@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 import { Parallax } from "react-scroll-parallax";
 
@@ -85,9 +86,9 @@ export default function CloudCta() {
               </span>
               {""} with 10GB.
             </h2>
-            <a href="/" className="btn btn-red">
+            <Link to="/" className="btn btn-red">
               Get Started
-            </a>
+            </Link>
           </div>
         </div>
       </div>

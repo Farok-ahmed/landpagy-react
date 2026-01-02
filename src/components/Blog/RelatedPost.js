@@ -22,9 +22,9 @@ export default function RelatedPost() {
             </p>
             <div className="d-flex justify-content-between">
               <div className="post-author">
-                <a href="/" className="auth-name">
+                <Link to="/" className="auth-name">
                   <i className="far fa-user-circle"></i> Zain Siphron
-                </a>
+                </Link>
               </div>
               <div className="post-date">
                 <p>
@@ -39,9 +39,9 @@ export default function RelatedPost() {
         <div className="post-item">
           <img src="/images/blog/post3.jpg" alt="Blog Post" />
           <div className="post-content">
-            <a href="/" className="cate-btn">
+            <Link to="/" className="cate-btn">
               Case Study
-            </a>
+            </Link>
             <h4 className="post-title">
               <Link to="/blog-details">
                 How Ceros launched Sketch, Photoshop.
@@ -53,9 +53,9 @@ export default function RelatedPost() {
             </p>
             <div className="d-flex justify-content-between">
               <div className="post-author">
-                <a href="/" className="auth-name">
+                <Link to="/" className="auth-name">
                   <i className="far fa-user-circle"></i> Zain Siphron
-                </a>
+                </Link>
               </div>
               <div className="post-date">
                 <p>

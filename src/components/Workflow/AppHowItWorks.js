@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 const slides = [
   {
     id: 1,
@@ -21,14 +22,14 @@ const slides = [
       <>
         Setup your account and tell us a bit about your employment and salary so
         we can tell you how much of your wage you can access today
-        <a className="btn-more" href="/">
+        <Link className="btn-more" to="/">
           Learn more
           <img
             className="icon"
             src="/images/home_10/shapes/right.svg"
             alt="Arrow"
           />
-        </a>
+        </Link>
       </>
     ),
     imgSrc: "/images/home_10/works-img.png",
@@ -83,9 +84,8 @@ export default function AppHowItWorks() {
                 <div
                   key={slide.id}
                   id={`slideshow${slide.id}`}
-                  className={`app-how-item scroll_box ${
-                    activeSlide === slide.id ? "" : "scroll_disable"
-                  }`}
+                  className={`app-how-item scroll_box ${activeSlide === slide.id ? "" : "scroll_disable"
+                    }`}
                   onClick={() => setActiveSlide(slide.id)}
                 >
                   <p className="title">{slide.title}</p>
@@ -127,9 +127,8 @@ export default function AppHowItWorks() {
                 {slides.map((slide) => (
                   <span
                     key={slide.id}
-                    className={`pagination-bullet${slide.id} ${
-                      activeSlide === slide.id ? "active" : ""
-                    }`}
+                    className={`pagination-bullet${slide.id} ${activeSlide === slide.id ? "active" : ""
+                      }`}
                     onClick={() => setActiveSlide(slide.id)}
                   ></span>
                 ))}
@@ -190,14 +189,14 @@ export default function AppHowItWorks() {
                   Setup your account and tell us a bit about your employment and
                   salary so we can tell you how much of your wage you can access
                   today
-                  <a className="btn-more" href="/">
+                  <Link className="btn-more" to="/">
                     Learn more
                     <img
                       className="icon"
                       src="/images/home_10/shapes/right.svg"
                       alt="Arrow"
                     />
-                  </a>
+                  </Link>
                 </p>
                 <img
                   className="mt-30"

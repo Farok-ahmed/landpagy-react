@@ -2,11 +2,13 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 export default function FooterBilling() {
+  const currentYear = new Date().getFullYear();
+  
   return (
     <footer className="footer-billing bg-black-800">
       <img
         src="/images/home_8/shape/footer-shape.svg"
-        alt="Shape"
+        alt="Decorative footer background"
         className="shape"
       />
       <div className="footer-top pt-125 pb-125">
@@ -18,7 +20,7 @@ export default function FooterBilling() {
                 data-wow-delay="0.1s"
               >
                 <Link to="/" className="mb-10 footer-logo">
-                  <img src="/images/logo-2.png" alt="Logo" />
+                  <img src="/images/logo-2.png" alt="Landpagy Logo" />
                 </Link>
                 <p className="footer-text">
                   For details about managing Customers and billing accounts
@@ -34,19 +36,19 @@ export default function FooterBilling() {
                 <h4 className="widget-title">Company</h4>
                 <ul className="widget-link-list">
                   <li>
-                    <a href="/">About us</a>
+                    <Link to="/about-one">About us</Link>
                   </li>
                   <li>
-                    <a href="/">Contact us</a>
+                    <Link to="/contact-one">Contact us</Link>
                   </li>
                   <li>
-                    <a href="/">Plans</a>
+                    <Link to="/pricing-table-one">Plans</Link>
                   </li>
                   <li>
-                    <a href="/">Security</a>
+                    <Link to="/services">Security</Link>
                   </li>
                   <li>
-                    <a href="/">Features</a>
+                    <Link to="/features">Features</Link>
                   </li>
                 </ul>
               </div>
@@ -59,19 +61,19 @@ export default function FooterBilling() {
                 <h4 className="widget-title">Support</h4>
                 <ul className="widget-link-list">
                   <li>
-                    <a href="/">Help center</a>
+                    <Link to="/home-help-center">Help center</Link>
                   </li>
                   <li>
-                    <a href="/">Contact us</a>
+                    <Link to="/contact-one">Contact us</Link>
                   </li>
                   <li>
-                    <a href="/">Cookies</a>
+                    <Link to="/privacy">Cookies</Link>
                   </li>
                   <li>
-                    <a href="/">Privacy & terms</a>
+                    <Link to="/privacy">Privacy & terms</Link>
                   </li>
                   <li>
-                    <a href="/">Sitemap</a>
+                    <Link to="/">Sitemap</Link>
                   </li>
                 </ul>
               </div>
@@ -84,17 +86,17 @@ export default function FooterBilling() {
                 <h4 className="widget-title">Follow Us</h4>
                 <ul className="widget-social-list">
                   <li>
-                    <a href="/">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                       <i className="fab fa-facebook-f"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="/">
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
                       <i className="fab fa-twitter"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="/">
+                    <a href="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Google">
                       <i className="fab fa-google"></i>
                     </a>
                   </li>
@@ -115,7 +117,7 @@ export default function FooterBilling() {
               >
                 <form>
                   <i className="fas fa-globe-americas me-1 d-inline-block"></i>
-                  <select id="select-lang">
+                  <select id="select-lang" aria-label="Select language">
                     <option value="English">English (United States)</option>
                     <option value="Bangla">Bangla</option>
                     <option value="French">French</option>
@@ -129,7 +131,7 @@ export default function FooterBilling() {
                 className="copyright-text float-start float-md-end wow fadeInRight"
                 data-wow-delay="0.2s"
               >
-                &copy; 2021 Landpagy. All rights reserved.
+                &copy; {currentYear} Landpagy. All rights reserved.
               </p>
             </div>
           </div>

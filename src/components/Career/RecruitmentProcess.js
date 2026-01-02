@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function RecruitmentProcess() {
@@ -96,9 +97,9 @@ export default function RecruitmentProcess() {
                 You will be invited at our head office to take a skills and
                 knowledge assessment.
               </p>
-              <a href="/">
+              <Link to="/">
                 <span>Read more</span> <i className="arrow_right"></i>
-              </a>
+              </Link>
             </div>
           </div>
 
@@ -112,9 +113,9 @@ export default function RecruitmentProcess() {
                 Find the answers to frequently asked questions about working at
                 AfrAsia.
               </p>
-              <a href="/">
+              <Link to="/">
                 <span>Read more</span> <i className="arrow_right"></i>
-              </a>
+              </Link>
             </div>
           </div>
         </div>

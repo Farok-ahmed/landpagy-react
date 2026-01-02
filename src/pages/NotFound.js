@@ -7,28 +7,28 @@ export default function NotFound() {
       <section className="wrapper-404 pt-180 pb-140">
         <div className="bg-shapes">
           <div className="shape">
-            <img src="/images/404/shape1.svg" alt="Shape" />
+            <img src="/images/404/shape1.svg" alt="Decorative background element" />
           </div>
           <div className="shape">
-            <img src="/images/404/shape2.svg" alt="Shape" />
+            <img src="/images/404/shape2.svg" alt="Decorative background element" />
           </div>
           <div className="shape">
-            <img src="/images/404/shape3.svg" alt="Shape" />
+            <img src="/images/404/shape3.svg" alt="Decorative background element" />
           </div>
           <div className="shape">
-            <img src="/images/404/shape4.svg" alt="Shape" />
+            <img src="/images/404/shape4.svg" alt="Decorative background element" />
           </div>
           <div className="shape">
-            <img src="/images/404/shape5.svg" alt="Shape" />
+            <img src="/images/404/shape5.svg" alt="Decorative background element" />
           </div>
           <div className="shape">
-            <img src="/images/404/shape6.svg" alt="Shape" />
+            <img src="/images/404/shape6.svg" alt="Decorative background element" />
           </div>
           <div className="shape">
-            <img src="/images/404/shape7.svg" alt="Shape" />
+            <img src="/images/404/shape7.svg" alt="Decorative background element" />
           </div>
           <div className="shape">
-            <img src="/images/404/shape8.svg" alt="Shape" />
+            <img src="/images/404/shape8.svg" alt="Decorative background element" />
           </div>
         </div>
         <div className="container">
@@ -38,7 +38,7 @@ export default function NotFound() {
                 <img
                   className="mb-60 mx-auto"
                   src="/images/404/404.svg"
-                  alt="404"
+                  alt="404 Page Not Found Illustration"
                 />
                 <p className="text-404 mb-50">
                   We’re sorry the page you’re looking for seems lost in the

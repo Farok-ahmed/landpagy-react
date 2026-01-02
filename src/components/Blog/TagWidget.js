@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function TagWidget() {
@@ -6,37 +7,37 @@ export default function TagWidget() {
       <h4 className="widget-title">Tags</h4>
       <ul className="list-unstyled tag-list">
         <li>
-          <a href="/">WordPress</a>
+          <Link to="/">WordPress</Link>
         </li>
         <li>
-          <a href="/">web design</a>
+          <Link to="/">web design</Link>
         </li>
         <li>
-          <a href="/">ui/ux</a>
+          <Link to="/">ui/ux</Link>
         </li>
         <li>
-          <a href="/">saas</a>
+          <Link to="/">saas</Link>
         </li>
         <li>
-          <a href="/">software</a>
+          <Link to="/">software</Link>
         </li>
         <li>
-          <a href="/">creative</a>
+          <Link to="/">creative</Link>
         </li>
         <li>
-          <a href="/">product</a>
+          <Link to="/">product</Link>
         </li>
         <li>
-          <a href="/">development</a>
+          <Link to="/">development</Link>
         </li>
         <li>
-          <a href="/">design</a>
+          <Link to="/">design</Link>
         </li>
         <li>
-          <a href="/">sequrity</a>
+          <Link to="/">sequrity</Link>
         </li>
         <li>
-          <a href="/">agency</a>
+          <Link to="/">agency</Link>
         </li>
       </ul>
     </div>

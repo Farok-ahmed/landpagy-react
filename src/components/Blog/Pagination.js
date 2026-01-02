@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function Pagination() {
@@ -8,19 +9,19 @@ export default function Pagination() {
           <span className="page-link">1</span>
         </li>
         <li className="page-item">
-          <a className="page-link" href="/">
+          <Link className="page-link" to="/">
             2
-          </a>
+          </Link>
         </li>
         <li className="page-item">
-          <a className="page-link" href="/">
+          <Link className="page-link" to="/">
             3
-          </a>
+          </Link>
         </li>
         <li className="page-item">
-          <a className="page-link" href="/">
+          <Link className="page-link" to="/">
             <i className="fas fa-chevron-right"></i>
-          </a>
+          </Link>
         </li>
       </ul>
     </nav>

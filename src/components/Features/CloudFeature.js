@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function CloudFeature() {
@@ -42,7 +43,7 @@ export default function CloudFeature() {
                 className="shape"
               />
             </div>
-            <a href="/" className="features-btn">
+            <Link to="/" className="features-btn">
               {" "}
               Learn more{" "}
               <img
@@ -50,7 +51,7 @@ export default function CloudFeature() {
                 src="/images/home_9/shapes/right.svg"
                 alt="Icon"
               />{" "}
-            </a>
+            </Link>
           </div>
         </div>
       </div>

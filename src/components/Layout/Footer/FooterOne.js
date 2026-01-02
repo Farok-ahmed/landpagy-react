@@ -1,6 +1,9 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function FooterOne() {
+  const currentYear = new Date().getFullYear();
+  
   return (
     <footer className="bg-black footer-area">
       <div className="footer-top">
@@ -11,7 +14,7 @@ export default function FooterOne() {
                 <span>
                   The Most Trusted Online Course Platform for WordPress.
                 </span>
-                <img src="/images/logo-3.png" alt="Footer Logo" />
+                <img src="/images/logo-3.png" alt="Landpagy Footer Logo" />
               </div>
             </div>
             <div className="col-lg-8">
@@ -21,22 +24,22 @@ export default function FooterOne() {
                     <h4>Features</h4>
                     <ul>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/features">Design</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/features">Social media</Link>
                       </li>
                       <li>
-                        <a href="/">Develop</a>
+                        <Link to="/features">Develop</Link>
                       </li>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/integrations">Integrations</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/features">Analytics</Link>
                       </li>
                       <li>
-                        <a href="/">Develop</a>
+                        <Link to="/features">Automation</Link>
                       </li>
                     </ul>
                   </div>
@@ -46,22 +49,22 @@ export default function FooterOne() {
                     <h4>Company</h4>
                     <ul>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/about-one">About Us</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/career">Careers</Link>
                       </li>
                       <li>
-                        <a href="/">Develop</a>
+                        <Link to="/blog">Blog</Link>
                       </li>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/contact-one">Contact</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/services">Services</Link>
                       </li>
                       <li>
-                        <a href="/">Develop</a>
+                        <Link to="/product">Product</Link>
                       </li>
                     </ul>
                   </div>
@@ -71,22 +74,22 @@ export default function FooterOne() {
                     <h4>Support</h4>
                     <ul>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/home-help-center">Help Center</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/faqs">FAQs</Link>
                       </li>
                       <li>
-                        <a href="/">Develop</a>
+                        <Link to="/contact-one">Contact Support</Link>
                       </li>
                       <li>
-                        <a href="/">Design</a>
+                        <Link to="/home-help-center">Documentation</Link>
                       </li>
                       <li>
-                        <a href="/">Social media</a>
+                        <Link to="/home-help-center">Community</Link>
                       </li>
                       <li>
-                        <a href="/">Develop</a>
+                        <Link to="/home-help-center">Status</Link>
                       </li>
                     </ul>
                   </div>
@@ -102,11 +105,11 @@ export default function FooterOne() {
             <div className="col-lg-5">
               <ul>
                 <li>
-                  <img src="/images/logo-2.png" alt="Logo " />
+                  <img src="/images/logo-2.png" alt="Landpagy Logo" />
                 </li>
                 <li>
                   <span className="copyright">
-                    Copyright 2021, All Rights Reserved
+                    Copyright {currentYear}, All Rights Reserved
                   </span>
                 </li>
               </ul>
@@ -115,13 +118,13 @@ export default function FooterOne() {
               <div className="footer-bottom-menu">
                 <ul>
                   <li>
-                    <a href="/">Terms & Conditions</a>
+                    <Link to="/terms">Terms & Conditions</Link>
                   </li>
                   <li>
-                    <a href="/">Privacy Policy</a>
+                    <Link to="/privacy">Privacy Policy</Link>
                   </li>
                   <li>
-                    <a href="/">Legal Notice</a>
+                    <Link to="/legal">Legal Notice</Link>
                   </li>
                 </ul>
               </div>
@@ -129,17 +132,17 @@ export default function FooterOne() {
             <div className="col-lg-2">
               <ul className="social-link-bg">
                 <li>
-                  <a href="/">
+                  <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                     <i className="fab fa-facebook-f"></i>
                   </a>
                 </li>
                 <li>
-                  <a href="/">
+                  <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
                     <i className="fab fa-twitter"></i>
                   </a>
                 </li>
                 <li>
-                  <a href="/">
+                  <a href="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Google Plus">
                     <i className="fab fa-google-plus-g"></i>
                   </a>
                 </li>

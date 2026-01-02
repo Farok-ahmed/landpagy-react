@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function ThreePostColumn() {
@@ -10,16 +11,16 @@ export default function ThreePostColumn() {
               <img src="/images/blog_grid/blog_grid_post7.jpg" alt="" />
               <div className="grid_post_content">
                 <div className="post_tag">
-                  <a href="/">18 Min Read</a>
-                  <a className="c_blue" href="/">
+                  <Link to="/">18 Min Read</Link>
+                  <Link className="c_blue" to="/">
                     WordPress
-                  </a>
+                  </Link>
                 </div>
-                <a href="/">
+                <Link to="/">
                   <h4 className="b_title">
                     Create A WordPress Multi Step Form With weForms
                   </h4>
-                </a>
+                </Link>
                 <p>
                   The pressure to keep our skills sharp is constant. Mastering
                   new skills may...
@@ -44,16 +45,16 @@ export default function ThreePostColumn() {
               <img src="/images/blog_grid/blog_grid_post8.jpg" alt="" />
               <div className="grid_post_content">
                 <div className="post_tag">
-                  <a href="/">18 Min Read</a>
-                  <a className="orange" href="/">
+                  <Link to="/">18 Min Read</Link>
+                  <Link className="orange" to="/">
                     Docy
-                  </a>
+                  </Link>
                 </div>
-                <a href="/">
+                <Link to="/">
                   <h4 className="b_title">
                     How to Create GDPR Consent Form In WordPress
                   </h4>
-                </a>
+                </Link>
                 <p>
                   The pressure to keep our skills sharp is constant. Mastering
                   new skills may...
@@ -78,16 +79,16 @@ export default function ThreePostColumn() {
               <img src="/images/blog_grid/blog_grid_post9.jpg" alt="" />
               <div className="grid_post_content">
                 <div className="post_tag">
-                  <a href="/">10 Min Read</a>
-                  <a className="cat-laravel" href="/">
+                  <Link to="/">10 Min Read</Link>
+                  <Link className="cat-laravel" to="/">
                     Laravel
-                  </a>
+                  </Link>
                 </div>
-                <a href="/">
+                <Link to="/">
                   <h4 className="b_title">
                     Create Conditional Logic Forms & Publish
                   </h4>
-                </a>
+                </Link>
                 <p>
                   The pressure to keep our skills sharp is constant. Mastering
                   new skills may...
@@ -108,9 +109,9 @@ export default function ThreePostColumn() {
             className="col-lg-12 text-center wow fadeInUp"
             data-wow-delay="0.3s"
           >
-            <a href="/" className="doc_border_btn all_doc_btn">
+            <Link to="/" className="doc_border_btn all_doc_btn">
               Load More<i className="arrow_right"></i>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function IntuitLeaders() {
@@ -48,9 +49,9 @@ export default function IntuitLeaders() {
             <div className="team-leader-more">
               <div>
                 <p className="item-name">Intuit Executive Leadership</p>
-                <a href="/" className="item-link">
+                <Link to="/" className="item-link">
                   Learn More <i className="arrow_triangle-right"></i>
-                </a>
+                </Link>
               </div>
             </div>
           </div>

@@ -33,7 +33,7 @@ export default function Layout({ children }) {
   }, []);
 
   useEffect(() => {
-    landpagyUtils.animaiton();
+    landpagyUtils.animation();
   }, []);
 
   useEffect(() => {

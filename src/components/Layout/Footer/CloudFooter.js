@@ -2,6 +2,8 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 export default function CloudFooter() {
+  const currentYear = new Date().getFullYear();
+  
   return (
     <footer className="footer-cloud bg-gray-2">
       <div className="bg-shapes">
@@ -38,19 +40,19 @@ export default function CloudFooter() {
                     <h4 className="widget-title">Company</h4>
                     <ul className="widget-link-list">
                       <li>
-                        <a href="/">About us</a>
+                        <Link to="/about-one">About us</Link>
                       </li>
                       <li>
-                        <a href="/">Contact us</a>
+                        <Link to="/contact-one">Contact us</Link>
                       </li>
                       <li>
-                        <a href="/">Plans</a>
+                        <Link to="/pricing-table-one">Plans</Link>
                       </li>
                       <li>
-                        <a href="/">Security</a>
+                        <Link to="/services">Security</Link>
                       </li>
                       <li>
-                        <a href="/">Features</a>
+                        <Link to="/features">Features</Link>
                       </li>
                     </ul>
                   </div>
@@ -60,19 +62,19 @@ export default function CloudFooter() {
                     <h4 className="widget-title">Support</h4>
                     <ul className="widget-link-list">
                       <li>
-                        <a href="/">Help center</a>
+                        <Link to="/home-help-center">Help center</Link>
                       </li>
                       <li>
-                        <a href="/">Contact us</a>
+                        <Link to="/contact-one">Contact us</Link>
                       </li>
                       <li>
-                        <a href="/">Cookies</a>
+                        <Link to="/privacy">Cookies</Link>
                       </li>
                       <li>
-                        <a href="/">Privacy & terms</a>
+                        <Link to="/privacy">Privacy & terms</Link>
                       </li>
                       <li>
-                        <a href="/">Sitemap</a>
+                        <Link to="/">Sitemap</Link>
                       </li>
                     </ul>
                   </div>
@@ -82,13 +84,13 @@ export default function CloudFooter() {
                     <h4 className="widget-title">Download</h4>
                     <ul className="widget-link-list">
                       <li>
-                        <a href="/">Drive for Mac/PC</a>
+                        <Link to="/">Drive for Mac/PC</Link>
                       </li>
                       <li>
-                        <a href="/">Drive for Android</a>
+                        <Link to="/">Drive for Android</Link>
                       </li>
                       <li>
-                        <a href="/">Drive for iOS</a>
+                        <Link to="/">Drive for iOS</Link>
                       </li>
                     </ul>
                   </div>
@@ -98,30 +100,30 @@ export default function CloudFooter() {
             <div className="mt-4 col-lg-4 col-md-6 mt-lg-0">
               <div className="footer-widget">
                 <h4 className="widget-title">Subscribe Newsletter</h4>
-                <form className="form-group">
-                  <input type="email" placeholder="Email address" />
+                <form className="form-group" onSubmit={(e) => e.preventDefault()}>
+                  <input type="email" placeholder="Email address" aria-label="Email for newsletter" />
                   <button type="submit" className="btn btn-red">
                     <img
                       className="icon"
                       src="/images/home_9/shapes/arrow-forward.svg"
-                      alt="Icon"
+                      alt="Subscribe arrow icon"
                     />
                   </button>
                 </form>
                 <p className="mb-40">We promise to never spam your inbox.</p>
                 <ul className="widget-social-list">
                   <li>
-                    <a href="/">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                       <i className="fab fa-facebook-f"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="/">
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
                       <i className="fab fa-twitter"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="/">
+                    <a href="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Google">
                       <i className="fab fa-google"></i>
                     </a>
                   </li>
@@ -142,7 +144,7 @@ export default function CloudFooter() {
             </div>
             <div className="col-lg-6 col-md-5">
               <p className="copyright-text text-md-center">
-                Copyright 2021, All Rights Reserved
+                Copyright {currentYear}, All Rights Reserved
               </p>
             </div>
             <div className="col-lg-3 col-md-4">

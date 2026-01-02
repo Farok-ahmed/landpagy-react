@@ -2,6 +2,8 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 export default function FooterApp() {
+  const currentYear = new Date().getFullYear();
+  
   return (
     <footer className="footer-cloud footer-app">
       <div className="app-footer-top pt-165 pb-110">
@@ -21,17 +23,17 @@ export default function FooterApp() {
                 </p>
                 <ul className="widget-social-list">
                   <li>
-                    <a href="/">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                       <i className="fab fa-facebook-f"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="/">
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
                       <i className="fab fa-twitter"></i>
                     </a>
                   </li>
                   <li>
-                    <a href="/">
+                    <a href="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Google">
                       <i className="fab fa-google"></i>
                     </a>
                   </li>
@@ -146,13 +148,13 @@ export default function FooterApp() {
               >
                 <ul>
                   <li>
-                    <a href="/">Terms &amp; Conditions</a>
+                    <Link to="/terms">Terms &amp; Conditions</Link>
                   </li>
                   <li>
-                    <a href="/">Privacy Policy</a>
+                    <Link to="/privacy">Privacy Policy</Link>
                   </li>
                   <li>
-                    <a href="/">Legal Notice</a>
+                    <Link to="/legal">Legal Notice</Link>
                   </li>
                 </ul>
               </div>
@@ -162,7 +164,7 @@ export default function FooterApp() {
                 className="copyright-text float-md-end wow fadeInDown"
                 data-wow-delay="0.2s"
               >
-                Copyright 2021, All Rights Reserved
+                Copyright {currentYear}, All Rights Reserved
               </p>
             </div>
           </div>

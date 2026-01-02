@@ -1,15 +1,16 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function PostDetailContent() {
   return (
     <div className="single-post-item">
-      <a className="post-img" href="/">
+      <Link className="post-img" to="/">
         <img
           className="mb-20"
           src="/images/blog/single-post1.jpg"
           alt="Blog Post"
         />
-      </a>
+      </Link>
       <div className="post-content">
         <p className="post-para">
           Tomfoolery crikey bits and bobs brilliant bamboozled down the pub

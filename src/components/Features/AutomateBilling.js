@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 import { Parallax } from "react-scroll-parallax";
 
@@ -56,9 +57,9 @@ export default function AutomateBilling() {
                   <i className="icon_check"></i> Proration & Invoicing
                 </li>
               </ul>
-              <a href="/" className="btn-bordered">
+              <Link to="/" className="btn-bordered">
                 Learn more <i className="arrow_right"></i>
-              </a>
+              </Link>
             </div>
           </div>
         </div>

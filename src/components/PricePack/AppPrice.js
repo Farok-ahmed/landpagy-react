@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function AppPrice() {
@@ -118,9 +119,9 @@ export default function AppPrice() {
                         <li>Order Notifications</li>
                         <li>Landing Pages</li>
                       </ul>
-                      <a href="/" className="btn">
+                      <Link to="/" className="btn">
                         Start Free Trial
-                      </a>
+                      </Link>
                     </div>
                   </div>
                   <div className="col-lg-4 col-md-6">
@@ -162,9 +163,9 @@ export default function AppPrice() {
                         <li>Order Notifications</li>
                         <li>Landing Pages</li>
                       </ul>
-                      <a href="/" className="btn">
+                      <Link to="/" className="btn">
                         Start Free Trial
-                      </a>
+                      </Link>
                     </div>
                   </div>
                   <div className="mx-auto col-lg-4 col-md-6">
@@ -201,9 +202,9 @@ export default function AppPrice() {
                         <li>Order Notifications</li>
                         <li>Landing Pages</li>
                       </ul>
-                      <a href="/" className="btn">
+                      <Link to="/" className="btn">
                         Start Free Trial
-                      </a>
+                      </Link>
                     </div>
                   </div>
                 </div>
@@ -246,9 +247,9 @@ export default function AppPrice() {
                         <li>Order Notifications</li>
                         <li>Landing Pages</li>
                       </ul>
-                      <a href="/" className="btn">
+                      <Link to="/" className="btn">
                         Start Free Trial
-                      </a>
+                      </Link>
                     </div>
                   </div>
                   <div className="col-lg-4 col-md-6">
@@ -287,9 +288,9 @@ export default function AppPrice() {
                         <li>Order Notifications</li>
                         <li>Landing Pages</li>
                       </ul>
-                      <a href="/" className="btn">
+                      <Link to="/" className="btn">
                         Start Free Trial
-                      </a>
+                      </Link>
                     </div>
                   </div>
                   <div className="mx-auto col-lg-4 col-md-6">
@@ -323,9 +324,9 @@ export default function AppPrice() {
                         <li>Order Notifications</li>
                         <li>Landing Pages</li>
                       </ul>
-                      <a href="/" className="btn">
+                      <Link to="/" className="btn">
                         Start Free Trial
-                      </a>
+                      </Link>
                     </div>
                   </div>
                 </div>
@@ -343,7 +344,7 @@ export default function AppPrice() {
               <h5 className="mb-10 question-title">Have any questions?</h5>
               <p className="question-text">
                 If you have any question about the pricing, feel free to
-                <a href="/">get in touch</a> with us, we will be happy to assist
+                <Link to="/">get in touch</Link> with us, we will be happy to assist
                 you.
               </p>
             </div>

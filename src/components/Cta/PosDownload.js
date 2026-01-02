@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function PosDownload() {
@@ -95,31 +96,31 @@ export default function PosDownload() {
               <div className="app-wrapp">
                 <ul>
                   <li>
-                    <a href="/">
+                    <Link to="/">
                       <img
                         src="/images/home_5/icons/apple-icon.svg"
                         alt="Icon"
                         className="app-icon"
                       />
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="/">
+                    <Link to="/">
                       <img
                         src="/images/home_5/icons/android-icon.svg"
                         alt="Icon"
                         className="app-icon"
                       />
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="/">
+                    <Link to="/">
                       <img
                         src="/images/home_5/icons/windows-icon.svg"
                         alt="Icon"
                         className="app-icon"
                       />
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>

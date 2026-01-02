@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function CategoryWidget() {
@@ -6,39 +7,39 @@ export default function CategoryWidget() {
       <h4 className="widget-title">Categories</h4>
       <ul className="list-unstyled categorie-list">
         <li>
-          <a href="/">
+          <Link to="/">
             Development Tips <span>(10)</span>
-          </a>
+          </Link>
         </li>
         <li>
-          <a href="/">
+          <Link to="/">
             Product Update <span>(9)</span>
-          </a>
+          </Link>
         </li>
         <li>
-          <a href="/">
+          <Link to="/">
             Case Study <span>(12)</span>
-          </a>
+          </Link>
         </li>
         <li>
-          <a href="/">
+          <Link to="/">
             Creative <span>(07)</span>
-          </a>
+          </Link>
         </li>
         <li>
-          <a href="/">
+          <Link to="/">
             Inspiration <span>(06)</span>
-          </a>
+          </Link>
         </li>
         <li>
-          <a href="/">
+          <Link to="/">
             Landpagy <span>(11)</span>
-          </a>
+          </Link>
         </li>
         <li>
-          <a href="/">
+          <Link to="/">
             Lifestyle <span>(05)</span>
-          </a>
+          </Link>
         </li>
       </ul>
     </div>

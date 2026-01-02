@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 import { Parallax } from "react-scroll-parallax";
 
@@ -29,7 +30,7 @@ export default function FeaturePos() {
                   your social media—to help you meet customers wherever they
                   shop.
                 </p>
-                <a href="/" className="features-link">
+                <Link to="/" className="features-link">
                   Start selling online
                   <svg
                     className="HoverArrow"
@@ -46,7 +47,7 @@ export default function FeaturePos() {
                       ></path>
                     </g>
                   </svg>
-                </a>
+                </Link>
               </div>
               <div className="col-md-6 offset-md-1">
                 <div className="features-images">
@@ -157,7 +158,7 @@ export default function FeaturePos() {
                   your social media—to help you meet customers wherever they
                   shop.
                 </p>
-                <a href="/" className="features-link">
+                <Link to="/" className="features-link">
                   Get the tools
                   <svg
                     className="HoverArrow"
@@ -174,7 +175,7 @@ export default function FeaturePos() {
                       ></path>
                     </g>
                   </svg>
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -187,7 +188,7 @@ export default function FeaturePos() {
                   your social media—to help you meet customers wherever they
                   shop.
                 </p>
-                <a href="/" className="features-link">
+                <Link to="/" className="features-link">
                   Start selling online
                   <svg
                     className="HoverArrow"
@@ -204,7 +205,7 @@ export default function FeaturePos() {
                       ></path>
                     </g>
                   </svg>
-                </a>
+                </Link>
               </div>
               <div className="col-md-6 offset-md-1">
                 <div className="features-images">

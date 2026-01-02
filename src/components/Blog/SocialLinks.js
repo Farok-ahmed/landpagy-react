@@ -1,10 +1,11 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function SocialLinks() {
   return (
     <div className="social-link-widget mb-55">
       <div className="social-item">
-        <a href="/">
+        <Link to="/">
           <img
             src="/images/blog/facebook-icon.svg"
             alt="Facebook Icon"
@@ -12,10 +13,10 @@ export default function SocialLinks() {
           />
           <h6 className="item-number">815.5K</h6>
           <p className="item-title">Fans</p>
-        </a>
+        </Link>
       </div>
       <div className="social-item">
-        <a href="/">
+        <Link to="/">
           <img
             src="/images/blog/twitter-icon.svg"
             alt="Twitter Icon"
@@ -23,10 +24,10 @@ export default function SocialLinks() {
           />
           <h6 className="item-number">107.2K</h6>
           <p className="item-title">Followers</p>
-        </a>
+        </Link>
       </div>
       <div className="social-item">
-        <a href="/">
+        <Link to="/">
           <img
             src="/images/blog/youtube-icon.svg"
             alt="Youtube Icon"
@@ -34,7 +35,7 @@ export default function SocialLinks() {
           />
           <h6 className="item-number">90.6K</h6>
           <p className="item-title">Subscribers</p>
-        </a>
+        </Link>
       </div>
     </div>
   );

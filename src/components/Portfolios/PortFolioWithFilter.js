@@ -1,4 +1,5 @@
 import { React, useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import Isotope from "isotope-layout";
 import imagesLoaded from "imagesloaded";
 
@@ -103,12 +104,12 @@ export default function PortFolioWithFilter() {
                 <p className="new-text">New</p>
                 <img src="/images/home_7/soft-item1.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="/">
+                  <Link className="item-link" to="/">
                     View Demo
-                  </a>
-                  <a className="item-link" href="/">
+                  </Link>
+                  <Link className="item-link" to="/">
                     View Details
-                  </a>
+                  </Link>
                 </div>
               </div>
               <h4 className="item-title">Business</h4>
@@ -119,12 +120,12 @@ export default function PortFolioWithFilter() {
               <div className="item-img">
                 <img src="/images/home_7/soft-item2.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="/">
+                  <Link className="item-link" to="/">
                     View Demo
-                  </a>
-                  <a className="item-link" href="/">
+                  </Link>
+                  <Link className="item-link" to="/">
                     View Details
-                  </a>
+                  </Link>
                 </div>
               </div>
               <h4 className="item-title">Portfolio</h4>
@@ -135,12 +136,12 @@ export default function PortFolioWithFilter() {
               <div className="item-img">
                 <img src="/images/home_7/soft-item3.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="/">
+                  <Link className="item-link" to="/">
                     View Demo
-                  </a>
-                  <a className="item-link" href="/">
+                  </Link>
+                  <Link className="item-link" to="/">
                     View Details
-                  </a>
+                  </Link>
                 </div>
               </div>
               <h4 className="item-title">Restaurant</h4>
@@ -152,12 +153,12 @@ export default function PortFolioWithFilter() {
                 <p className="new-text">New</p>
                 <img src="/images/home_7/soft-item4.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="/">
+                  <Link className="item-link" to="/">
                     View Demo
-                  </a>
-                  <a className="item-link" href="/">
+                  </Link>
+                  <Link className="item-link" to="/">
                     View Details
-                  </a>
+                  </Link>
                 </div>
               </div>
               <h4 className="item-title">ECommerce</h4>
@@ -168,12 +169,12 @@ export default function PortFolioWithFilter() {
               <div className="item-img">
                 <img src="/images/home_7/soft-item5.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="/">
+                  <Link className="item-link" to="/">
                     View Demo
-                  </a>
-                  <a className="item-link" href="/">
+                  </Link>
+                  <Link className="item-link" to="/">
                     View Details
-                  </a>
+                  </Link>
                 </div>
               </div>
               <h4 className="item-title">Point of Sale</h4>
@@ -184,12 +185,12 @@ export default function PortFolioWithFilter() {
               <div className="item-img">
                 <img src="/images/home_7/soft-item6.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="/">
+                  <Link className="item-link" to="/">
                     View Demo
-                  </a>
-                  <a className="item-link" href="/">
+                  </Link>
+                  <Link className="item-link" to="/">
                     View Details
-                  </a>
+                  </Link>
                 </div>
               </div>
               <h4 className="item-title">CRM</h4>
@@ -201,12 +202,12 @@ export default function PortFolioWithFilter() {
                 <p className="new-text">New</p>
                 <img src="/images/home_7/soft-item7.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="/">
+                  <Link className="item-link" to="/">
                     View Demo
-                  </a>
-                  <a className="item-link" href="/">
+                  </Link>
+                  <Link className="item-link" to="/">
                     View Details
-                  </a>
+                  </Link>
                 </div>
               </div>
               <h4 className="item-title">Forum</h4>
@@ -217,12 +218,12 @@ export default function PortFolioWithFilter() {
               <div className="item-img">
                 <img src="/images/home_7/soft-item8.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="/">
+                  <Link className="item-link" to="/">
                     View Demo
-                  </a>
-                  <a className="item-link" href="/">
+                  </Link>
+                  <Link className="item-link" to="/">
                     View Details
-                  </a>
+                  </Link>
                 </div>
               </div>
               <h4 className="item-title">HRM</h4>
@@ -234,12 +235,12 @@ export default function PortFolioWithFilter() {
                 <p className="new-text">New</p>
                 <img src="/images/home_7/soft-item9.jpg" alt="" />
                 <div className="item-hover">
-                  <a className="item-link" href="/">
+                  <Link className="item-link" to="/">
                     View Demo
-                  </a>
-                  <a className="item-link" href="/">
+                  </Link>
+                  <Link className="item-link" to="/">
                     View Details
-                  </a>
+                  </Link>
                 </div>
               </div>
               <h4 className="item-title">Banking</h4>

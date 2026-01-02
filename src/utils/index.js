@@ -1,7 +1,7 @@
 import WOW from "wowjs";
 
 export const landpagyUtils = {
-  animaiton() {
+  animation() {
     if (typeof window !== "undefined") {
       window.WOW = require("wowjs");
     }

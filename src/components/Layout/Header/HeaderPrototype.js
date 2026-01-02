@@ -73,9 +73,8 @@ export default function HeaderPrototype() {
                   {pagesLinks.pages.map((item, index) => (
                     <li
                       key={index}
-                      className={`nav-item ${
-                        item.submenu ? "dropdown submenu" : ""
-                      }`}
+                      className={`nav-item ${item.submenu ? "dropdown submenu" : ""
+                        }`}
                     >
                       {item.submenu ? (
                         <>
@@ -197,9 +196,9 @@ export default function HeaderPrototype() {
               </li>
             </ul>
             <div className="right-nav">
-              <a href="/" className="language-bar mr-50">
+              <Link to="/" className="language-bar mr-50">
                 <span className="active">En.</span> <span>Ru</span>
-              </a>
+              </Link>
               <Link to="/sign-in">Sign in</Link>
               <Link className="btn btn-yellow" to="/sign-up">
                 Sign Up

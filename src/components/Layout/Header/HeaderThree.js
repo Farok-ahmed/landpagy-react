@@ -68,9 +68,8 @@ export default function HeaderThree() {
                   {pagesLinks.pages.map((item, index) => (
                     <li
                       key={index}
-                      className={`nav-item ${
-                        item.submenu ? "dropdown submenu" : ""
-                      }`}
+                      className={`nav-item ${item.submenu ? "dropdown submenu" : ""
+                        }`}
                     >
                       {item.submenu ? (
                         <>
@@ -103,9 +102,9 @@ export default function HeaderThree() {
               </li>
 
               <li className="nav-item dropdown submenu mega-menu active">
-                <a href="/" className="nav-link dropdown-toggle">
+                <Link to="/" className="nav-link dropdown-toggle">
                   Elements
-                </a>
+                </Link>
                 <i
                   className="arrow_carrot-right mobile_dropdown_icon"
                   aria-hidden="false"
@@ -192,9 +191,9 @@ export default function HeaderThree() {
               </li>
             </ul>
             <div className="right-nav">
-              <a href="/" className="language-bar">
+              <Link to="/" className="language-bar">
                 <span className="active">En.</span> <span>Ru</span>
-              </a>
+              </Link>
               <Link to="/sign-in">Login</Link>
               <Link className="btn" to="/sign-up">
                 Sign Up

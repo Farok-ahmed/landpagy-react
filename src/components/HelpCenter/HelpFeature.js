@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 export default function HelpFeature() {
@@ -19,7 +20,7 @@ export default function HelpFeature() {
             <div className="features-item">
               <img src="/images/shape/shape18.svg" alt="Icon" />
               <h4>
-                <a href="/">Update Landpagy newses to the latest release</a>
+                <Link to="/">Update Landpagy newses to the latest release</Link>
               </h4>
               <hr />
               <p>
@@ -32,9 +33,9 @@ export default function HelpFeature() {
             <div className="features-item">
               <img src="/images/shape/shape18.svg" alt="Icon" />
               <h4>
-                <a href="/">
+                <Link to="/">
                   Secure connection failed & Landpagy did not connect
-                </a>
+                </Link>
               </h4>
               <hr />
               <p>
@@ -47,7 +48,7 @@ export default function HelpFeature() {
             <div className="features-item">
               <img src="/images/shape/shape18.svg" alt="Icon" />
               <h4>
-                <a href="/">Insecure password warning in Landpagy</a>
+                <Link to="/">Insecure password warning in Landpagy</Link>
               </h4>
               <hr />
               <p>
