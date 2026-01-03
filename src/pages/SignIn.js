@@ -84,24 +84,24 @@ export default function SignIn() {
 
                     <ul className="create-with-list mt-45 mb-35">
                       <li>
-                        <a href="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Sign in with Google">
+                        <Link to="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Sign in with Google">
                           <img src="/images/signup/icon1.svg" alt="Google sign in" />
-                        </a>
+                        </Link>
                       </li>
                       <li>
-                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Sign in with Facebook">
+                        <Link to="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Sign in with Facebook">
                           <img src="/images/signup/icon2.svg" alt="Facebook sign in" />
-                        </a>
+                        </Link>
                       </li>
                       <li>
-                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Sign in with Twitter">
+                        <Link to="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Sign in with Twitter">
                           <img src="/images/signup/icon3.svg" alt="Twitter sign in" />
-                        </a>
+                        </Link>
                       </li>
                       <li>
-                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Sign in with LinkedIn">
+                        <Link to="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Sign in with LinkedIn">
                           <img src="/images/signup/icon4.svg" alt="LinkedIn sign in" />
-                        </a>
+                        </Link>
                       </li>
                     </ul>
 

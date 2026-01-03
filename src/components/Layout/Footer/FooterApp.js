@@ -23,19 +23,19 @@ export default function FooterApp() {
                 </p>
                 <ul className="widget-social-list">
                   <li>
-                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <Link to="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                       <i className="fab fa-facebook-f"></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                    <Link to="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
                       <i className="fab fa-twitter"></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Google">
+                    <Link to="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Google">
                       <i className="fab fa-google"></i>
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>

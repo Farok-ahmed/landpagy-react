@@ -11,95 +11,95 @@ export default function FaqsSecondary() {
               <h3>FAQ topics</h3>
               <ul className="nav nav-tabs" id="myTab" role="tablist">
                 <li className="nav-item" role="presentation">
-                  <a
+                  <Link
                     className="nav-link active"
                     id="home-tab"
                     data-bs-toggle="tab"
-                    href="#home"
+                    to="#home"
                     role="tab"
                     aria-controls="home"
                     aria-selected="true"
                   >
                     License
-                  </a>
+                  </Link>
                 </li>
                 <li className="nav-item" role="presentation">
-                  <a
+                  <Link
                     className="nav-link"
                     id="profile-tab"
                     data-bs-toggle="tab"
-                    href="#profile"
+                    to="#profile"
                     role="tab"
                     aria-controls="profile"
                     aria-selected="false"
                   >
                     Using Landpagy
-                  </a>
+                  </Link>
                 </li>
                 <li className="nav-item" role="presentation">
-                  <a
+                  <Link
                     className="nav-link"
                     id="return-tab"
                     data-bs-toggle="tab"
-                    href="#return"
+                    to="#return"
                     role="tab"
                     aria-controls="return"
                     aria-selected="false"
                   >
                     Returns
-                  </a>
+                  </Link>
                 </li>
                 <li className="nav-item" role="presentation">
-                  <a
+                  <Link
                     className="nav-link"
                     id="contact-tab"
                     data-bs-toggle="tab"
-                    href="#contact"
+                    to="#contact"
                     role="tab"
                     aria-controls="contact"
                     aria-selected="false"
                   >
                     Pricing & Support
-                  </a>
+                  </Link>
                 </li>
                 <li className="nav-item" role="presentation">
-                  <a
+                  <Link
                     className="nav-link"
                     id="online-tab"
                     data-bs-toggle="tab"
-                    href="#online"
+                    to="#online"
                     role="tab"
                     aria-controls="online"
                     aria-selected="false"
                   >
                     Purchasing Online
-                  </a>
+                  </Link>
                 </li>
                 <li className="nav-item" role="presentation">
-                  <a
+                  <Link
                     className="nav-link"
                     id="technical-tab"
                     data-bs-toggle="tab"
-                    href="#technical"
+                    to="#technical"
                     role="tab"
                     aria-controls="technical"
                     aria-selected="false"
                   >
                     Technical
-                  </a>
+                  </Link>
                 </li>
                 <li className="nav-item" role="presentation">
-                  <a
+                  <Link
                     className="nav-link"
                     id="errors-tab"
                     data-bs-toggle="tab"
-                    href="#errors"
+                    to="#errors"
                     role="tab"
                     aria-controls="errors"
                     aria-selected="false"
                   >
                     Errors
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>

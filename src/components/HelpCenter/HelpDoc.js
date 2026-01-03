@@ -31,13 +31,13 @@ export default function HelpDoc() {
           <div className="col-md-3">
             <div className="block-thum">
               <img src="/images/thumb.png" alt="Thumb" />
-              <a
-                href="https://youtu.be/WdS4Z5Kfjgw"
+              <Link
+                to="https://youtu.be/WdS4Z5Kfjgw"
                 className="play-buttons"
                 data-fancybox
               >
                 <img src="/images/play-button.png" alt="Play Button" />
-              </a>
+              </Link>
             </div>
           </div>
         </div>

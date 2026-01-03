@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function ContactWidgets() {
   const handleSubmit = (e) => {
@@ -20,7 +21,7 @@ export default function ContactWidgets() {
             <div className="contact-info">
               <img src="/images/icon/icon-10.svg" alt="Phone icon" />
               <h4>
-                <a href="tel:+0123-4567 89">+0123-4567 89</a>
+                <Link to="tel:+0123-4567 89">+0123-4567 89</Link>
               </h4>
             </div>
           </div>
@@ -28,7 +29,7 @@ export default function ContactWidgets() {
             <div className="contact-info">
               <img src="/images/icon/icon-11.svg" alt="Email icon" />
               <h4>
-                <a href="mailto:landpagy@email.com">landpagy@email.com</a>
+                <Link to="mailto:landpagy@email.com">landpagy@email.com</Link>
               </h4>
             </div>
           </div>

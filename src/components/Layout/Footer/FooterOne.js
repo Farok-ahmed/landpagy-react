@@ -132,19 +132,19 @@ export default function FooterOne() {
             <div className="col-lg-2">
               <ul className="social-link-bg">
                 <li>
-                  <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                  <Link to="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                     <i className="fab fa-facebook-f"></i>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                  <Link to="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
                     <i className="fab fa-twitter"></i>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Google Plus">
+                  <Link to="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Google Plus">
                     <i className="fab fa-google-plus-g"></i>
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>

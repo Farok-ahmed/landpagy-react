@@ -5,6 +5,7 @@ import React, {
   useMemo,
   useRef,
 } from "react";
+import { Link } from "react-router-dom";
 
 export default function DealTab() {
   const [activeTab, setActiveTab] = useState("#payment-track-one");
@@ -81,12 +82,12 @@ export default function DealTab() {
               role="tablist"
             >
               {tabs.map((tab, index) => (
-                <a
+                <Link
                   key={tab.id}
                   className={`nav-link ${activeTab === tab.id ? "active" : ""}`}
                   aria-selected={activeTab === tab.id}
                   role="tab"
-                  href={tab.id}
+                  to={tab.id}
                   onClick={(e) => {
                     e.preventDefault();
                     handleTabClick(tab.id);
@@ -106,7 +107,7 @@ export default function DealTab() {
                     </p>
                   </div>
                   <div className="progress-bar"></div>
-                </a>
+                </Link>
               ))}
             </div>
           </div>

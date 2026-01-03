@@ -51,7 +51,7 @@ export default function BlogDetails() {
 
                 <div className="social-link-widget mb-55">
                   <div className="social-item">
-                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
+                    <Link to="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
                       <img
                         src="/images/blog/facebook-icon.svg"
                         alt="Facebook social icon"
@@ -59,10 +59,10 @@ export default function BlogDetails() {
                       />
                       <h6 className="item-number">815.5K</h6>
                       <p className="item-title">Fans</p>
-                    </a>
+                    </Link>
                   </div>
                   <div className="social-item">
-                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Twitter">
+                    <Link to="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Twitter">
                       <img
                         src="/images/blog/twitter-icon.svg"
                         alt="Twitter social icon"
@@ -70,10 +70,10 @@ export default function BlogDetails() {
                       />
                       <h6 className="item-number">107.2K</h6>
                       <p className="item-title">Followers</p>
-                    </a>
+                    </Link>
                   </div>
                   <div className="social-item">
-                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Subscribe on YouTube">
+                    <Link to="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Subscribe on YouTube">
                       <img
                         src="/images/blog/youtube-icon.svg"
                         alt="YouTube social icon"
@@ -81,7 +81,7 @@ export default function BlogDetails() {
                       />
                       <h6 className="item-number">90.6K</h6>
                       <p className="item-title">Subscribers</p>
-                    </a>
+                    </Link>
                   </div>
                 </div>
 
@@ -170,24 +170,24 @@ export default function BlogDetails() {
                 <div className="instagram-widget">
                   <h4 className="widget-title">Instagram</h4>
                   <div className="instagram-items">
-                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 1">
+                    <Link to="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 1">
                       <img src="/images/blog/insta1.png" alt="Instagram feed post 1" />
-                    </a>
-                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 2">
+                    </Link>
+                    <Link to="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 2">
                       <img src="/images/blog/insta2.png" alt="Instagram feed post 2" />
-                    </a>
-                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 3">
+                    </Link>
+                    <Link to="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 3">
                       <img src="/images/blog/insta3.png" alt="Instagram feed post 3" />
-                    </a>
-                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 4">
+                    </Link>
+                    <Link to="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 4">
                       <img src="/images/blog/insta4.png" alt="Instagram feed post 4" />
-                    </a>
-                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 5">
+                    </Link>
+                    <Link to="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 5">
                       <img src="/images/blog/insta5.png" alt="Instagram feed post 5" />
-                    </a>
-                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 6">
+                    </Link>
+                    <Link to="https://instagram.com" target="_blank" rel="noopener noreferrer" className="instagram-item" aria-label="Instagram post 6">
                       <img src="/images/blog/insta6.png" alt="Instagram feed post 6" />
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>

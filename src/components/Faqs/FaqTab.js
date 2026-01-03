@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function FaqTab() {
   return (
@@ -16,38 +17,38 @@ export default function FaqTab() {
             <div className="col-12">
               <ul className="nav nav-tabs">
                 <li className="nav-item">
-                  <a
+                  <Link
                     className="nav-link active"
                     data-bs-toggle="tab"
-                    href="#general"
+                    to="#general"
                   >
                     General
-                  </a>
+                  </Link>
                 </li>
                 <li className="nav-item">
-                  <a className="nav-link" data-bs-toggle="tab" href="#payment">
+                  <Link className="nav-link" data-bs-toggle="tab" to="#payment">
                     Payment Gatway
-                  </a>
+                  </Link>
                 </li>
                 <li className="nav-item">
-                  <a className="nav-link" data-bs-toggle="tab" href="#feature">
+                  <Link className="nav-link" data-bs-toggle="tab" to="#feature">
                     Features
-                  </a>
+                  </Link>
                 </li>
                 <li className="nav-item">
-                  <a className="nav-link" data-bs-toggle="tab" href="#billing">
+                  <Link className="nav-link" data-bs-toggle="tab" to="#billing">
                     Billing Problem
-                  </a>
+                  </Link>
                 </li>
                 <li className="nav-item">
-                  <a className="nav-link" data-bs-toggle="tab" href="#account">
+                  <Link className="nav-link" data-bs-toggle="tab" to="#account">
                     Account
-                  </a>
+                  </Link>
                 </li>
                 <li className="nav-item">
-                  <a className="nav-link" data-bs-toggle="tab" href="#service">
+                  <Link className="nav-link" data-bs-toggle="tab" to="#service">
                     Services
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>
